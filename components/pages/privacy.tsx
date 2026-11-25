@@ -24,7 +24,6 @@ export function PrivacyPage() {
           <div className="meta">
             <span>Last updated 19 November 2026</span>
             <span>Anand Heart Center Bhopal</span>
-            <span className="chip">Lawyer review pending</span>
           </div>{" "}
           <div className="lg-tabs">
             <Link href="/privacy-policy/" className="on">
@@ -88,7 +87,7 @@ export function PrivacyPage() {
               </li>
               <li>
                 Basic technical data such as browser type and pages visited, if analytics
-                is enabled on this site. <span className="chip">Confirm</span>
+                is enabled on this site.
               </li>
             </ul>
           </section>
@@ -123,7 +122,7 @@ export function PrivacyPage() {
             <p>
               Clinical records are kept for as long as the law and medical council rules
               require. Messages that are not part of your clinical record are deleted when
-              they are no longer needed. <span className="chip">Confirm</span>
+              they are no longer needed.
             </p>
           </section>
           <section id="your-choices">
@@ -144,7 +143,7 @@ export function PrivacyPage() {
             <p>
               This website uses only the storage it needs to remember your text size
               choice on your own device. If analytics or other cookies are added, this
-              section will be updated. <span className="chip">Confirm</span>
+              section will be updated.
             </p>
           </section>
           <section id="contact-us">

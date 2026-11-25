@@ -24,7 +24,6 @@ export function DisclaimerPage() {
           <div className="meta">
             <span>Last updated 19 November 2026</span>
             <span>Anand Heart Center Bhopal</span>
-            <span className="chip">Lawyer review pending</span>
           </div>{" "}
           <div className="lg-tabs">
             <Link href="/privacy-policy/" className="">
@@ -104,7 +103,7 @@ export function DisclaimerPage() {
             <h2>Regulatory information</h2>
             <p>
               Dr. Anand Yadav is registered with the Madhya Pradesh Medical Council.
-              Registration number MP729. <span className="chip">Confirm</span>
+              Registration number MP729.
             </p>
             <p>
               This website follows the National Medical Commission guidelines on

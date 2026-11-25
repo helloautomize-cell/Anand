@@ -567,8 +567,7 @@ export function ContactPage() {
               </summary>
               <div className="a">
                 No. You can book directly by phone or WhatsApp. If another doctor has
-                written a letter or notes, please bring them.{" "}
-                <span className="chip">Confirm</span>
+                written a letter or notes, please bring them.
               </div>
             </details>{" "}
             <details>
@@ -604,8 +603,7 @@ export function ContactPage() {
                 Is insurance or Ayushman Bharat accepted?<i></i>
               </summary>
               <div className="a">
-                Please call the clinic to check your plan before your visit.{" "}
-                <span className="chip">Confirm schemes</span>
+                Please call the clinic to check your plan before your visit.
               </div>
             </details>{" "}
             <details>

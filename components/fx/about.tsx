@@ -44,7 +44,6 @@ const fx = () => {
         p: "Advanced adult heart surgery, learnt alongside surgical teams abroad.",
         i: "South Australia",
         ill: 4,
-        c: "Confirm hospital",
       },
       {
         k: "Punjab",
@@ -53,7 +52,6 @@ const fx = () => {
         p: "Heart surgery at Max Hospitals, Punjab, including setting up a new heart surgery unit.",
         i: "Max Hospitals, Punjab",
         ill: 6,
-        c: "Confirm years",
       },
       {
         k: "Home",

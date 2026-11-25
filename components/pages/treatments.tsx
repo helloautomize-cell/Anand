@@ -1010,7 +1010,7 @@ export function TreatmentsPage() {
               <div className="a">
                 Consultations are at Anand Heart Center. Procedures and surgery take place
                 at the hospital where I operate, which will be discussed with
-                you. <span className="chip">Confirm hospital wording</span>
+                you.
               </div>
             </details>{" "}
             <details>
@@ -1028,8 +1028,7 @@ export function TreatmentsPage() {
               </summary>
               <div className="a">
                 Many insurance and government schemes are accepted at the hospital. Please
-                share your policy details with the clinic and we will check for you.{" "}
-                <span className="chip">Confirm schemes</span>
+                share your policy details with the clinic and we will check for you.
               </div>
             </details>{" "}
           </div>{" "}

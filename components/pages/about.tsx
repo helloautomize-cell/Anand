@@ -372,7 +372,7 @@ export function AboutPage() {
                   Advanced adult heart surgery, learnt alongside surgical teams abroad.
                 </p>
                 <span className="inst">
-                  South Australia &nbsp;<em className="chip">Confirm hospital</em>
+                  South Australia
                 </span>
               </div>
               <div className="ab-ch">
@@ -389,7 +389,7 @@ export function AboutPage() {
                   surgery unit there.
                 </p>
                 <span className="inst">
-                  Max Hospitals, Punjab &nbsp;<em className="chip">Confirm years</em>
+                  Max Hospitals, Punjab
                 </span>
               </div>
               <div className="ab-ch">
@@ -493,9 +493,7 @@ export function AboutPage() {
               <div className="dg">Fellowship</div>
               <div className="in">
                 Adult cardiac surgery
-                <small>
-                  <span className="chip">Confirm hospital</span>
-                </small>
+                <small>Fellowship training abroad</small>
               </div>
               <div className="pl">South Australia</div>
               <span className="mk">
@@ -509,9 +507,7 @@ export function AboutPage() {
               <div className="dg">FACC</div>
               <div className="in">
                 Fellow of the American College of Cardiology
-                <small>
-                  <span className="chip">Confirm year</span>
-                </small>
+                <small>FACC</small>
               </div>
               <div className="pl">United States</div>
               <span className="mk">
@@ -526,7 +522,7 @@ export function AboutPage() {
               <div className="in">
                 Madhya Pradesh Medical Council
                 <small>
-                  Reg. no. MP729 <span className="chip">Confirm</span>
+                  Reg. no. MP729
                 </small>
               </div>
               <div className="pl">Madhya Pradesh</div>
@@ -580,7 +576,6 @@ export function AboutPage() {
           <div className="ab-unote">
             <span>Bhopal</span>
             <span>Punjab</span>
-            <em className="chip">Confirm names of the other five hospitals</em>
           </div>{" "}
         </div>{" "}
       </section>{" "}

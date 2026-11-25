@@ -897,7 +897,7 @@ export function VisitPage() {
               <h3>Fees and payment</h3>
               <p>
                 Please ask the clinic about consultation fees and payment options when you
-                book. <span className="chip">Confirm</span>
+                book.
               </p>
             </div>{" "}
             <div className="fv-k e" data-rv={true} style={{ "--d": ".2s" }}>
@@ -968,8 +968,7 @@ export function VisitPage() {
               </div>
               <h3>Book</h3>
               <p>
-                Call or WhatsApp {phonesDisplay.primary}, and we confirm your time.{" "}
-                <span className="chip">Confirm how fast</span>
+                Call or WhatsApp {phonesDisplay.primary}, and we confirm your time.
               </p>
             </div>{" "}
             <div className="js" data-rv={true} style={{ "--d": ".12s" }}>
@@ -1145,8 +1144,7 @@ export function VisitPage() {
               </summary>
               <div className="a">
                 No. You can book directly by phone or WhatsApp. If another doctor has
-                written a letter or notes, please bring them.{" "}
-                <span className="chip">Confirm</span>
+                written a letter or notes, please bring them.
               </div>
             </details>{" "}
             <details>
@@ -1182,8 +1180,7 @@ export function VisitPage() {
                 Is insurance or Ayushman Bharat accepted?<i></i>
               </summary>
               <div className="a">
-                Please call the clinic to check your plan before your visit.{" "}
-                <span className="chip">Confirm schemes</span>
+                Please call the clinic to check your plan before your visit.
               </div>
             </details>{" "}
             <details>

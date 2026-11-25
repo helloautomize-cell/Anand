@@ -75,7 +75,7 @@ Every choice explained side by side.
 - Hindi or English, whichever you prefer
 
 ### 4th floor, Vindhya Retreat
-Plot No. 5, near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal 462016. Lift and parking
+Plot No. 5, near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal 462016.
 
 ## Dr. Anand Yadav.
 A cardiothoracic and vascular surgeon with 25 years of experience, trained in Bhopal, Mumbai, Jaipur and Australia. I have helped set up new heart surgery units in six hospitals across Bhopal and Punjab, and teaches surgery at LN Medical College.

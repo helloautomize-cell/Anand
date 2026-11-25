@@ -24,7 +24,6 @@ export function TermsPage() {
           <div className="meta">
             <span>Last updated 19 November 2026</span>
             <span>Anand Heart Center Bhopal</span>
-            <span className="chip">Lawyer review pending</span>
           </div>{" "}
           <div className="lg-tabs">
             <Link href="/privacy-policy/" className="">
@@ -117,7 +116,7 @@ export function TermsPage() {
             <h2>Governing law</h2>
             <p>
               These terms are governed by the laws of India. Courts in Bhopal, Madhya
-              Pradesh have jurisdiction. <span className="chip">Confirm</span>
+              Pradesh have jurisdiction.
             </p>
           </section>
           <section id="contact-us">

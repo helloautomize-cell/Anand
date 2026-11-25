@@ -1276,7 +1276,7 @@ export function HomePage() {
                   <a href="#treatments">Vascular surgery</a>
                   <a href="#treatments">Varicose veins</a>
                   <a href="#treatments">
-                    Emergency cardiac care <span className="chip">Confirm where</span>
+                    Emergency cardiac care
                   </a>
                 </div>
               </div>{" "}
@@ -1707,7 +1707,6 @@ export function HomePage() {
               <h3>4th floor, Vindhya Retreat</h3>
               <p>
                 Plot No. 5, near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal 462016.
-                Lift and parking <span className="chip">Confirm</span>
               </p>{" "}
               <div className="map">
                 <svg
@@ -1815,8 +1814,7 @@ export function HomePage() {
               <div>
                 <span className="k">Registration</span>
                 <b>
-                  MP729, Madhya Pradesh Medical Council{" "}
-                  <span className="chip">Confirm</span>
+                  MP729, Madhya Pradesh Medical Council
                 </b>
               </div>{" "}
               <div>
@@ -2220,8 +2218,7 @@ export function HomePage() {
               </div>
               <h3>Book</h3>
               <p>
-                Call or WhatsApp {phonesDisplay.primary}, and we confirm your time.{" "}
-                <span className="chip">Confirm how fast</span>
+                Call or WhatsApp {phonesDisplay.primary}, and we confirm your time.
               </p>
             </div>{" "}
             <div className="js" data-rv={true} style={{ "--d": ".12s" }}>
@@ -2595,8 +2592,7 @@ export function HomePage() {
               </summary>
               <div className="a">
                 No. You can book directly by phone or WhatsApp. If another doctor has
-                written a letter or notes, please bring them.{" "}
-                <span className="chip">Confirm</span>
+                written a letter or notes, please bring them.
               </div>
             </details>{" "}
             <details>
@@ -2632,8 +2628,7 @@ export function HomePage() {
                 Is insurance or Ayushman Bharat accepted?<i></i>
               </summary>
               <div className="a">
-                Please call the clinic to check your plan before your visit.{" "}
-                <span className="chip">Confirm schemes</span>
+                Please call the clinic to check your plan before your visit.
               </div>
             </details>{" "}
             <details>
