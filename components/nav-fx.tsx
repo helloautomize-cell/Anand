@@ -92,10 +92,14 @@ function applyHere(pathname: string) {
   document.querySelectorAll<HTMLElement>(".nav a").forEach((a) => {
     const href = a.getAttribute("href") ?? "";
     const isMi = a.classList.contains("mi");
-    a.classList.toggle(isMi ? "here" : "on", href === pn);
+    a.classList.toggle(
+      isMi ? "here" : "on",
+      href === pn || (href === "/answers/" && pn.startsWith("/answers/"))
+    );
   });
   document.querySelectorAll<HTMLElement>(".mm nav>a").forEach((a) => {
-    a.classList.toggle("on", a.getAttribute("href") === pn);
+    const h = a.getAttribute("href") ?? "";
+    a.classList.toggle("on", h === pn || (h === "/answers/" && pn.startsWith("/answers/")));
   });
   const dd = document.querySelector(".nav .dd");
   dd?.classList.toggle("on", pn.startsWith("/treatments/"));

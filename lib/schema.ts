@@ -111,7 +111,7 @@ export function clinicSchema() {
     url: abs("/"),
     image: abs("/img/signboard.webp"),
     logo: LOGO,
-    telephone: [site.phones.primary, site.phones.secondary],
+    telephone: site.phones.primary,
     email: site.email,
     priceRange: PRICE_RANGE,
     currenciesAccepted: "INR",

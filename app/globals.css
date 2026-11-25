@@ -139,3 +139,19 @@ html:not(.jsok) .cur {
 html[data-env="prod"] .chip {
   display: none !important;
 }
+
+/* main nav: keep items on one line when the Answers link is added */
+.nav > a,
+.nav .ddb,
+.hdr .bar > .btn {
+  white-space: nowrap;
+}
+@media (min-width: 1101px) and (max-width: 1260px) {
+  .nav {
+    gap: 0;
+  }
+  .nav > a,
+  .nav .ddb {
+    padding: 8px 10px;
+  }
+}
