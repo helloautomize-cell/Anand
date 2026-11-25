@@ -3,6 +3,7 @@ import { waLink, WA_HOME } from "@/lib/whatsapp";
 import { phonesDisplay, TEL_PRIMARY } from "@/lib/site";
 import DATA from "@/data/interactive.json";
 import { ReviewedBy } from "@/components/reviewed";
+import { TreatmentGuide, FaqList } from "@/components/guide";
 
 const CHK = DATA.checklists["follow-up-care"];
 export function TreatmentFollowUpCarePage() {
@@ -497,6 +498,7 @@ export function TreatmentFollowUpCarePage() {
           </div>{" "}
         </div>{" "}
       </section>{" "}
+      <TreatmentGuide slug="follow-up-care" />{" "}
       <section id="tt-faq" data-hdr="l">
         {" "}
         <div className="wrap fgrid">
@@ -518,54 +520,7 @@ export function TreatmentFollowUpCarePage() {
               anything else on WhatsApp.
             </p>
           </div>{" "}
-          <div>
-            <details open={true}>
-              <summary>
-                When is my first follow-up?<i></i>
-              </summary>
-              <div className="a">
-                Usually soon after discharge. The exact date will be written on your
-                discharge summary. <span className="chip">Confirm</span>
-              </div>
-            </details>
-            <details>
-              <summary>
-                When can I drive again?<i></i>
-              </summary>
-              <div className="a">
-                It depends on the surgery and your recovery. I will tell you at
-                your follow-up.
-              </div>
-            </details>
-            <details>
-              <summary>
-                When can I go back to work?<i></i>
-              </summary>
-              <div className="a">
-                It depends on the kind of work you do and how you are healing. You will
-                get guidance for your situation.
-              </div>
-            </details>
-            <details>
-              <summary>
-                What if I feel unwell at night?<i></i>
-              </summary>
-              <div className="a">
-                For chest pain, severe breathlessness or fainting, call 108 or 112
-                straight away and go to the nearest emergency department.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Is insurance accepted?<i></i>
-              </summary>
-              <div className="a">
-                Many insurance plans cover these treatments, subject to the terms of your
-                policy. Please call the clinic to check your plan.{" "}
-                <span className="chip">Confirm</span>
-              </div>
-            </details>
-          </div>{" "}
+          <FaqList slug="follow-up-care" />{" "}
         </div>{" "}
       </section>{" "}
       <section id="tt-rel" data-hdr="l">

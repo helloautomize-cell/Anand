@@ -3,6 +3,7 @@ import { waLink, WA_HOME } from "@/lib/whatsapp";
 import { phonesDisplay, TEL_PRIMARY } from "@/lib/site";
 import DATA from "@/data/interactive.json";
 import { ReviewedBy } from "@/components/reviewed";
+import { TreatmentGuide, FaqList } from "@/components/guide";
 
 const CHK = DATA.checklists["valve-surgery"];
 export function TreatmentValveSurgeryPage() {
@@ -512,6 +513,7 @@ export function TreatmentValveSurgeryPage() {
           </div>{" "}
         </div>{" "}
       </section>{" "}
+      <TreatmentGuide slug="valve-surgery" />{" "}
       <section id="tt-faq" data-hdr="l">
         {" "}
         <div className="wrap fgrid">
@@ -533,56 +535,7 @@ export function TreatmentValveSurgeryPage() {
               on WhatsApp.
             </p>
           </div>{" "}
-          <div>
-            <details open={true}>
-              <summary>
-                Repair or replacement, which is better?<i></i>
-              </summary>
-              <div className="a">
-                Where a valve can be repaired well, repair is often preferred, but it is
-                not always possible. The choice depends on the valve and how it is
-                damaged, and it is explained before surgery.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Mechanical or tissue valve?<i></i>
-              </summary>
-              <div className="a">
-                Mechanical valves are durable but need lifelong blood thinners. Tissue
-                valves usually do not need them long term but may wear out over time. Age,
-                lifestyle and plans for pregnancy all matter.
-              </div>
-            </details>
-            <details>
-              <summary>
-                What is rheumatic heart disease?<i></i>
-              </summary>
-              <div className="a">
-                It is valve damage left behind by rheumatic fever in childhood. It is
-                still common in India and often affects the mitral valve.
-              </div>
-            </details>
-            <details>
-              <summary>
-                How long is the hospital stay?<i></i>
-              </summary>
-              <div className="a">
-                It varies with your recovery and other conditions. You will get an
-                estimate at the consultation.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Is insurance accepted?<i></i>
-              </summary>
-              <div className="a">
-                Many insurance plans cover these treatments, subject to the terms of your
-                policy. Please call the clinic to check your plan.{" "}
-                <span className="chip">Confirm</span>
-              </div>
-            </details>
-          </div>{" "}
+          <FaqList slug="valve-surgery" />{" "}
         </div>{" "}
       </section>{" "}
       <section id="tt-rel" data-hdr="l">

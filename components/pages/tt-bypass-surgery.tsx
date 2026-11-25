@@ -3,6 +3,7 @@ import { waLink, WA_HOME } from "@/lib/whatsapp";
 import { phonesDisplay, TEL_PRIMARY } from "@/lib/site";
 import DATA from "@/data/interactive.json";
 import { ReviewedBy } from "@/components/reviewed";
+import { TreatmentGuide, FaqList } from "@/components/guide";
 
 const CHK = DATA.checklists["bypass-surgery"];
 export function TreatmentBypassSurgeryPage() {
@@ -543,6 +544,7 @@ export function TreatmentBypassSurgeryPage() {
           </div>{" "}
         </div>{" "}
       </section>{" "}
+      <TreatmentGuide slug="bypass-surgery" />{" "}
       <section id="tt-faq" data-hdr="l">
         {" "}
         <div className="wrap fgrid">
@@ -564,68 +566,7 @@ export function TreatmentBypassSurgeryPage() {
               WhatsApp.
             </p>
           </div>{" "}
-          <div>
-            <details open={true}>
-              <summary>
-                Is bypass better than a stent?<i></i>
-              </summary>
-              <div className="a">
-                Neither is better for everyone. Stents suit some blockages, and bypass
-                suits others, often when several arteries are involved or the pattern is
-                complex. I explain both, and why one may suit you, before you
-                decide.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Will I be awake during the operation?<i></i>
-              </summary>
-              <div className="a">
-                No. Bypass surgery is done under general anaesthesia, so you are fully
-                asleep and feel nothing during the operation.
-              </div>
-            </details>
-            <details>
-              <summary>
-                How long do the grafts last?<i></i>
-              </summary>
-              <div className="a">
-                It varies from person to person. Taking your medicines, not smoking, and
-                keeping sugar, blood pressure and cholesterol in control all help protect
-                the grafts.
-              </div>
-            </details>
-            <details>
-              <summary>
-                How long will I be in hospital?<i></i>
-              </summary>
-              <div className="a">
-                It depends on your recovery and any other health conditions. You will get
-                a clear estimate at the consultation, along with a plan for the first
-                weeks at home.
-              </div>
-            </details>
-            <details>
-              <summary>
-                What is beating-heart bypass?<i></i>
-              </summary>
-              <div className="a">
-                Some bypass operations can be done while the heart keeps beating, without
-                the heart-lung machine. Whether it suits you depends on your arteries and
-                your heart, and it will be discussed with you.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Is insurance accepted?<i></i>
-              </summary>
-              <div className="a">
-                Many insurance plans cover heart surgery, subject to the terms of your
-                policy. Please call the clinic to check your plan.{" "}
-                <span className="chip">Confirm</span>
-              </div>
-            </details>
-          </div>{" "}
+          <FaqList slug="bypass-surgery" />{" "}
         </div>{" "}
       </section>{" "}
       <section id="tt-rel" data-hdr="l">

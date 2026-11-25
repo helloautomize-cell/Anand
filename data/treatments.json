@@ -3,32 +3,44 @@
     "slug": "bypass-surgery",
     "url": "/treatments/bypass-surgery/",
     "name": "Bypass surgery",
-    "title": "Bypass surgery (CABG) | Anand Heart Center Bhopal",
-    "description": "Bypass surgery (CABG) in Bhopal: when it is advised, how to prepare, what happens on the day and how recovery goes. Explained by Dr. Anand Yadav.",
+    "title": "Bypass Surgery (CABG) in Bhopal | Dr. Anand Yadav",
+    "description": "Heart bypass surgery (CABG) in Bhopal with Dr. Anand Yadav, cardiothoracic surgeon. When bypass beats a stent, the tests, the operation and recovery.",
     "faqs": [
       {
         "q": "Is bypass better than a stent?",
-        "a": "Neither is better for everyone. Stents suit some blockages, and bypass suits others, often when several arteries are involved or the pattern is complex. I explain both, and why one may suit you, before you decide."
+        "a": "Neither is better for everyone. A stent can suit one or two short blockages. Bypass is often preferred when several arteries are blocked, when the left main artery is involved, or in people with diabetes and multiple blockages. The choice is made on your angiography and overall health, and both options are explained before you decide."
       },
       {
-        "q": "Will I be awake during the operation?",
+        "q": "Will I be awake during bypass surgery?",
         "a": "No. Bypass surgery is done under general anaesthesia, so you are fully asleep and feel nothing during the operation."
       },
       {
-        "q": "How long do the grafts last?",
-        "a": "It varies from person to person. Taking your medicines, not smoking, and keeping sugar, blood pressure and cholesterol in control all help protect the grafts."
+        "q": "Is bypass surgery painful afterwards?",
+        "a": "There is soreness in the chest and, if a leg vein was used, in the leg. Pain medicines keep this under control. Most people find the pain settles a lot within the first two weeks."
       },
       {
-        "q": "How long will I be in hospital?",
-        "a": "It depends on your recovery and any other health conditions. You will get a clear estimate at the consultation, along with a plan for the first weeks at home."
+        "q": "When can I walk after bypass surgery?",
+        "a": "Usually within a day or two, with help from the nurses and physiotherapist. Walking early helps the lungs, circulation and recovery."
+      },
+      {
+        "q": "Can bypass surgery be done twice?",
+        "a": "Yes, a repeat bypass is possible in some people, but it is more complex. This is one reason why protecting the grafts with medicines and lifestyle changes matters so much."
+      },
+      {
+        "q": "Can I live a normal life after bypass surgery?",
+        "a": "Most people return to their normal activities, work and travel after recovery. Regular medicines, follow-up and a heart-healthy lifestyle are part of that normal life."
       },
       {
         "q": "What is beating-heart bypass?",
-        "a": "Some bypass operations can be done while the heart keeps beating, without the heart-lung machine. Whether it suits you depends on your arteries and your heart, and it will be discussed with you."
+        "a": "It is bypass surgery done while the heart keeps beating, without the heart-lung machine. Whether it suits you depends on your arteries and heart, and it will be discussed with you."
       },
       {
-        "q": "Is insurance accepted?",
-        "a": "Many insurance plans cover heart surgery, subject to the terms of your policy. Please call the clinic to check your plan."
+        "q": "Do I need a referral to see Dr. Yadav?",
+        "a": "No. You can book directly on WhatsApp or by phone. Please bring your angiography CD, reports and a list of your current medicines."
+      },
+      {
+        "q": "Is insurance accepted for bypass surgery?",
+        "a": "Many insurance plans and government schemes cover heart surgery, subject to their terms. Please call the clinic to check your plan."
       }
     ]
   },
@@ -36,28 +48,40 @@
     "slug": "angioplasty",
     "url": "/treatments/angioplasty/",
     "name": "Angioplasty and stents",
-    "title": "Angioplasty and stents | Anand Heart Center Bhopal",
-    "description": "Angioplasty and stents in Bhopal: how a stent works, when bypass may suit you better, and what to expect before and after.",
+    "title": "Angioplasty and Stents in Bhopal: Stent or Bypass?",
+    "description": "Angioplasty and stents in Bhopal explained: how a stent works, when bypass suits you better, recovery and blood thinners. Second opinion with Dr. Anand Yadav.",
     "faqs": [
       {
-        "q": "Stent or bypass, which is right for me?",
-        "a": "It depends on how many arteries are narrowed, where, and your other health conditions. I am a heart surgeon who explains both options plainly, so you can decide with the full picture."
+        "q": "Will I be awake during angioplasty?",
+        "a": "Yes, usually. A local anaesthetic numbs the wrist or groin, and you may be given medicine to relax. You can speak to the team during the procedure."
       },
       {
-        "q": "Will I be awake?",
-        "a": "Yes, usually. A local anaesthetic numbs the wrist or groin and you may be given something to relax."
+        "q": "Is angioplasty painful?",
+        "a": "The numbing injection stings briefly. During balloon inflation, some people feel short-lived chest pressure. Most people find it much easier than they expected."
       },
       {
-        "q": "Can the artery narrow again?",
-        "a": "It can happen in some people. Taking your medicines and controlling risk factors lowers the chance, and follow-up visits help catch it early."
+        "q": "How many stents can be put in one person?",
+        "a": "There is no fixed number. When many stents would be needed, or the disease is spread across several arteries, bypass surgery is often considered instead. This is one of the reasons to discuss both options."
+      },
+      {
+        "q": "Can I travel or fly after a stent?",
+        "a": "Most people can travel after a planned angioplasty once they are feeling well and their doctor agrees. After a heart attack, wait until you are advised it is safe."
+      },
+      {
+        "q": "Can a stent come out or move?",
+        "a": "Once placed, a stent is pressed into the artery wall and becomes part of it over time. It does not move out."
+      },
+      {
+        "q": "Can I have an MRI scan with a stent?",
+        "a": "Most modern coronary stents are safe for MRI. Tell the scan centre that you have a stent and show your stent card."
       },
       {
         "q": "How soon can I go home?",
-        "a": "Often within a short stay, depending on how the procedure went and your overall health. You will get clear instructions before discharge."
+        "a": "Often within a day after a planned procedure, depending on how it went and your overall health. You will get clear instructions before discharge."
       },
       {
-        "q": "Is insurance accepted?",
-        "a": "Many insurance plans cover these treatments, subject to the terms of your policy. Please call the clinic to check your plan."
+        "q": "Is insurance accepted for angioplasty?",
+        "a": "Many insurance plans and government schemes cover these treatments, subject to the terms of your policy. Please call the clinic to check your plan."
       }
     ]
   },
@@ -65,28 +89,36 @@
     "slug": "valve-surgery",
     "url": "/treatments/valve-surgery/",
     "name": "Valve repair and replacement",
-    "title": "Heart valve surgery | Anand Heart Center Bhopal",
-    "description": "Heart valve repair and replacement in Bhopal: signs of a valve problem, the tests, the surgery and recovery, explained plainly.",
+    "title": "Heart Valve Surgery in Bhopal: Repair and Replacement",
+    "description": "Heart valve repair and replacement in Bhopal with Dr. Anand Yadav: signs, echo tests, mechanical or tissue valves, surgery and recovery explained plainly.",
     "faqs": [
       {
-        "q": "Repair or replacement, which is better?",
-        "a": "Where a valve can be repaired well, repair is often preferred, but it is not always possible. The choice depends on the valve and how it is damaged, and it is explained before surgery."
+        "q": "Can a heart valve be repaired instead of replaced?",
+        "a": "Often, yes, especially a leaking mitral or tricuspid valve. A narrow aortic valve or a badly scarred rheumatic valve usually needs replacement. The echo and, finally, the surgeon's view during the operation decide this."
       },
       {
-        "q": "Mechanical or tissue valve?",
-        "a": "Mechanical valves are durable but need lifelong blood thinners. Tissue valves usually do not need them long term but may wear out over time. Age, lifestyle and plans for pregnancy all matter."
+        "q": "How long does a replacement valve last?",
+        "a": "Mechanical valves are designed to last a lifetime. Tissue valves can wear out over years, sooner in younger people. Your surgeon will explain what to expect for your age."
       },
       {
-        "q": "What is rheumatic heart disease?",
-        "a": "It is valve damage left behind by rheumatic fever in childhood. It is still common in India and often affects the mitral valve."
+        "q": "Will I need blood thinners after valve surgery?",
+        "a": "With a mechanical valve, yes, for life. With a tissue valve or a repair, blood thinners are often needed only for a short period, unless you have another reason such as an irregular heartbeat."
       },
       {
-        "q": "How long is the hospital stay?",
-        "a": "It varies with your recovery and other conditions. You will get an estimate at the consultation."
+        "q": "Can women have children after valve surgery?",
+        "a": "Many do, with careful planning. The type of valve and the blood thinner matter a great deal during pregnancy, so this must be discussed before surgery and before planning a pregnancy."
       },
       {
-        "q": "Is insurance accepted?",
-        "a": "Many insurance plans cover these treatments, subject to the terms of your policy. Please call the clinic to check your plan."
+        "q": "Is the clicking of a mechanical valve normal?",
+        "a": "Yes. Most people stop noticing it after some weeks."
+      },
+      {
+        "q": "Is a valve problem always due to rheumatic fever?",
+        "a": "No. Rheumatic disease is common in India, but valves can also be affected by age, a valve shape present from birth, infection or an enlarged heart."
+      },
+      {
+        "q": "Is insurance accepted for valve surgery?",
+        "a": "Many insurance plans and government schemes cover valve surgery, subject to their terms. Please call the clinic to check your plan."
       }
     ]
   },
@@ -94,28 +126,36 @@
     "slug": "childrens-heart-surgery",
     "url": "/treatments/childrens-heart-surgery/",
     "name": "Children's heart surgery",
-    "title": "Children's heart surgery | Anand Heart Center Bhopal",
-    "description": "Children's heart surgery in Bhopal: congenital heart conditions, what parents can expect and how Dr. Yadav guides the family.",
+    "title": "Children's Heart Surgery in Bhopal: Hole in the Heart and More",
+    "description": "Children's heart surgery in Bhopal: hole in the heart (ASD, VSD), PDA, tetralogy of Fallot. Tests, surgery, recovery and clear guidance for parents.",
     "faqs": [
       {
-        "q": "Does every hole in the heart need surgery?",
-        "a": "No. Some small holes close on their own. Others need a repair. I will explain which applies to your child and why."
+        "q": "Can a hole in the heart close on its own?",
+        "a": "Many small VSDs and some small ASDs close on their own in early childhood. Larger holes usually do not and may need a device or surgery. Regular echo checks show whether a hole is closing."
       },
       {
-        "q": "Is my child too young for surgery?",
-        "a": "Heart surgery can be done at any age, including in newborns, when it is needed. The right timing depends on the condition."
+        "q": "What is the right age for surgery?",
+        "a": "It depends on the condition. Some need treatment in the first months of life; others can wait until later. The timing is decided on the echo, the child's growth and symptoms."
       },
       {
-        "q": "Can parents stay with the child?",
-        "a": "Parents are kept informed throughout and can be with their child as much as the hospital allows."
+        "q": "Will my child live a normal life after surgery?",
+        "a": "Many children treated for common conditions such as ASD, VSD or PDA go on to lead normal, active lives. Children with complex conditions also do well in many cases, but they need lifelong follow-up."
       },
       {
-        "q": "Will my child live a normal life?",
-        "a": "Many children go on to live active lives after repair. Follow-up as they grow is important."
+        "q": "Can the hole be closed without an operation?",
+        "a": "Many ASDs and PDAs, and some VSDs, can be closed with a device through a vein, without opening the chest. Suitability depends on the size, shape and position of the hole."
       },
       {
-        "q": "Is insurance accepted?",
-        "a": "Many insurance plans cover these treatments, subject to the terms of your policy. Please call the clinic to check your plan."
+        "q": "Did I cause my child's heart problem?",
+        "a": "In most cases, no cause is found. It is very rarely linked to anything parents did. Some conditions are more common with certain genetic syndromes or illnesses in pregnancy, and your doctor can explain if that applies."
+      },
+      {
+        "q": "Can my child play sports after surgery?",
+        "a": "Most children can return to normal play and sports after recovery. For some conditions, specific advice is given. Ask at follow-up."
+      },
+      {
+        "q": "Is insurance or a government scheme accepted?",
+        "a": "Many insurance plans and government schemes, including RBSK for eligible children, cover congenital heart treatment. Please call the clinic to check."
       }
     ]
   },
@@ -123,28 +163,32 @@
     "slug": "minimally-invasive-surgery",
     "url": "/treatments/minimally-invasive-surgery/",
     "name": "Minimally invasive surgery",
-    "title": "Minimally invasive heart surgery | Anand Heart Center Bhopal",
-    "description": "Minimally invasive heart surgery in Bhopal: smaller cuts, who it suits and what recovery looks like.",
+    "title": "Minimally Invasive Heart Surgery in Bhopal (MICS)",
+    "description": "Minimally invasive heart surgery in Bhopal: smaller cuts for valve repair, hole-in-the-heart closure and some bypass. Who it suits and what recovery is like.",
     "faqs": [
       {
-        "q": "Is keyhole surgery suitable for everyone?",
-        "a": "No. It depends on the condition, your anatomy and your overall health. Standard surgery is still the right choice for many people."
+        "q": "Is minimally invasive heart surgery the same as keyhole surgery?",
+        "a": "People often call it that. The opening is smaller than in traditional surgery, but it is still a full heart operation under general anaesthesia, usually with the heart-lung machine."
       },
       {
-        "q": "Is it safer than standard surgery?",
-        "a": "Not automatically. Both have benefits and risks. The aim is to choose the approach that is right for you."
+        "q": "Is minimally invasive surgery safer than traditional surgery?",
+        "a": "Not automatically. When a patient is suitable, results are comparable and recovery may be quicker. When a patient is not suitable, the traditional approach is the safer choice. Suitability is the key."
       },
       {
-        "q": "Will the scar be smaller?",
-        "a": "Usually the cut is smaller and placed at the side of the chest. Where exactly depends on the operation."
+        "q": "Can bypass surgery be done through a small cut?",
+        "a": "For one or sometimes two arteries, often the main artery on the front of the heart, yes (MIDCAB). Bypass of several arteries is usually done through a full sternotomy."
       },
       {
-        "q": "Is recovery faster?",
-        "a": "Some people return to activity sooner, but this varies. You will get guidance based on your own recovery."
+        "q": "Will I have a smaller scar?",
+        "a": "Yes, usually a few centimetres on the side of the chest, or a shorter scar on the front for a mini-sternotomy. In women, the side cut can often be placed under the breast fold."
+      },
+      {
+        "q": "How soon can I go back to work?",
+        "a": "Many people return to desk work within a few weeks. Heavier work takes longer. Your surgeon will advise based on your recovery."
       },
       {
         "q": "Is insurance accepted?",
-        "a": "Many insurance plans cover these treatments, subject to the terms of your policy. Please call the clinic to check your plan."
+        "a": "Many insurance plans and government schemes cover heart surgery, subject to their terms. Please call the clinic to check your plan."
       }
     ]
   },
@@ -152,28 +196,36 @@
     "slug": "vascular-surgery",
     "url": "/treatments/vascular-surgery/",
     "name": "Vascular surgery",
-    "title": "Vascular surgery | Anand Heart Center Bhopal",
-    "description": "Vascular surgery in Bhopal for blocked leg arteries, aneurysms and varicose veins. Signs to watch and treatment options.",
+    "title": "Vascular Surgery in Bhopal: Leg Artery Blockage, Varicose Veins",
+    "description": "Vascular surgery in Bhopal for blocked leg arteries, diabetic foot, varicose veins, aortic aneurysm and dialysis fistula. Signs, tests and treatment options.",
     "faqs": [
       {
         "q": "Does leg pain on walking always need surgery?",
-        "a": "No. Many people improve with medicines, stopping smoking and a walking plan. Surgery or a procedure is advised when these are not enough."
+        "a": "No. Many people improve with stopping smoking, a walking plan and medicines. A procedure or surgery is advised when these are not enough, or when there is rest pain, a non-healing wound or gangrene."
       },
       {
         "q": "Are varicose veins dangerous?",
-        "a": "Often they cause aching and swelling. Sometimes they lead to skin changes or ulcers, which need treatment."
+        "a": "Often they cause aching and swelling. Sometimes they lead to skin changes, ulcers or bleeding, which need treatment. They are rarely dangerous on their own, but a Doppler check is sensible if you have symptoms."
       },
       {
-        "q": "What is an aneurysm?",
-        "a": "It is a weak, bulging part of an artery. Small ones are watched with scans, larger ones may need repair."
+        "q": "Is laser treatment for varicose veins a day procedure?",
+        "a": "Usually, yes. It is done under local anaesthesia, and most people walk out the same day and return to light activities quickly."
       },
       {
-        "q": "Why does diabetes matter for my feet?",
-        "a": "Diabetes can affect both the blood supply and feeling in the feet, so small wounds need early attention."
+        "q": "What size of aneurysm needs repair?",
+        "a": "It depends on the location, how fast it is growing, symptoms and your health. Small aneurysms are watched with scans; larger ones are usually repaired. Your surgeon will explain the measurements in your report."
+      },
+      {
+        "q": "How long does a fistula take before dialysis can start?",
+        "a": "Usually several weeks, as the vein needs time to grow stronger. This is why it should be planned early."
+      },
+      {
+        "q": "Why does a vascular surgeon check my heart too?",
+        "a": "Narrowed arteries in the legs often mean the heart and neck arteries may be affected too. Checking them helps prevent heart attack and stroke."
       },
       {
         "q": "Is insurance accepted?",
-        "a": "Many insurance plans cover these treatments, subject to the terms of your policy. Please call the clinic to check your plan."
+        "a": "Many insurance plans and government schemes cover vascular treatment, subject to their terms. Please call the clinic to check your plan."
       }
     ]
   },
@@ -181,28 +233,36 @@
     "slug": "lung-and-chest-surgery",
     "url": "/treatments/lung-and-chest-surgery/",
     "name": "Lung and chest surgery",
-    "title": "Lung and chest surgery | Anand Heart Center Bhopal",
-    "description": "Lung and chest surgery in Bhopal: lung lesions, fluid or air around the lung and chest injuries. Tests, surgery and recovery.",
+    "title": "Lung and Chest Surgery in Bhopal: VATS, Empyema, Lung Nodules",
+    "description": "Lung and chest surgery in Bhopal for lung nodules, fluid or pus around the lung, collapsed lung and chest injuries. Keyhole (VATS) and open surgery explained.",
     "faqs": [
       {
-        "q": "Will I be able to breathe normally after lung surgery?",
-        "a": "Most people adapt well, but it depends on how much lung is involved and your lung function before surgery. This is tested and explained first."
+        "q": "Is every spot on a lung scan cancer?",
+        "a": "No. Most small lung nodules are not cancer, and many are scars from old infections such as TB. The size, shape and growth over time help decide what to do next."
       },
       {
-        "q": "What is a chest drain?",
-        "a": "A soft tube that lets air or fluid out of the chest so the lung can expand. It is removed once it is no longer needed."
+        "q": "Can lung surgery be done through small cuts?",
+        "a": "Many operations can be done by VATS, through small cuts with a camera. Some need open surgery. Your scans and the type of operation decide this."
       },
       {
-        "q": "Is every lung shadow cancer?",
-        "a": "No. Shadows have many causes, including infection. Tests help find the cause before any decision."
+        "q": "Can I live a normal life after part of a lung is removed?",
+        "a": "Many people do. Lung function tests before surgery help make sure enough healthy lung will remain. Breathing exercises and staying active help after surgery."
       },
       {
-        "q": "How long is the hospital stay?",
-        "a": "It depends on the operation and your recovery. You will get an estimate at the consultation."
+        "q": "Why has fluid come back in my chest after draining it?",
+        "a": "Fluid can come back if the cause is still active or if pus has thickened and formed pockets. Sometimes surgery is needed to clear it fully and let the lung expand."
+      },
+      {
+        "q": "Do I need surgery for a collapsed lung?",
+        "a": "Not always. Surgery is usually advised if the lung keeps collapsing, the leak does not stop, or in certain situations. Many first episodes are treated without an operation."
+      },
+      {
+        "q": "How long will the chest tube stay?",
+        "a": "Usually a few days, until the air leak stops and the fluid drainage reduces."
       },
       {
         "q": "Is insurance accepted?",
-        "a": "Many insurance plans cover these treatments, subject to the terms of your policy. Please call the clinic to check your plan."
+        "a": "Many insurance plans and government schemes cover chest surgery, subject to their terms. Please call the clinic to check your plan."
       }
     ]
   },
@@ -210,28 +270,32 @@
     "slug": "check-ups-second-opinion",
     "url": "/treatments/check-ups-second-opinion/",
     "name": "Check-ups and second opinions",
-    "title": "Check-ups and second opinion | Anand Heart Center Bhopal",
-    "description": "Heart check-ups and second opinions in Bhopal. ECG, echo and TMT at the clinic, and a clear review of reports you already have.",
+    "title": "Heart Check-up and Second Opinion in Bhopal | ECG, Echo, TMT",
+    "description": "Heart check-up in Bhopal with ECG, echo and TMT at the clinic, and a second opinion before bypass, stent or valve surgery. Who should get checked.",
     "faqs": [
       {
-        "q": "Is a second opinion rude to my current doctor?",
-        "a": "No. A second opinion is a normal and sensible step before a big decision."
+        "q": "Do I need a referral for a heart check-up?",
+        "a": "No. You can book directly on WhatsApp or by phone. If another doctor has written notes or a letter, please bring them."
       },
       {
-        "q": "Will I be pushed into surgery?",
-        "a": "No. Surgery is advised only when it is the right option, and you can take time to decide."
+        "q": "Is an ECG enough to rule out heart disease?",
+        "a": "No. A normal ECG at rest does not rule out blocked arteries. A TMT, echo or other tests may be needed depending on your symptoms and risk."
       },
       {
-        "q": "Can my reports be reviewed on WhatsApp?",
-        "a": "You can share them on WhatsApp, and the clinic will tell you how the review works."
+        "q": "Can I get a second opinion without visiting?",
+        "a": "You can send your reports on WhatsApp first. For a proper opinion, a consultation is usually needed, because your history and examination matter as much as the reports."
       },
       {
-        "q": "Do I need a referral?",
-        "a": "No. You can book directly by phone or WhatsApp."
+        "q": "Will a second opinion delay my treatment?",
+        "a": "Usually only briefly. If the reports show your condition is urgent, you will be told so clearly and advised to act without delay."
       },
       {
-        "q": "Is insurance accepted?",
-        "a": "Many insurance plans cover these treatments, subject to the terms of your policy. Please call the clinic to check your plan."
+        "q": "My stress test (TMT) was positive. Does that mean I need a stent or bypass?",
+        "a": "Not necessarily. A positive TMT suggests reduced blood flow during effort. Further tests show how serious it is, and many people are treated with medicines alone."
+      },
+      {
+        "q": "Can the clinic do my pre-surgery heart fitness check?",
+        "a": "Yes. ECG, echo and TMT can be done at the clinic, and Dr. Yadav can review your fitness for another operation."
       }
     ]
   },
@@ -239,28 +303,36 @@
     "slug": "follow-up-care",
     "url": "/treatments/follow-up-care/",
     "name": "Follow-up care",
-    "title": "Follow-up care | Anand Heart Center Bhopal",
-    "description": "Follow-up care after heart surgery in Bhopal: wound checks, medicines, activity and when to call. Ongoing care with Dr. Anand Yadav.",
+    "title": "Follow-up Care After Heart Surgery in Bhopal | Rehab",
+    "description": "Follow-up care after bypass, valve, stent, lung or vascular surgery in Bhopal: wound care, medicines, INR, cardiac rehab and the warning signs to watch.",
     "faqs": [
       {
-        "q": "When is my first follow-up?",
-        "a": "Usually soon after discharge. The exact date will be written on your discharge summary."
+        "q": "How soon after discharge should I come for follow-up?",
+        "a": "Usually within one to two weeks, unless you are given a different date. Come sooner if you notice any warning signs."
       },
       {
-        "q": "When can I drive again?",
-        "a": "It depends on the surgery and your recovery. I will tell you at your follow-up."
+        "q": "How long will I need to take medicines after bypass or valve surgery?",
+        "a": "Some medicines, such as aspirin and statins after bypass, or warfarin after a mechanical valve, are usually lifelong. Others are reduced or stopped as you recover. Never stop any medicine on your own."
       },
       {
-        "q": "When can I go back to work?",
-        "a": "It depends on the kind of work you do and how you are healing. You will get guidance for your situation."
+        "q": "When can I have a bath after surgery?",
+        "a": "You will be told at discharge. Usually you can shower once the wound is dry and healing, avoiding soaking or scrubbing the wound."
       },
       {
-        "q": "What if I feel unwell at night?",
-        "a": "For chest pain, severe breathlessness or fainting, call 108 or 112 straight away and go to the nearest emergency department."
+        "q": "Can I sleep on my side after open heart surgery?",
+        "a": "Many people find sleeping on their back most comfortable for the first few weeks. Side sleeping is usually fine once it does not hurt and you are not putting strain on the breastbone."
       },
       {
-        "q": "Is insurance accepted?",
-        "a": "Many insurance plans cover these treatments, subject to the terms of your policy. Please call the clinic to check your plan."
+        "q": "When should I get an echo after valve surgery?",
+        "a": "Usually before discharge or soon after, and again at a set interval. After that, how often depends on the valve type and your heart function."
+      },
+      {
+        "q": "Can I take ayurvedic or herbal medicines after heart surgery?",
+        "a": "Please ask first. Some herbal medicines can affect blood thinners, blood pressure or sugar."
+      },
+      {
+        "q": "Is insurance accepted for follow-up visits?",
+        "a": "Some policies cover follow-up consultations and tests. Please check your policy, or call the clinic for help."
       }
     ]
   }

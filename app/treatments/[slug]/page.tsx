@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
 import "@/styles/treatment.css";
+import "@/styles/article.css";
+import { TocSpy } from "@/components/toc-spy";
 import type { ComponentType } from "react";
 import { notFound } from "next/navigation";
 import { pageMeta } from "@/lib/meta";
 import { abs } from "@/lib/site";
 import { JsonLd } from "@/components/json-ld";
 import {
-  clinicSchema,
-  physicianSchema,
-  websiteSchema,
+  entityNodes,
   breadcrumbSchema,
   faqSchema,
   pageNode,
   treatmentSchema,
+  treatmentConditions,
   jsonLd,
 } from "@/lib/schema";
 import { contentFileForUrl, loadContent, loadTreatments } from "@/lib/content";
@@ -86,21 +87,20 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     <>
       <JsonLd
         json={jsonLd([
-          clinicSchema(),
-          physicianSchema(),
-          websiteSchema(),
+          ...entityNodes(),
           breadcrumbSchema([
             { name: "Home", url: "/" },
             { name: "Treatments", url: "/treatments/" },
             { name: t.name, url: t.url },
           ]),
-          pageNode({ url: t.url, title: t.name, description: t.description, type: "MedicalWebPage", medical: true, mainEntity: `${abs(t.url)}#procedure` }),
+          pageNode({ url: t.url, title: t.name, headline: c.title.split("|")[0].trim(), description: t.description, type: "MedicalWebPage", medical: true, mainEntity: `${abs(t.url)}#procedure`, about: treatmentConditions(slug) }),
           treatmentSchema(t),
-          faqSchema(c.faqs),
+          faqSchema(c.faqs, t.url),
         ])}
       />
       <Body />
       <Fx />
+      <TocSpy />
     </>
   );
 }

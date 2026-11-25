@@ -74,7 +74,7 @@ export const openItems = [
 
 // SEO extras
 export const seo = {
-  medicalSpecialty: ["CardiovascularSurgery", "ThoracicSurgery", "VascularSurgery"],
+  medicalSpecialty: ["Cardiovascular", "Surgical", "Pulmonary"],
   alumniOf: [
     "Gandhi Medical College, Bhopal",
     "Grant Medical College and JJ Hospital, Mumbai",

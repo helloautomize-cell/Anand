@@ -113,6 +113,9 @@ export function Footer() {
                 <Link href="/treatments/follow-up-care/">After surgery</Link>
               </li>
               <li>
+                <Link href="/answers/">Patient answers</Link>
+              </li>
+              <li>
                 <Link href="/contact/">Contact and visit</Link>
               </li>
             </ul>

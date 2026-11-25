@@ -3,9 +3,7 @@ import "@/styles/legal.css";
 import { pageMeta } from "@/lib/meta";
 import { JsonLd } from "@/components/json-ld";
 import {
-  clinicSchema,
-  physicianSchema,
-  websiteSchema,
+  entityNodes,
   breadcrumbSchema,
   faqSchema,
   pageNode,
@@ -25,15 +23,13 @@ export default function Page() {
     <>
       <JsonLd
         json={jsonLd([
-          clinicSchema(),
-          physicianSchema(),
-          websiteSchema(),
+          ...entityNodes(),
           pageNode({ url: "/medical-disclaimer/", title: c.title, description: c.description }),
           breadcrumbSchema([
             { name: "Home", url: "/" },
             { name: "Medical disclaimer", url: "/medical-disclaimer/" },
           ]),
-          faqSchema(c.faqs),
+          faqSchema(c.faqs, "/medical-disclaimer/"),
         ])}
       />
       <DisclaimerPage />

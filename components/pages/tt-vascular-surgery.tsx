@@ -3,6 +3,7 @@ import { waLink, WA_HOME } from "@/lib/whatsapp";
 import { phonesDisplay, TEL_PRIMARY } from "@/lib/site";
 import DATA from "@/data/interactive.json";
 import { ReviewedBy } from "@/components/reviewed";
+import { TreatmentGuide, FaqList } from "@/components/guide";
 
 const CHK = DATA.checklists["vascular-surgery"];
 export function TreatmentVascularSurgeryPage() {
@@ -518,6 +519,7 @@ export function TreatmentVascularSurgeryPage() {
           </div>{" "}
         </div>{" "}
       </section>{" "}
+      <TreatmentGuide slug="vascular-surgery" />{" "}
       <section id="tt-faq" data-hdr="l">
         {" "}
         <div className="wrap fgrid">
@@ -539,54 +541,7 @@ export function TreatmentVascularSurgeryPage() {
               WhatsApp.
             </p>
           </div>{" "}
-          <div>
-            <details open={true}>
-              <summary>
-                Does leg pain on walking always need surgery?<i></i>
-              </summary>
-              <div className="a">
-                No. Many people improve with medicines, stopping smoking and a walking
-                plan. Surgery or a procedure is advised when these are not enough.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Are varicose veins dangerous?<i></i>
-              </summary>
-              <div className="a">
-                Often they cause aching and swelling. Sometimes they lead to skin changes
-                or ulcers, which need treatment.
-              </div>
-            </details>
-            <details>
-              <summary>
-                What is an aneurysm?<i></i>
-              </summary>
-              <div className="a">
-                It is a weak, bulging part of an artery. Small ones are watched with
-                scans, larger ones may need repair.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Why does diabetes matter for my feet?<i></i>
-              </summary>
-              <div className="a">
-                Diabetes can affect both the blood supply and feeling in the feet, so
-                small wounds need early attention.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Is insurance accepted?<i></i>
-              </summary>
-              <div className="a">
-                Many insurance plans cover these treatments, subject to the terms of your
-                policy. Please call the clinic to check your plan.{" "}
-                <span className="chip">Confirm</span>
-              </div>
-            </details>
-          </div>{" "}
+          <FaqList slug="vascular-surgery" />{" "}
         </div>{" "}
       </section>{" "}
       <section id="tt-rel" data-hdr="l">

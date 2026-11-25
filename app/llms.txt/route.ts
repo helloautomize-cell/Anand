@@ -1,16 +1,20 @@
 import { site, abs } from "@/lib/site";
 import { loadPages, loadTreatments } from "@/lib/content";
+import { loadAnswers } from "@/lib/answers";
 import { factsParagraph, keyFacts, questionsSection, REVIEWER_LINE, REG_CONFIRMED } from "@/lib/llms";
 
 export const dynamic = "force-static";
 
 export function GET() {
   const pages = loadPages()
-    .filter((p) => !p.url.startsWith("/treatments/") || p.url === "/treatments/")
+    .filter((p) => (!p.url.startsWith("/treatments/") || p.url === "/treatments/") && !/^\/answers\/.+/.test(p.url))
     .map((p) => `- [${p.url}](${abs(p.url)}): ${p.description}`)
     .join("\n");
   const treatments = loadTreatments()
     .map((t) => `- [${t.name}](${abs(t.url)}): ${t.description}`)
+    .join("\n");
+  const answers = loadAnswers()
+    .map((a) => `- [${a.h1}](${abs(a.url)}): ${a.description}`)
     .join("\n");
   const localWords = Object.entries(site.localWords)
     .map(([en, local]) => `- ${en}: ${local}`)
@@ -51,6 +55,10 @@ ${localWords}
 
 ## Treatments
 ${treatments}
+
+## Patient answers (one question per page, reviewed by Dr. Anand Yadav)
+Index: ${abs("/answers/")}
+${answers}
 
 ## Pages
 ${pages}

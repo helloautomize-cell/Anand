@@ -3,9 +3,7 @@ import "@/styles/contact.css";
 import { pageMeta } from "@/lib/meta";
 import { JsonLd } from "@/components/json-ld";
 import {
-  clinicSchema,
-  physicianSchema,
-  websiteSchema,
+  entityNodes,
   breadcrumbSchema,
   faqSchema,
   pageNode,
@@ -25,15 +23,13 @@ export default function Page() {
     <>
       <JsonLd
         json={jsonLd([
-          clinicSchema(),
-          physicianSchema(),
-          websiteSchema(),
+          ...entityNodes(),
           pageNode({ url: "/contact/", title: c.title, description: c.description, type: "ContactPage" }),
           breadcrumbSchema([
             { name: "Home", url: "/" },
             { name: "Contact", url: "/contact/" },
           ]),
-          faqSchema(c.faqs),
+          faqSchema(c.faqs, "/contact/"),
         ])}
       />
       <ContactPage />

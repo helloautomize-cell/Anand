@@ -3,6 +3,7 @@ import { waLink, WA_HOME } from "@/lib/whatsapp";
 import { phonesDisplay, TEL_PRIMARY } from "@/lib/site";
 import DATA from "@/data/interactive.json";
 import { ReviewedBy } from "@/components/reviewed";
+import { TreatmentGuide, FaqList } from "@/components/guide";
 
 const CHK = DATA.checklists["angioplasty"];
 export function TreatmentAngioplastyPage() {
@@ -523,6 +524,7 @@ export function TreatmentAngioplastyPage() {
           </div>{" "}
         </div>{" "}
       </section>{" "}
+      <TreatmentGuide slug="angioplasty" />{" "}
       <section id="tt-faq" data-hdr="l">
         {" "}
         <div className="wrap fgrid">
@@ -544,55 +546,7 @@ export function TreatmentAngioplastyPage() {
               WhatsApp.
             </p>
           </div>{" "}
-          <div>
-            <details open={true}>
-              <summary>
-                Stent or bypass, which is right for me?<i></i>
-              </summary>
-              <div className="a">
-                It depends on how many arteries are narrowed, where, and your other health
-                conditions. I am a heart surgeon who explains both options
-                plainly, so you can decide with the full picture.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Will I be awake?<i></i>
-              </summary>
-              <div className="a">
-                Yes, usually. A local anaesthetic numbs the wrist or groin and you may be
-                given something to relax.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Can the artery narrow again?<i></i>
-              </summary>
-              <div className="a">
-                It can happen in some people. Taking your medicines and controlling risk
-                factors lowers the chance, and follow-up visits help catch it early.
-              </div>
-            </details>
-            <details>
-              <summary>
-                How soon can I go home?<i></i>
-              </summary>
-              <div className="a">
-                Often within a short stay, depending on how the procedure went and your
-                overall health. You will get clear instructions before discharge.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Is insurance accepted?<i></i>
-              </summary>
-              <div className="a">
-                Many insurance plans cover these treatments, subject to the terms of your
-                policy. Please call the clinic to check your plan.{" "}
-                <span className="chip">Confirm</span>
-              </div>
-            </details>
-          </div>{" "}
+          <FaqList slug="angioplasty" />{" "}
         </div>{" "}
       </section>{" "}
       <section id="tt-rel" data-hdr="l">

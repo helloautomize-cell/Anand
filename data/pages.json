@@ -17,47 +17,202 @@
   {
     "url": "/treatments/bypass-surgery/",
     "template": "treatment",
-    "description": "Bypass surgery (CABG) in Bhopal: when it is advised, how to prepare, what happens on the day and how recovery goes. Explained by Dr. Anand Yadav."
+    "description": "Heart bypass surgery (CABG) in Bhopal with Dr. Anand Yadav, cardiothoracic surgeon. When bypass beats a stent, the tests, the operation and recovery."
   },
   {
     "url": "/treatments/angioplasty/",
     "template": "treatment",
-    "description": "Angioplasty and stents in Bhopal: how a stent works, when bypass may suit you better, and what to expect before and after."
+    "description": "Angioplasty and stents in Bhopal explained: how a stent works, when bypass suits you better, recovery and blood thinners. Second opinion with Dr. Anand Yadav."
   },
   {
     "url": "/treatments/valve-surgery/",
     "template": "treatment",
-    "description": "Heart valve repair and replacement in Bhopal: signs of a valve problem, the tests, the surgery and recovery, explained plainly."
+    "description": "Heart valve repair and replacement in Bhopal with Dr. Anand Yadav: signs, echo tests, mechanical or tissue valves, surgery and recovery explained plainly."
   },
   {
     "url": "/treatments/childrens-heart-surgery/",
     "template": "treatment",
-    "description": "Children's heart surgery in Bhopal: congenital heart conditions, what parents can expect and how Dr. Yadav guides the family."
+    "description": "Children's heart surgery in Bhopal: hole in the heart (ASD, VSD), PDA, tetralogy of Fallot. Tests, surgery, recovery and clear guidance for parents."
   },
   {
     "url": "/treatments/minimally-invasive-surgery/",
     "template": "treatment",
-    "description": "Minimally invasive heart surgery in Bhopal: smaller cuts, who it suits and what recovery looks like."
+    "description": "Minimally invasive heart surgery in Bhopal: smaller cuts for valve repair, hole-in-the-heart closure and some bypass. Who it suits and what recovery is like."
   },
   {
     "url": "/treatments/vascular-surgery/",
     "template": "treatment",
-    "description": "Vascular surgery in Bhopal for blocked leg arteries, aneurysms and varicose veins. Signs to watch and treatment options."
+    "description": "Vascular surgery in Bhopal for blocked leg arteries, diabetic foot, varicose veins, aortic aneurysm and dialysis fistula. Signs, tests and treatment options."
   },
   {
     "url": "/treatments/lung-and-chest-surgery/",
     "template": "treatment",
-    "description": "Lung and chest surgery in Bhopal: lung lesions, fluid or air around the lung and chest injuries. Tests, surgery and recovery."
+    "description": "Lung and chest surgery in Bhopal for lung nodules, fluid or pus around the lung, collapsed lung and chest injuries. Keyhole (VATS) and open surgery explained."
   },
   {
     "url": "/treatments/check-ups-second-opinion/",
     "template": "treatment",
-    "description": "Heart check-ups and second opinions in Bhopal. ECG, echo and TMT at the clinic, and a clear review of reports you already have."
+    "description": "Heart check-up in Bhopal with ECG, echo and TMT at the clinic, and a second opinion before bypass, stent or valve surgery. Who should get checked."
   },
   {
     "url": "/treatments/follow-up-care/",
     "template": "treatment",
-    "description": "Follow-up care after heart surgery in Bhopal: wound checks, medicines, activity and when to call. Ongoing care with Dr. Anand Yadav."
+    "description": "Follow-up care after bypass, valve, stent, lung or vascular surgery in Bhopal: wound care, medicines, INR, cardiac rehab and the warning signs to watch."
+  },
+  {
+    "url": "/answers/",
+    "template": "answers",
+    "description": "Clear answers to the questions patients and families ask about heart, lung and vascular surgery, reviewed by Dr. Anand Yadav."
+  },
+  {
+    "url": "/answers/bypass-surgery-three-blocked-arteries/",
+    "template": "answer",
+    "description": "Three blocked heart arteries do not always mean bypass surgery. Learn how heart surgeons decide between CABG, stents and medicines, from a Bhopal CTVS surgeon."
+  },
+  {
+    "url": "/answers/bypass-vs-stent-multiple-blockages/",
+    "template": "answer",
+    "description": "Bypass or stent when several heart arteries are blocked? A Bhopal heart surgeon compares results, recovery, repeat procedures and cost to help you decide."
+  },
+  {
+    "url": "/answers/is-angioplasty-always-necessary/",
+    "template": "answer",
+    "description": "A narrowed heart artery does not always need angioplasty or a stent. A Bhopal heart surgeon explains when a stent helps, when medicines are enough and why."
+  },
+  {
+    "url": "/answers/blocked-arteries-without-surgery/",
+    "template": "answer",
+    "description": "Many blocked heart arteries can be treated with medicines and lifestyle change. A Bhopal heart surgeon explains when that works and when an operation is needed."
+  },
+  {
+    "url": "/answers/bypass-surgery-cost-bhopal/",
+    "template": "answer",
+    "description": "Bypass surgery cost in Bhopal varies with the hospital, ICU stay, grafts and health conditions. A heart surgeon explains approximate ranges and what to ask."
+  },
+  {
+    "url": "/answers/bypass-surgery-recovery-timeline/",
+    "template": "answer",
+    "description": "How long is recovery after bypass surgery? A Bhopal heart surgeon explains hospital days, walking, driving, work and full recovery in a clear timeline."
+  },
+  {
+    "url": "/answers/bypass-surgery-elderly-parents/",
+    "template": "answer",
+    "description": "Bypass surgery can be safe for parents over 70 after careful risk assessment. A Bhopal heart surgeon explains risks, recovery and how families should decide."
+  },
+  {
+    "url": "/answers/angiography-blockage-what-next/",
+    "template": "answer",
+    "description": "Your angiography report shows a blockage. A Bhopal heart surgeon explains how to read it, what the percentages mean and the next steps before treatment."
+  },
+  {
+    "url": "/answers/valve-repair-vs-replacement/",
+    "template": "answer",
+    "description": "Valve repair or valve replacement? A Bhopal cardiothoracic surgeon explains how the decision is made, which valves can be repaired and what each means for you."
+  },
+  {
+    "url": "/answers/leaking-heart-valve/",
+    "template": "answer",
+    "description": "A leaking heart valve can become serious if severe leaks are left untreated. A Bhopal heart surgeon explains grades, symptoms, timing of surgery and specialists."
+  },
+  {
+    "url": "/answers/narrowed-heart-valve/",
+    "template": "answer",
+    "description": "Does a narrowed heart valve need replacement? A Bhopal heart surgeon explains aortic and mitral stenosis, warning signs, timing of surgery and alternatives."
+  },
+  {
+    "url": "/answers/mechanical-vs-tissue-valve/",
+    "template": "answer",
+    "description": "Mechanical or tissue heart valve? A Bhopal cardiac surgeon compares durability, warfarin, pregnancy, age and lifestyle so you can choose with confidence."
+  },
+  {
+    "url": "/answers/rheumatic-heart-disease-valve-surgery/",
+    "template": "answer",
+    "description": "Rheumatic heart disease damages heart valves years after childhood fever. A Bhopal heart surgeon explains when valve surgery is needed and what it involves."
+  },
+  {
+    "url": "/answers/congenital-heart-defect-surgery/",
+    "template": "answer",
+    "description": "Not every congenital heart defect needs surgery. A Bhopal heart surgeon explains which defects close on their own, which need a device and which need an operation."
+  },
+  {
+    "url": "/answers/newborn-heart-problem-specialist/",
+    "template": "answer",
+    "description": "Your newborn has been diagnosed with a heart problem. A Bhopal heart surgeon explains which specialist to see, tests needed, warning signs and next steps."
+  },
+  {
+    "url": "/answers/hole-in-the-heart-surgery/",
+    "template": "answer",
+    "description": "Does a hole in the heart need surgery? A Bhopal heart surgeon explains ASD, VSD and PDA, when holes close naturally and when device closure or surgery is needed."
+  },
+  {
+    "url": "/answers/child-heart-surgery-timing/",
+    "template": "answer",
+    "description": "Can a child with a heart defect wait for surgery? A Bhopal heart surgeon explains which defects need early surgery, which can wait and the risks of delay."
+  },
+  {
+    "url": "/answers/minimally-invasive-heart-surgery/",
+    "template": "answer",
+    "description": "Minimally invasive heart surgery uses smaller cuts for suitable patients. A Bhopal CTVS surgeon explains which operations qualify, benefits, limits and suitability."
+  },
+  {
+    "url": "/answers/minimally-invasive-surgery-recovery/",
+    "template": "answer",
+    "description": "Does minimally invasive heart surgery always mean faster recovery? A Bhopal heart surgeon explains realistic recovery times, what helps and what to expect."
+  },
+  {
+    "url": "/answers/leg-artery-blockage-treatment/",
+    "template": "answer",
+    "description": "Reduced blood flow in leg arteries (peripheral artery disease) causes leg pain on walking. A Bhopal vascular surgeon explains tests, treatment and when surgery helps."
+  },
+  {
+    "url": "/answers/aneurysm-surgery-when-needed/",
+    "template": "answer",
+    "description": "Diagnosed with an aneurysm? A Bhopal vascular surgeon explains aortic aneurysm size limits, warning signs, open repair versus stent graft and which specialist to see."
+  },
+  {
+    "url": "/answers/varicose-veins-treatment/",
+    "template": "answer",
+    "description": "Do varicose veins need surgery? A Bhopal vascular surgeon explains symptoms, Doppler tests, stockings, laser and surgery, and when treatment is needed."
+  },
+  {
+    "url": "/answers/vascular-surgeon-vs-general-surgeon/",
+    "template": "answer",
+    "description": "Should you see a vascular surgeon or a general surgeon for a blood vessel problem? A Bhopal CTVS surgeon explains who treats what and how to choose."
+  },
+  {
+    "url": "/answers/lung-chest-surgeon/",
+    "template": "answer",
+    "description": "Advised lung or chest surgery? A Bhopal cardiothoracic surgeon explains who operates on the lungs, pleura and chest wall, common operations and keyhole options."
+  },
+  {
+    "url": "/answers/pleural-effusion-empyema-surgery/",
+    "template": "answer",
+    "description": "Pleural effusion or empyema (pus around the lungs) sometimes needs surgery. A Bhopal chest surgeon explains drainage, VATS, decortication and when to act."
+  },
+  {
+    "url": "/answers/lung-nodule-surgery/",
+    "template": "answer",
+    "description": "A spot or nodule on your lung CT scan is often harmless. A Bhopal chest surgeon explains nodule size, follow-up scans, biopsy and when surgery is advised."
+  },
+  {
+    "url": "/answers/cardiologist-vs-cardiothoracic-surgeon/",
+    "template": "answer",
+    "description": "Advised heart surgery? A Bhopal CTVS surgeon explains the difference between a cardiologist and a cardiothoracic surgeon, and when to see each one."
+  },
+  {
+    "url": "/answers/second-opinion-heart-surgery/",
+    "template": "answer",
+    "description": "How to get a second opinion before heart surgery in Bhopal: what reports to bring, questions to ask and how a CTVS surgeon reviews your angiography and echo."
+  },
+  {
+    "url": "/answers/follow-up-care-after-heart-surgery/",
+    "template": "answer",
+    "description": "What follow-up care is needed after heart surgery? A Bhopal heart surgeon explains review visits, tests, cardiac rehab, medicines and warning signs."
+  },
+  {
+    "url": "/answers/diet-after-heart-surgery/",
+    "template": "answer",
+    "description": "What should you eat after heart surgery? A Bhopal heart surgeon explains a practical Indian diet for recovery: protein, oil, salt, sweets and sample meals."
   },
   {
     "url": "/symptoms/",

@@ -4,9 +4,7 @@ import "@/styles/treatments.css";
 import { pageMeta } from "@/lib/meta";
 import { JsonLd } from "@/components/json-ld";
 import {
-  clinicSchema,
-  physicianSchema,
-  websiteSchema,
+  entityNodes,
   breadcrumbSchema,
   faqSchema,
   pageNode,
@@ -28,16 +26,14 @@ export default function Page() {
     <>
       <JsonLd
         json={jsonLd([
-          clinicSchema(),
-          physicianSchema(),
-          websiteSchema(),
+          ...entityNodes(),
           pageNode({ url: "/treatments/", title: c.title, description: c.description, type: "CollectionPage" }),
           itemListSchema("/treatments/", items),
           breadcrumbSchema([
             { name: "Home", url: "/" },
             { name: "Treatments", url: "/treatments/" },
           ]),
-          faqSchema(c.faqs),
+          faqSchema(c.faqs, "/treatments/"),
         ])}
       />
       <TreatmentsPage />

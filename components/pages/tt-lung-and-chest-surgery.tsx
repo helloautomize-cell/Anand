@@ -3,6 +3,7 @@ import { waLink, WA_HOME } from "@/lib/whatsapp";
 import { phonesDisplay, TEL_PRIMARY } from "@/lib/site";
 import DATA from "@/data/interactive.json";
 import { ReviewedBy } from "@/components/reviewed";
+import { TreatmentGuide, FaqList } from "@/components/guide";
 
 const CHK = DATA.checklists["lung-and-chest-surgery"];
 export function TreatmentLungAndChestSurgeryPage() {
@@ -510,6 +511,7 @@ export function TreatmentLungAndChestSurgeryPage() {
           </div>{" "}
         </div>{" "}
       </section>{" "}
+      <TreatmentGuide slug="lung-and-chest-surgery" />{" "}
       <section id="tt-faq" data-hdr="l">
         {" "}
         <div className="wrap fgrid">
@@ -531,54 +533,7 @@ export function TreatmentLungAndChestSurgeryPage() {
               else on WhatsApp.
             </p>
           </div>{" "}
-          <div>
-            <details open={true}>
-              <summary>
-                Will I be able to breathe normally after lung surgery?<i></i>
-              </summary>
-              <div className="a">
-                Most people adapt well, but it depends on how much lung is involved and
-                your lung function before surgery. This is tested and explained first.
-              </div>
-            </details>
-            <details>
-              <summary>
-                What is a chest drain?<i></i>
-              </summary>
-              <div className="a">
-                A soft tube that lets air or fluid out of the chest so the lung can
-                expand. It is removed once it is no longer needed.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Is every lung shadow cancer?<i></i>
-              </summary>
-              <div className="a">
-                No. Shadows have many causes, including infection. Tests help find the
-                cause before any decision.
-              </div>
-            </details>
-            <details>
-              <summary>
-                How long is the hospital stay?<i></i>
-              </summary>
-              <div className="a">
-                It depends on the operation and your recovery. You will get an estimate at
-                the consultation.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Is insurance accepted?<i></i>
-              </summary>
-              <div className="a">
-                Many insurance plans cover these treatments, subject to the terms of your
-                policy. Please call the clinic to check your plan.{" "}
-                <span className="chip">Confirm</span>
-              </div>
-            </details>
-          </div>{" "}
+          <FaqList slug="lung-and-chest-surgery" />{" "}
         </div>{" "}
       </section>{" "}
       <section id="tt-rel" data-hdr="l">

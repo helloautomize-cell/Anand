@@ -16,6 +16,14 @@
       "FACC"
     ],
     "registration": "MPMC MP729",
+    "registrationCouncil": "Madhya Pradesh Medical Council",
+    "registrationNumber": "MP729",
+    "credentialsShort": "MBBS, MS, DNB, MCh (CTVS), FACC",
+    "currentRoles": [
+      { "name": "JK Hospital", "type": "Hospital", "role": "Cardiothoracic and vascular surgeon" },
+      { "name": "LN Medical College", "type": "CollegeOrUniversity", "role": "Associate Professor, Department of General Surgery" }
+    ],
+    "visitingHospitals": ["Carewell Hospital", "Manoria Hospital"],
     "languages": ["en", "hi"],
     "photo": "/img/dr-anand-yadav.webp"
   },

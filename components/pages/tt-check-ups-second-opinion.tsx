@@ -3,6 +3,7 @@ import { waLink, WA_HOME } from "@/lib/whatsapp";
 import { phonesDisplay, TEL_PRIMARY } from "@/lib/site";
 import DATA from "@/data/interactive.json";
 import { ReviewedBy } from "@/components/reviewed";
+import { TreatmentGuide, FaqList } from "@/components/guide";
 
 const CHK = DATA.checklists["check-ups-second-opinion"];
 export function TreatmentCheckUpsSecondOpinionPage() {
@@ -494,6 +495,7 @@ export function TreatmentCheckUpsSecondOpinionPage() {
           </div>{" "}
         </div>{" "}
       </section>{" "}
+      <TreatmentGuide slug="check-ups-second-opinion" />{" "}
       <section id="tt-faq" data-hdr="l">
         {" "}
         <div className="wrap fgrid">
@@ -515,50 +517,7 @@ export function TreatmentCheckUpsSecondOpinionPage() {
               anything else on WhatsApp.
             </p>
           </div>{" "}
-          <div>
-            <details open={true}>
-              <summary>
-                Is a second opinion rude to my current doctor?<i></i>
-              </summary>
-              <div className="a">
-                No. A second opinion is a normal and sensible step before a big decision.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Will I be pushed into surgery?<i></i>
-              </summary>
-              <div className="a">
-                No. Surgery is advised only when it is the right option, and you can take
-                time to decide.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Can my reports be reviewed on WhatsApp?<i></i>
-              </summary>
-              <div className="a">
-                You can share them on WhatsApp, and the clinic will tell you how the
-                review works. <span className="chip">Confirm</span>
-              </div>
-            </details>
-            <details>
-              <summary>
-                Do I need a referral?<i></i>
-              </summary>
-              <div className="a">No. You can book directly by phone or WhatsApp.</div>
-            </details>
-            <details>
-              <summary>
-                Is insurance accepted?<i></i>
-              </summary>
-              <div className="a">
-                Many insurance plans cover these treatments, subject to the terms of your
-                policy. Please call the clinic to check your plan.{" "}
-                <span className="chip">Confirm</span>
-              </div>
-            </details>
-          </div>{" "}
+          <FaqList slug="check-ups-second-opinion" />{" "}
         </div>{" "}
       </section>{" "}
       <section id="tt-rel" data-hdr="l">

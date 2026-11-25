@@ -3,6 +3,7 @@ import { waLink, WA_HOME } from "@/lib/whatsapp";
 import { phonesDisplay, TEL_PRIMARY } from "@/lib/site";
 import DATA from "@/data/interactive.json";
 import { ReviewedBy } from "@/components/reviewed";
+import { TreatmentGuide, FaqList } from "@/components/guide";
 
 const CHK = DATA.checklists["minimally-invasive-surgery"];
 export function TreatmentMinimallyInvasiveSurgeryPage() {
@@ -506,6 +507,7 @@ export function TreatmentMinimallyInvasiveSurgeryPage() {
           </div>{" "}
         </div>{" "}
       </section>{" "}
+      <TreatmentGuide slug="minimally-invasive-surgery" />{" "}
       <section id="tt-faq" data-hdr="l">
         {" "}
         <div className="wrap fgrid">
@@ -527,54 +529,7 @@ export function TreatmentMinimallyInvasiveSurgeryPage() {
               anything else on WhatsApp.
             </p>
           </div>{" "}
-          <div>
-            <details open={true}>
-              <summary>
-                Is keyhole surgery suitable for everyone?<i></i>
-              </summary>
-              <div className="a">
-                No. It depends on the condition, your anatomy and your overall health.
-                Standard surgery is still the right choice for many people.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Is it safer than standard surgery?<i></i>
-              </summary>
-              <div className="a">
-                Not automatically. Both have benefits and risks. The aim is to choose the
-                approach that is right for you.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Will the scar be smaller?<i></i>
-              </summary>
-              <div className="a">
-                Usually the cut is smaller and placed at the side of the chest. Where
-                exactly depends on the operation.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Is recovery faster?<i></i>
-              </summary>
-              <div className="a">
-                Some people return to activity sooner, but this varies. You will get
-                guidance based on your own recovery.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Is insurance accepted?<i></i>
-              </summary>
-              <div className="a">
-                Many insurance plans cover these treatments, subject to the terms of your
-                policy. Please call the clinic to check your plan.{" "}
-                <span className="chip">Confirm</span>
-              </div>
-            </details>
-          </div>{" "}
+          <FaqList slug="minimally-invasive-surgery" />{" "}
         </div>{" "}
       </section>{" "}
       <section id="tt-rel" data-hdr="l">

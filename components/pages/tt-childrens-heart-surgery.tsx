@@ -3,6 +3,7 @@ import { waLink, WA_HOME } from "@/lib/whatsapp";
 import { phonesDisplay, TEL_PRIMARY } from "@/lib/site";
 import DATA from "@/data/interactive.json";
 import { ReviewedBy } from "@/components/reviewed";
+import { TreatmentGuide, FaqList } from "@/components/guide";
 
 const CHK = DATA.checklists["childrens-heart-surgery"];
 export function TreatmentChildrensHeartSurgeryPage() {
@@ -512,6 +513,7 @@ export function TreatmentChildrensHeartSurgeryPage() {
           </div>{" "}
         </div>{" "}
       </section>{" "}
+      <TreatmentGuide slug="childrens-heart-surgery" />{" "}
       <section id="tt-faq" data-hdr="l">
         {" "}
         <div className="wrap fgrid">
@@ -533,54 +535,7 @@ export function TreatmentChildrensHeartSurgeryPage() {
               else on WhatsApp.
             </p>
           </div>{" "}
-          <div>
-            <details open={true}>
-              <summary>
-                Does every hole in the heart need surgery?<i></i>
-              </summary>
-              <div className="a">
-                No. Some small holes close on their own. Others need a repair. Dr. Yadav
-                will explain which applies to your child and why.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Is my child too young for surgery?<i></i>
-              </summary>
-              <div className="a">
-                Heart surgery can be done at any age, including in newborns, when it is
-                needed. The right timing depends on the condition.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Can parents stay with the child?<i></i>
-              </summary>
-              <div className="a">
-                Parents are kept informed throughout and can be with their child as much
-                as the hospital allows. <span className="chip">Confirm</span>
-              </div>
-            </details>
-            <details>
-              <summary>
-                Will my child live a normal life?<i></i>
-              </summary>
-              <div className="a">
-                Many children go on to live active lives after repair. Follow-up as they
-                grow is important.
-              </div>
-            </details>
-            <details>
-              <summary>
-                Is insurance accepted?<i></i>
-              </summary>
-              <div className="a">
-                Many insurance plans cover these treatments, subject to the terms of your
-                policy. Please call the clinic to check your plan.{" "}
-                <span className="chip">Confirm</span>
-              </div>
-            </details>
-          </div>{" "}
+          <FaqList slug="childrens-heart-surgery" />{" "}
         </div>{" "}
       </section>{" "}
       <section id="tt-rel" data-hdr="l">
