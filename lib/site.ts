@@ -56,7 +56,6 @@ export function openText(d: Date = istNow()): string {
 }
 
 export const openItems = [
-  "Medical Council registration number (MPMC MP729?)",
   "Year FACC was awarded",
   "Name of the hospital in Australia",
   "Names of the five other hospitals he has worked at",
