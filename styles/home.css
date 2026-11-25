@@ -2325,7 +2325,7 @@ html.intro {
   bottom: auto;
 }
 /* soft brand-palette grade on the portrait: warm glow on the face side,
-   teal blended into the panel at the edges (as on the Jindal hero) */
+   teal blended into the panel at the edges */
 .hpanel .por::after {
   content: "";
   position: absolute;

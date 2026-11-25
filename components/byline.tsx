@@ -61,7 +61,7 @@ export function Byline({
   );
 }
 
-/** "About the author" box, as on the Jindal site, without a photograph. */
+/** "About the author" box, without a photograph. */
 export function AuthorBox() {
   return (
     <aside className="ar-author" data-rv aria-label="About the author">
@@ -132,7 +132,7 @@ export function AuthorBox() {
   );
 }
 
-/** Reviewer footer with registration number (as on the Jindal site). */
+/** Reviewer footer with registration number. */
 export function ReviewerNote({ reviewed }: { reviewed: string }) {
   return (
     <div className="ar-revnote">
