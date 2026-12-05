@@ -116,6 +116,7 @@ export function MobileMenu() {
             All treatments &rarr;
           </Link>
         </div>
+        <Link href="/services/">Services</Link>
         <Link href="/symptoms/">Symptoms</Link>
         <Link href="/answers/">Patient answers</Link>
         <Link href="/your-first-visit/">Your first visit</Link>

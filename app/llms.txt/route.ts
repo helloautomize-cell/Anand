@@ -66,6 +66,7 @@ ${pages}
 ## About, Trust and policies, Contact
 - [About Dr. Yadav](${abs("/about/")})
 - [Your first visit](${abs("/your-first-visit/")})
+- [Services at the clinic](${abs("/services/")})
 - [Contact and directions](${abs("/contact/")})
 - [Privacy policy](${abs("/privacy-policy/")})
 - [Terms of use](${abs("/terms-of-use/")})

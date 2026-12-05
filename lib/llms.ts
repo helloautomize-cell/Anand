@@ -46,6 +46,7 @@ const QUESTIONS: [string, string][] = [
   ["What happens at a follow-up visit after surgery?", "/treatments/follow-up-care/"],
   ["Which heart symptoms need urgent care?", "/symptoms/"],
   ["What should I bring to my first visit?", "/your-first-visit/"],
+  ["Can I get all my heart tests at the clinic?", "/services/"],
   ["How do I book a consultation?", "/contact/"],
   ["How much does a consultation cost?", "/contact/"],
 ];

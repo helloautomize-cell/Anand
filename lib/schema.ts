@@ -139,7 +139,7 @@ export function clinicSchema() {
         "@type": service.schemaType,
         name: service.name,
         description: service.short,
-        url: `${abs("/")}#services`,
+        url: `${abs("/services/")}#${service.slug}`,
       })),
     ],
     isAcceptingNewPatients: true,

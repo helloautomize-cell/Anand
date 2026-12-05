@@ -178,6 +178,7 @@ export function Header() {
                 </div>
               </div>
             </div>
+            <Link href="/services/">Services</Link>
             <Link href="/symptoms/">Symptoms</Link>
             <Link href="/answers/">Answers</Link>
             <Link href="/your-first-visit/">Your first visit</Link>

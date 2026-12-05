@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type ReactNode } from "react";
 import { CLINIC_SERVICES } from "@/lib/clinic-services";
 
@@ -67,19 +68,6 @@ export function ClinicServices() {
   const [active, setActive] = useState(CLINIC_SERVICES[0].id);
   const current = CLINIC_SERVICES.find((service) => service.id === active) ?? CLINIC_SERVICES[0];
 
-  const move = (key: string) => {
-    if (!["ArrowDown", "ArrowUp", "ArrowRight", "ArrowLeft", "Home", "End"].includes(key)) return;
-    const index = CLINIC_SERVICES.findIndex((service) => service.id === active);
-    let next = index;
-    if (key === "ArrowDown" || key === "ArrowRight") next = (index + 1) % CLINIC_SERVICES.length;
-    if (key === "ArrowUp" || key === "ArrowLeft") next = (index - 1 + CLINIC_SERVICES.length) % CLINIC_SERVICES.length;
-    if (key === "Home") next = 0;
-    if (key === "End") next = CLINIC_SERVICES.length - 1;
-    const id = CLINIC_SERVICES[next].id;
-    setActive(id);
-    requestAnimationFrame(() => document.getElementById(`service-tab-${id}`)?.focus());
-  };
-
   return (
     <section id="services" className="sec clinic-services" data-hdr="l">
       <div className="wrap">
@@ -104,26 +92,17 @@ export function ClinicServices() {
         </div>
 
         <div className="cs-layout">
-          <div className="cs-list" role="tablist" aria-label="Services at the clinic">
+          <div className="cs-list" aria-label="Services at the clinic">
             {CLINIC_SERVICES.map((service) => {
               const selected = service.id === active;
               return (
-                <button
+                <Link
                   key={service.id}
                   id={`service-tab-${service.id}`}
-                  type="button"
-                  role="tab"
-                  aria-selected={selected}
-                  aria-controls="service-panel"
-                  className={selected ? "on" : undefined}
-                  onClick={() => setActive(service.id)}
+                  href={`/services/#${service.slug}`}
+                  className={`cs-row${selected ? " on" : ""}`}
+                  onMouseEnter={() => setActive(service.id)}
                   onFocus={() => setActive(service.id)}
-                  onKeyDown={(event) => {
-                    if (["ArrowDown", "ArrowUp", "ArrowRight", "ArrowLeft", "Home", "End"].includes(event.key)) {
-                      event.preventDefault();
-                      move(event.key);
-                    }
-                  }}
                 >
                   <span className="cs-ic">
                     <ServiceIcon id={service.id} />
@@ -137,15 +116,14 @@ export function ClinicServices() {
                       <path d="M3 8h10M9 4l4 4-4 4" />
                     </svg>
                   </span>
-                </button>
+                </Link>
               );
             })}
           </div>
 
           <article
             id="service-panel"
-            role="tabpanel"
-            aria-labelledby={`service-tab-${current.id}`}
+            aria-live="polite"
             className="cs-panel"
             key={current.id}
           >
@@ -162,6 +140,10 @@ export function ClinicServices() {
             <div className="cs-tags" aria-label="Practical details">
               <span>Under one roof</span>
               <span>Reviewed with your consultation</span>
+            </div>
+            <div className="cs-links">
+              <Link href={`/services/#${current.slug}`}>About {current.shortLabel}</Link>
+              <Link href="/services/">See all services</Link>
             </div>
           </article>
         </div>

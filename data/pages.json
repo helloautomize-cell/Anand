@@ -15,6 +15,11 @@
     "description": "Heart, Lung and Vascular surgery in Bhopal, including valve, children's heart and chest surgery, plus check-ups and second opinions."
   },
   {
+    "url": "/services/",
+    "template": "services",
+    "description": "Consultation, lab and blood tests, ECG, echo, TMT, radiology and pharmacy under one roof at Anand Heart Center, Kolar Road, Bhopal."
+  },
+  {
     "url": "/treatments/bypass-surgery/",
     "template": "treatment",
     "description": "Heart bypass surgery (CABG) in Bhopal with Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon. When bypass beats a stent, the tests, the operation and recovery."

@@ -12,7 +12,6 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      { source: "/services", destination: "/treatments/", permanent: true },
       { source: "/heath-info", destination: "/symptoms/", permanent: true },
       { source: "/privacy", destination: "/privacy-policy/", permanent: true },
       { source: "/legal-notice", destination: "/medical-disclaimer/", permanent: true },

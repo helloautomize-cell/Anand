@@ -1612,7 +1612,8 @@ body.mm-lock {
   align-content: start;
   border-top: 1px solid var(--line);
 }
-.cs-list button {
+.cs-list button,
+.cs-list .cs-row {
   position: relative;
   display: grid;
   grid-template-columns: 52px 1fr 28px;
@@ -1624,14 +1625,17 @@ body.mm-lock {
   text-align: left;
   transition: padding-left .38s var(--ease), color .38s var(--ease), opacity .38s var(--ease);
 }
-.cs-list button:not(.on) {
+.cs-list button:not(.on),
+.cs-list .cs-row:not(.on) {
   opacity: .68;
 }
-.cs-list button.on {
+.cs-list button.on,
+.cs-list .cs-row.on {
   padding-left: 18px;
   opacity: 1;
 }
-.cs-list button::before {
+.cs-list button::before,
+.cs-list .cs-row::before {
   content: "";
   position: absolute;
   left: 0;
@@ -1641,10 +1645,12 @@ body.mm-lock {
   background: var(--red);
   transition: width .38s var(--ease);
 }
-.cs-list button.on::before {
+.cs-list button.on::before,
+.cs-list .cs-row.on::before {
   width: 4px;
 }
-.cs-list button:focus-visible {
+.cs-list button:focus-visible,
+.cs-list .cs-row:focus-visible {
   outline: 3px solid rgba(210, 49, 51, .35);
   outline-offset: 4px;
 }
@@ -1658,7 +1664,8 @@ body.mm-lock {
   background: var(--sand);
   transition: background .38s var(--ease), color .38s var(--ease), transform .38s var(--ease);
 }
-button.on .cs-ic {
+button.on .cs-ic,
+.cs-row.on .cs-ic {
   color: #fff;
   background: var(--teal);
   transform: rotate(-4deg);
@@ -1696,7 +1703,8 @@ button.on .cs-ic {
   transform: translateX(-10px);
   transition: opacity .38s var(--ease), transform .38s var(--ease);
 }
-button.on .cs-arrow {
+button.on .cs-arrow,
+.cs-row.on .cs-arrow {
   opacity: 1;
   transform: none;
 }
@@ -1814,6 +1822,29 @@ button.on .cs-arrow {
   letter-spacing: .09em;
   text-transform: uppercase;
 }
+
+.cs-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 24px;
+}
+
+.cs-links a {
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: rgba(210, 49, 51, 0.45);
+  transition: color 0.3s, text-decoration-color 0.3s;
+}
+
+.cs-links a:hover {
+  color: var(--red);
+  text-decoration-color: currentColor;
+}
+
 .cs-roof {
   display: grid;
   grid-template-columns: 72px 1fr;
@@ -1888,7 +1919,8 @@ button.on .cs-arrow {
   .cs-list::-webkit-scrollbar {
     display: none;
   }
-  .cs-list button {
+  .cs-list button,
+  .cs-list .cs-row {
     flex: 0 0 178px;
     grid-template-columns: 40px 1fr;
     gap: 12px;
@@ -1899,12 +1931,14 @@ button.on .cs-arrow {
     background: var(--paper);
     scroll-snap-align: start;
   }
-  .cs-list button.on {
+  .cs-list button.on,
+  .cs-list .cs-row.on {
     padding-left: 14px;
     border-color: rgba(210, 49, 51, .42);
     box-shadow: 0 10px 30px rgba(6, 51, 61, .08);
   }
   .cs-list button::before,
+  .cs-list .cs-row::before,
   .cs-arrow {
     display: none;
   }

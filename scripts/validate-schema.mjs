@@ -25,7 +25,7 @@ function expectFor(route) {
       "FAQPage",
     ];
   }
-  if (route === "/symptoms/" || route === "/your-first-visit/")
+  if (route === "/symptoms/" || route === "/your-first-visit/" || route === "/services/")
     return [...base, "MedicalWebPage"];
   return [...base, "WebPage"];
 }

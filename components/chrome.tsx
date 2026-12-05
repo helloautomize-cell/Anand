@@ -104,6 +104,9 @@ export function Footer() {
                 <Link href="/your-first-visit/">Your first visit</Link>
               </li>
               <li>
+                <Link href="/services/">Services at the clinic</Link>
+              </li>
+              <li>
                 <Link href="/about/">About Dr. Anand</Link>
               </li>
               <li>
