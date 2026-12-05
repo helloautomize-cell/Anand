@@ -10,7 +10,7 @@ faqs: [{"q": "Is every spot on a lung scan cancer?", "a": "No. Most small lung n
 ---
 # Lung and chest surgery in Bhopal
 
-**Short answer:** Thoracic surgery treats problems of the lungs, the lining around them (the pleura), the chest wall and the space between the lungs (mediastinum). Common reasons include a spot or growth seen on a chest scan, fluid or pus collecting around the lung, a collapsed lung that keeps coming back, and chest injuries. Many operations can now be done through small keyhole cuts with a camera, called VATS; others need an open operation. Dr. Anand Yadav, a cardiothoracic and vascular surgeon at Anand Heart Center, Janki Nagar, Bhopal, reviews your scans and explains whether surgery is needed and how it would be done.
+**Short answer:** Thoracic surgery treats problems of the lungs, the lining around them (the pleura), the chest wall and the space between the lungs (mediastinum). Common reasons include a spot or growth seen on a chest scan, fluid or pus collecting around the lung, a collapsed lung that keeps coming back, and chest injuries. Many operations can now be done through small keyhole cuts with a camera, called VATS; others need an open operation. Dr. Anand Yadav, a Cardiothoracic and Vascular Surgeon at Anand Heart Center, Chuna Bhatti, Kolar Road, Bhopal, reviews your scans and explains whether surgery is needed and how it would be done.
 
 ## What does a thoracic (chest) surgeon treat?
 
@@ -111,7 +111,7 @@ The cost depends on the operation, whether it is done by VATS or open surgery, t
 
 ## Why see Dr. Anand Yadav for lung and chest surgery?
 
-- He is a cardiothoracic and vascular surgeon (MCh CTVS, SMS Medical College, Jaipur) with 25 years of experience in heart, lung and chest surgery.
+- He is a Cardiothoracic and Vascular Surgeon (MCh CTVS, SMS Medical College, Jaipur) with 25 years of experience in heart, lung and chest surgery.
 - He reviews CT scans and reports from elsewhere and explains in simple words whether surgery is needed now, later, or not at all.
 - He explains keyhole and open options and why one suits you better.
 
@@ -144,7 +144,7 @@ Many insurance plans and government schemes cover chest surgery, subject to thei
 
 ## Book a consultation
 
-Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your CT scan films or CD, reports and any biopsy results.
+Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your CT scan films or CD, reports and any biopsy results.
 
 ## Sources
 

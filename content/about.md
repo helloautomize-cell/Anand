@@ -1,33 +1,33 @@
 ---
-title: "Dr. Anand Yadav"
+title: "Dr. Anand Yadav | Cardiothoracic and Vascular Surgeon"
 url: /about/
 template: about
-description: "Meet Dr. Anand Yadav, cardiothoracic and vascular surgeon in Bhopal. Training, fellowships and how he explains every option to you and your family."
+description: "Meet Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon in Bhopal. Training, fellowships and how he explains every option to you and your family."
 faqs: []
 ---
 
 
 # A heart surgeon who came home.
-I am Dr. Anand Yadav, MCh CTVS, FACC, a cardiothoracic and vascular surgeon with 25 years of experience. I trained in Bhopal, Mumbai, Jaipur and Australia, and today I see patients at Anand Heart Center in Bhopal, my home city.
+I am Dr. Anand Yadav, MCh CTVS, FACC, a Cardiothoracic and Vascular Surgeon with 25 years of experience. I trained in Bhopal, Mumbai, Jaipur and Australia, and today I see patients at Anand Heart Center in Bhopal, my home city.
 The hardest part for most patients is not the surgery. It is knowing *who* to see, and *what* they really need. Anand Heart Center was opened for that conversation: an honest opinion, based on your needs. Sometimes that is surgery. Sometimes it is *not.*
 
 ## The making of a heart surgeon.
 From medical school in Bhopal to heart surgery training in Jaipur and Australia. Every step brought me closer to the patients I see today.
 
 ### MBBS
-Medical school at Gandhi Medical College, Bhopal. Where the doctor in me began.
+1991 · Bhopal. Medical school at Gandhi Medical College, Bhopal. Where the doctor in me began.
 
 ### MS and DNB, General Surgery
-Surgical training at Grant Medical College and the J.J. Group of Hospitals, then the DNB. The steady hands of a surgeon.
+2001 · Mumbai. Surgical training at Grant Medical College and the J.J. Group of Hospitals, then the DNB. The steady hands of a surgeon.
 
 ### MCh, Cardiothoracic and Vascular Surgery
-Super-specialist training to operate on the heart, lungs and blood vessels themselves.
+2005 · Jaipur. Super-specialist training to operate on the heart, lungs and blood vessels themselves.
 
 ### Consultant, BMHRC
-Years of operating and caring for patients at Bhopal Memorial Hospital and Research Centre, in my own city.
+2006 to 2010 · Bhopal. Years of operating and caring for patients at Bhopal Memorial Hospital and Research Centre, in my own city.
 
-### Fellowship in adult cardiac surgery
-Advanced adult heart surgery, learnt alongside surgical teams abroad.
+### Fellowship in Adult Cardiac Surgery
+2010 to 2011 · South Australia. Advanced adult heart surgery, learnt alongside surgical teams abroad. My work as Chief Registrar at Flinders Medical Centre, Adelaide, belongs to this Australia chapter.
 
 ### Consultant, Max Hospitals
 Heart surgery at Max Hospitals, Punjab, including setting up a new heart surgery unit there.
@@ -38,6 +38,12 @@ Back to Bhopal for good: surgery at the city's hospitals, teaching, and later a 
 ## Every qualification, in full.
 Degrees, training and memberships, exactly as they are. You can verify a doctor's registration with the state medical council.
 
+## Work overseas, named plainly.
+- Chief Registrar, Flinders Medical Centre, Adelaide, Australia, linked to the Australia chapter from 2010 to 2011
+- Visiting Surgeon, Mayo Clinic, Rochester, USA
+- Visiting Surgeon, Swedish Medical Center, Denver, USA
+
+
 ## New heart units in six hospitals.
 Across Bhopal and Punjab, I helped set up new heart surgery units and performed the first surgeries of their kind there, including at Max Hospitals, Punjab , where I was a consultant.
 
@@ -45,7 +51,7 @@ Across Bhopal and Punjab, I helped set up new heart surgery units and performed 
 Consultations happen at the clinic. Surgery, teaching and visiting work happen at the hospitals below.
 
 ### Anand Heart Center
-Heart, lung and vascular clinic. 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Chuna Bhatti, Bhopal. Monday to Saturday, 10 am to 7:30 pm.
+Heart, Lung and Vascular Clinic. 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal. Monday to Saturday, 10 am to 7:30 pm.
 
 ### JK Hospital and LN Medical College
 - Cardiothoracic and vascular surgery JK Hospital, Bhopal

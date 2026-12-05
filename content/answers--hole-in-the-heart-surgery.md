@@ -122,7 +122,7 @@ A large hole can slow weight gain because the heart works harder and feeding is 
 
 ## Consult Dr. Anand Yadav
 
-For a surgical view on your child's heart defect, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For a surgical view on your child's heart defect, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

@@ -10,7 +10,7 @@ faqs: [{"q": "Can a heart valve be repaired instead of replaced?", "a": "Often, 
 ---
 # Heart valve repair and replacement in Bhopal
 
-**Short answer:** Heart valve surgery repairs or replaces a valve that has become too narrow (stenosis) or that leaks (regurgitation). A repaired valve keeps your own tissue; a replaced valve is swapped for a mechanical valve or a tissue valve. The need for surgery is decided mainly on the echo report and your symptoms, such as breathlessness, tiredness, chest pain or swollen feet. Dr. Anand Yadav, a cardiothoracic and vascular surgeon at Anand Heart Center, Janki Nagar, Bhopal, explains the tests, the choice of valve, the operation and recovery before you decide.
+**Short answer:** Heart valve surgery repairs or replaces a valve that has become too narrow (stenosis) or that leaks (regurgitation). A repaired valve keeps your own tissue; a replaced valve is swapped for a mechanical valve or a tissue valve. The need for surgery is decided mainly on the echo report and your symptoms, such as breathlessness, tiredness, chest pain or swollen feet. Dr. Anand Yadav, a Cardiothoracic and Vascular Surgeon at Anand Heart Center, Chuna Bhatti, Kolar Road, Bhopal, explains the tests, the choice of valve, the operation and recovery before you decide.
 
 ## What do the heart valves do?
 
@@ -118,7 +118,7 @@ The cost depends on the hospital, whether the valve is repaired or replaced, the
 
 ## Why see Dr. Anand Yadav for valve surgery?
 
-- He is a cardiothoracic and vascular surgeon (MCh CTVS, SMS Medical College, Jaipur) with a fellowship in adult cardiac surgery in South Australia and 25 years of experience.
+- He is a Cardiothoracic and Vascular Surgeon (MCh CTVS, SMS Medical College, Jaipur) with a fellowship in adult cardiac surgery in South Australia and 25 years of experience.
 - He explains whether your valve can be repaired or needs replacing, and discusses mechanical and tissue valves openly, including the long-term effect on daily life.
 - He reviews echo reports from elsewhere for a second opinion.
 
@@ -151,7 +151,7 @@ Many insurance plans and government schemes cover valve surgery, subject to thei
 
 ## Book a consultation
 
-Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your echo reports and a list of your medicines.
+Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your echo reports and a list of your medicines.
 
 ## Sources
 

@@ -57,7 +57,6 @@ export function openText(d: Date = istNow()): string {
 
 export const openItems = [
   "Year FACC was awarded",
-  "Name of the hospital in Australia",
   "Names of the five other hospitals he has worked at",
   "Exact hospital wording for where surgery happens",
   "Years at Max hospital",

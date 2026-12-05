@@ -14,7 +14,7 @@ related: ["aneurysm-surgery-when-needed", "leg-artery-blockage-treatment", "vari
 about: {"type": "MedicalCondition", "name": "Vascular disease"}
 published: "2026-11-25"
 lastReviewed: "2026-11-25"
-faqs: [{"q": "What is a CTVS surgeon?", "a": "A CTVS surgeon is a cardiothoracic and vascular surgeon trained in surgery of the heart, lungs, chest and blood vessels. In India, this involves an MCh or DNB after general surgery training."}, {"q": "Can a general surgeon operate on varicose veins?", "a": "Yes, many general surgeons treat simple varicose veins. Complex, recurrent veins or those with ulcers often benefit from a vascular surgeon with access to ablation and Doppler assessment."}, {"q": "Who treats a blocked leg artery?", "a": "A vascular or CTVS surgeon treats blocked leg arteries. Interventional radiologists and some cardiologists also perform angioplasty for leg arteries. A vascular surgeon can offer both angioplasty and bypass."}, {"q": "Who treats deep vein thrombosis?", "a": "Physicians, cardiologists or vascular surgeons usually treat DVT with blood thinners. Vascular surgeons are involved when clots are extensive or need removal or a filter."}, {"q": "Do I need a referral to see a vascular surgeon?", "a": "In most Indian private clinics, you can book directly without a referral. Bring your scans and reports. A referral letter from your doctor is helpful but not required."}, {"q": "Is vascular surgery the same as heart surgery?", "a": "No. Heart surgery deals with the heart and its valves and arteries. Vascular surgery deals with arteries and veins elsewhere in the body. CTVS surgeons are trained in both."}, {"q": "Which doctor treats carotid artery blockage?", "a": "A vascular surgeon usually treats carotid narrowing with surgery (endarterectomy) or stenting, in coordination with a neurologist. Significant narrowing with symptoms needs prompt review."}]
+faqs: [{"q": "What is a CTVS surgeon?", "a": "A CTVS surgeon is a Cardiothoracic and Vascular Surgeon trained in surgery of the heart, lungs, chest and blood vessels. In India, this involves an MCh or DNB after general surgery training."}, {"q": "Can a general surgeon operate on varicose veins?", "a": "Yes, many general surgeons treat simple varicose veins. Complex, recurrent veins or those with ulcers often benefit from a vascular surgeon with access to ablation and Doppler assessment."}, {"q": "Who treats a blocked leg artery?", "a": "A vascular or CTVS surgeon treats blocked leg arteries. Interventional radiologists and some cardiologists also perform angioplasty for leg arteries. A vascular surgeon can offer both angioplasty and bypass."}, {"q": "Who treats deep vein thrombosis?", "a": "Physicians, cardiologists or vascular surgeons usually treat DVT with blood thinners. Vascular surgeons are involved when clots are extensive or need removal or a filter."}, {"q": "Do I need a referral to see a vascular surgeon?", "a": "In most Indian private clinics, you can book directly without a referral. Bring your scans and reports. A referral letter from your doctor is helpful but not required."}, {"q": "Is vascular surgery the same as heart surgery?", "a": "No. Heart surgery deals with the heart and its valves and arteries. Vascular surgery deals with arteries and veins elsewhere in the body. CTVS surgeons are trained in both."}, {"q": "Which doctor treats carotid artery blockage?", "a": "A vascular surgeon usually treats carotid narrowing with surgery (endarterectomy) or stenting, in coordination with a neurologist. Significant narrowing with symptoms needs prompt review."}]
 ---
 # My scan has shown an abnormality in a blood vessel. Should I see a vascular surgeon or a general surgeon?
 
@@ -96,7 +96,7 @@ Patients often reach me after visiting several doctors, unsure who handles blood
 
 ### What is a CTVS surgeon?
 
-A CTVS surgeon is a cardiothoracic and vascular surgeon trained in surgery of the heart, lungs, chest and blood vessels. In India, this involves an MCh or DNB after general surgery training.
+A CTVS surgeon is a Cardiothoracic and Vascular Surgeon trained in surgery of the heart, lungs, chest and blood vessels. In India, this involves an MCh or DNB after general surgery training.
 
 ### Can a general surgeon operate on varicose veins?
 
@@ -124,7 +124,7 @@ A vascular surgeon usually treats carotid narrowing with surgery (endarterectomy
 
 ## Consult Dr. Anand Yadav
 
-For a specialist review of a blood vessel problem, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For a specialist review of a blood vessel problem, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

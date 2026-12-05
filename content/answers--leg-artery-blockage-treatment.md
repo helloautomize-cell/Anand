@@ -119,7 +119,7 @@ Yes. Regular walking is one of the most effective treatments. Walking until mode
 
 ## Consult Dr. Anand Yadav
 
-For assessment of leg artery problems, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For assessment of leg artery problems, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

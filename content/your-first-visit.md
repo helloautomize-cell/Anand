@@ -1,8 +1,8 @@
 ---
-title: "Your first visit | Anand Heart Center Bhopal"
+title: "Your first visit | Heart, Lung and Vascular Clinic in Bhopal"
 url: /your-first-visit/
 template: visit
-description: "Your first visit to Anand Heart Center Bhopal: what to bring, what happens in the consultation and how the plan is explained."
+description: "Your first visit to Anand Heart Center, a Heart, Lung and Vascular Clinic at Chuna Bhatti, Kolar Road, Bhopal: what to bring and what happens."
 faqs:
   - q: "Do I need a referral to see Dr. Yadav?"
     a: "No. You can book directly by phone or WhatsApp. If another doctor has written a letter or notes, please bring them."
@@ -22,6 +22,10 @@ faqs:
 # Your first visit, step by step.
 Knowing what happens takes away half the worry. Here is what to bring, what I will do, and how you leave with a clear plan.
 
+## We value our patients' time the most.
+That respect shows up in practical ways: OPD appointments are planned to run on time, booking is clear on WhatsApp, tests and pharmacy are on site, and you leave with clear next steps. Walk-ins are welcome during OPD hours.
+
+
 ## Every heart has a story.
 
 ### I listen first.
@@ -32,6 +36,30 @@ Pulse, blood pressure, heart sounds and an ECG. Then only the tests you actually
 
 ### You plan together.
 Every option laid out in plain words, with what each one means for you. You decide, at your own pace.
+
+## Services at the clinic.
+Consultation, lab and blood tests, ECG, echo, TMT, radiology and pharmacy are all under one roof, so you do not have to go elsewhere for tests.
+
+### Consultation
+Your history, symptoms and earlier reports are reviewed first, with time for your family's questions.
+
+### Lab and blood tests
+Routine blood tests needed before or after treatment can be arranged at the clinic.
+
+### ECG
+An ECG records the heart's rhythm and electrical activity in a few minutes.
+
+### Echo
+An echocardiogram uses ultrasound to show the heart muscle, chambers and valves while they work.
+
+### TMT
+A treadmill test records the heart while you walk with gradually increasing effort.
+
+### Radiology
+Imaging support is available when a scan forms part of your assessment.
+
+### Pharmacy
+The pharmacy makes it easier to collect prescribed medicines after the consultation.
 
 ## Pack your bag with this list.
 Tick things off as you pack. Your ticks stay on this device only.
@@ -80,7 +108,7 @@ Review dates, reports on WhatsApp, and recovery support if you have surgery.
 Booking ahead saves you waiting. Walk-ins are welcome during OPD hours.
 
 ### Anand Heart Center Bhopal
-4th Floor, Vindhya Retreat, Plot No. 5, Near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal, Madhya Pradesh 462016
+4th Floor, Vindhya Retreat, Plot No. 5, Near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal, Madhya Pradesh 462016
 Phone 091119 50821 (call and WhatsApp) · 078982 86906 Email info@anandheartcenter.com
 
 ## Before you come in.

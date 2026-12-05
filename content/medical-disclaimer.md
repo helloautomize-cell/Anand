@@ -30,7 +30,7 @@ Dr. Anand Yadav is registered with the Madhya Pradesh Medical Council. Registrat
 This website follows the National Medical Commission guidelines on professional conduct, and does not publish patient testimonials, rankings or outcome claims.
 
 ## Contact us
-Anand Heart Center Bhopal, 4th Floor, Vindhya Retreat, Plot No. 5, Near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal, Madhya Pradesh 462016. Phone 091119 50821 · Email info@anandheartcenter.com
+Anand Heart Center Bhopal, 4th Floor, Vindhya Retreat, Plot No. 5, Near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal, Madhya Pradesh 462016. Phone 091119 50821 · Email info@anandheartcenter.com
 
 ## Talk to the clinic.
 Call or WhatsApp during OPD hours and we will help.

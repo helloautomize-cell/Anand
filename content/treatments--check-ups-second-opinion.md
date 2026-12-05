@@ -10,7 +10,7 @@ faqs: [{"q": "Do I need a referral for a heart check-up?", "a": "No. You can boo
 ---
 # Heart check-ups and second opinions in Bhopal
 
-**Short answer:** A heart check-up looks for early signs of heart disease and its risk factors, often with an ECG, an echo and a treadmill test (TMT), all of which are done at Anand Heart Center in Janki Nagar, Bhopal. A second opinion is a careful review of your existing reports, such as an angiography, echo or CT scan, before you agree to bypass surgery, a stent, valve surgery or another operation. Dr. Anand Yadav, a cardiothoracic and vascular surgeon with 25 years of experience, explains what your reports mean and what your options are, in plain words.
+**Short answer:** A heart check-up looks for early signs of heart disease and its risk factors, often with an ECG, an echo and a treadmill test (TMT), all of which are done at Anand Heart Center, Chuna Bhatti, Kolar Road, Bhopal. A second opinion is a careful review of your existing reports, such as an angiography, echo or CT scan, before you agree to bypass surgery, a stent, valve surgery or another operation. Dr. Anand Yadav, a Cardiothoracic and Vascular Surgeon with 25 years of experience, explains what your reports mean and what your options are, in plain words.
 
 ## Who should get a heart check-up?
 
@@ -125,7 +125,7 @@ The consultation fee and test charges are shared at the time of booking. Please 
 
 ## Why see Dr. Anand Yadav for a check-up or second opinion?
 
-- He is a cardiothoracic and vascular surgeon (MCh CTVS, SMS Medical College, Jaipur) with a fellowship in adult cardiac surgery in South Australia and 25 years of experience.
+- He is a Cardiothoracic and Vascular Surgeon (MCh CTVS, SMS Medical College, Jaipur) with a fellowship in adult cardiac surgery in South Australia and 25 years of experience.
 - He can explain both surgical and non-surgical options, because he understands when surgery is needed and when it is not.
 - ECG, echo and TMT are available at the clinic, so many questions can be answered in one visit.
 - He speaks Hindi and English, and takes time to answer the questions of patients and families.
@@ -156,7 +156,7 @@ Yes. ECG, echo and TMT can be done at the clinic, and Dr. Yadav can review your 
 
 ## Book a consultation
 
-Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Walk-ins are welcome during OPD hours. Call or WhatsApp 091119 50821.
+Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Walk-ins are welcome during OPD hours. Call or WhatsApp 091119 50821.
 
 ## Sources
 

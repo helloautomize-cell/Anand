@@ -110,7 +110,7 @@ Yes, and it is a sensible step for a planned operation. Bring your angiography C
 
 ## Consult Dr. Anand Yadav
 
-If you have been told three arteries are blocked and want a clear explanation of your options, you can consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. Bring your angiography CD and reports. [Book a consultation on WhatsApp](/contact/).
+If you have been told three arteries are blocked and want a clear explanation of your options, you can consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. Bring your angiography CD and reports. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

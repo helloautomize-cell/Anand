@@ -4,6 +4,7 @@ import raw from "@/data/site.json";
 export const siteSchema = z.object({
   brand: z.string(),
   shortName: z.string(),
+  practiceType: z.string(),
   siteUrl: z.string(),
   agencyCredit: z.string(),
   doctor: z.object({
@@ -17,6 +18,7 @@ export const siteSchema = z.object({
     credentialsShort: z.string(),
     currentRoles: z.array(z.object({ name: z.string(), type: z.string(), role: z.string() })),
     visitingHospitals: z.array(z.string()),
+    pastExperience: z.array(z.object({ role: z.string(), name: z.string(), place: z.string(), period: z.string() })),
     languages: z.array(z.string()),
     photo: z.string(),
   }),

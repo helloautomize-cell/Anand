@@ -44,7 +44,7 @@ ${keyFacts()
 ${questionsSection()}
 
 ## Which doctor for heart symptoms or surgery
-Dr. Anand Yadav is a cardiothoracic and vascular surgeon: he treats conditions of the
+Dr. Anand Yadav is a Cardiothoracic and Vascular Surgeon: he treats conditions of the
 heart, its valves and arteries, the lungs and chest, and the blood vessels. For
 chest pain, breathlessness, palpitations, a murmur, or a report that suggests a
 blockage or valve problem, start with a consultation. If a procedure is needed he

@@ -29,8 +29,8 @@ export function AboutPage() {
                 </span>
               </h1>{" "}
               <p className="lead ab-fade" style={{ "--d": ".5s" }}>
-                I am <b>Dr. Anand Yadav</b>, MCh CTVS, FACC, a cardiothoracic and vascular
-                surgeon with 25 years of experience. I trained in Bhopal, Mumbai, Jaipur
+                I am <b>Dr. Anand Yadav</b>, MCh CTVS, FACC, a Cardiothoracic and Vascular
+                Surgeon with 25 years of experience. I trained in Bhopal, Mumbai, Jaipur
                 and Australia, and today I see patients at Anand Heart Center in Bhopal,
                 my home city.
               </p>{" "}
@@ -92,7 +92,7 @@ export function AboutPage() {
                     src="/img/dr-anand-yadav-640.webp"
                     srcSet="/img/dr-anand-yadav-480.webp 480w, /img/dr-anand-yadav-640.webp 640w, /img/dr-anand-yadav-960.webp 960w"
                     sizes="(max-width: 980px) 420px, 500px"
-                    alt="Dr. Anand Yadav, cardiothoracic and vascular surgeon"
+                    alt="Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon"
                     id="abimg"
                     width={981}
                     height={1226}
@@ -115,7 +115,7 @@ export function AboutPage() {
               <div className="ab-name">
                 <div>
                   <b>Dr. Anand Yadav</b>
-                  <span>Cardiothoracic and vascular surgeon</span>
+                  <span>Cardiothoracic and Vascular Surgeon</span>
                 </div>
                 <i>Bhopal</i>
               </div>{" "}
@@ -303,7 +303,7 @@ export function AboutPage() {
                   <path d="M38 90V48M58 90V48M92 90V48M112 90V48" />
                   <path className="r" d="M75 30v14M68 37h14" />
                 </svg>
-                <span className="k">1996 · Bhopal</span>
+                <span className="k">1991 · Bhopal</span>
                 <h3>MBBS</h3>
                 <p>
                   Medical school at Gandhi Medical College, Bhopal. Where the doctor in
@@ -320,7 +320,7 @@ export function AboutPage() {
                   <path d="M15 95h120" />
                   <path className="r" d="M66 58h18" />
                 </svg>
-                <span className="k">Mumbai</span>
+                <span className="k">2001 · Mumbai</span>
                 <h3>MS and DNB, General Surgery</h3>
                 <p>
                   Surgical training at Grant Medical College and the J.J. Group of
@@ -336,7 +336,7 @@ export function AboutPage() {
                   <path className="r" d="M75 30v-14" />
                   <circle className="r" cx="75" cy="12" r="3" />
                 </svg>
-                <span className="k">2008 · Jaipur</span>
+                <span className="k">2005 · Jaipur</span>
                 <h3>MCh, Cardiothoracic and Vascular Surgery</h3>
                 <p>
                   Super-specialist training to operate on the heart, lungs and blood
@@ -352,7 +352,7 @@ export function AboutPage() {
                   <path d="M62 98V74h26v24" />
                   <path className="r" d="M75 46v18M66 55h18" />
                 </svg>
-                <span className="k">Bhopal</span>
+                <span className="k">2006 to 2010 · Bhopal</span>
                 <h3>Consultant, BMHRC</h3>
                 <p>
                   Years of operating and caring for patients at Bhopal Memorial Hospital
@@ -360,19 +360,19 @@ export function AboutPage() {
                 </p>
                 <span className="inst">Bhopal Memorial Hospital and Research Centre</span>
               </div>
-              <div className="ab-ch">
+              <div className="ab-ch" id="ab-australia">
                 <svg className="mill" viewBox="0 0 150 110">
                   <path d="M10 80c30-10 60-34 98-46l18-4c6 0 6 6 0 8L36 76l-8 10-8 2z" />
                   <path d="M64 52L50 30h10l26 14M78 66l8 24h-10L60 72" />
                   <path className="r" d="M100 96c10-12 30-12 40 0" />
                 </svg>
-                <span className="k">2011 · South Australia</span>
-                <h3>Fellowship in adult cardiac surgery</h3>
+                <span className="k">2010 to 2011 · South Australia</span>
+                <h3>Fellowship in Adult Cardiac Surgery</h3>
                 <p>
-                  Advanced adult heart surgery, learnt alongside surgical teams abroad.
+                  Advanced adult heart surgery, learnt alongside surgical teams abroad. My work as Chief Registrar at Flinders Medical Centre, Adelaide, belongs to this Australia chapter.
                 </p>
                 <span className="inst">
-                  South Australia
+                  South Australia · Flinders Medical Centre
                 </span>
               </div>
               <div className="ab-ch">
@@ -442,7 +442,7 @@ export function AboutPage() {
             <div className="ab-row" data-rv={true} style={{ "--d": "0.00s" }}>
               <div className="dg">MBBS</div>
               <div className="in">
-                Gandhi Medical College<small>Barkatullah University</small>
+                Gandhi Medical College<small>Barkatullah University · 1991</small>
               </div>
               <div className="pl">Bhopal</div>
               <span className="mk">
@@ -455,7 +455,7 @@ export function AboutPage() {
             <div className="ab-row" data-rv={true} style={{ "--d": "0.06s" }}>
               <div className="dg">MS, General Surgery</div>
               <div className="in">
-                Grant Medical College and the J.J. Group of Hospitals
+                Grant Medical College and the J.J. Group of Hospitals<small>2001</small>
               </div>
               <div className="pl">Mumbai</div>
               <span className="mk">
@@ -479,7 +479,7 @@ export function AboutPage() {
             <div className="ab-row" data-rv={true} style={{ "--d": "0.18s" }}>
               <div className="dg">MCh, CTVS</div>
               <div className="in">
-                SMS Medical College<small>Cardiothoracic and vascular surgery</small>
+                SMS Medical College<small>Cardiothoracic and vascular surgery · 2005</small>
               </div>
               <div className="pl">Jaipur</div>
               <span className="mk">
@@ -492,8 +492,8 @@ export function AboutPage() {
             <div className="ab-row" data-rv={true} style={{ "--d": "0.24s" }}>
               <div className="dg">Fellowship</div>
               <div className="in">
-                Adult cardiac surgery
-                <small>Fellowship training abroad</small>
+                Adult Cardiac Surgery
+                <small>South Australia · 2010 to 2011</small>
               </div>
               <div className="pl">South Australia</div>
               <span className="mk">
@@ -530,6 +530,72 @@ export function AboutPage() {
                 <svg viewBox="0 0 24 24">
                   <path d="M5 3h14v18H5z" />
                   <path d="M9 8h6M9 12h6M9 16h3" />
+                </svg>
+              </span>
+            </div>
+          </div>{" "}
+        </div>{" "}
+      </section>{" "}
+      <section id="ab-past" data-hdr="l">
+        {" "}
+        <div className="wrap">
+          {" "}
+          <div className="ab-shead">
+            {" "}
+            <div>
+              <span className="lab">Past experience</span>
+              <h2 style={{ marginTop: "18px" }}>
+                <span className="ln">
+                  <span>Work overseas,</span>
+                </span>
+                <span className="ln">
+                  <span>
+                    <em>named plainly.</em>
+                  </span>
+                </span>
+              </h2>
+            </div>{" "}
+            <p className="sub" data-rv={true}>
+              Earlier roles outside India, listed exactly by title and place. No logos,
+              no inflated claims.
+            </p>{" "}
+          </div>{" "}
+          <div className="ab-ltab">
+            <div className="ab-row" data-rv={true} style={{ "--d": "0.00s" }}>
+              <div className="dg">Chief Registrar</div>
+              <div className="in">
+                Flinders Medical Centre<small>Adelaide, Australia</small>
+              </div>
+              <div className="pl">
+                <a href="#ab-australia">2010 to 2011</a>
+              </div>
+              <span className="mk">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10Z" />
+                </svg>
+              </span>
+            </div>
+            <div className="ab-row" data-rv={true} style={{ "--d": "0.06s" }}>
+              <div className="dg">Visiting Surgeon</div>
+              <div className="in">
+                Mayo Clinic<small>Rochester, USA</small>
+              </div>
+              <div className="pl">United States</div>
+              <span className="mk">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10Z" />
+                </svg>
+              </span>
+            </div>
+            <div className="ab-row" data-rv={true} style={{ "--d": "0.12s" }}>
+              <div className="dg">Visiting Surgeon</div>
+              <div className="in">
+                Swedish Medical Center<small>Denver, USA</small>
+              </div>
+              <div className="pl">United States</div>
+              <span className="mk">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10Z" />
                 </svg>
               </span>
             </div>
@@ -620,9 +686,9 @@ export function AboutPage() {
               </span>{" "}
               <span className="k">Consultations</span> <h3>Anand Heart Center</h3>{" "}
               <p>
-                Heart, lung and vascular clinic. 4th Floor, Vindhya Retreat, Plot No. 5,
-                near Gut Hospital, Chuna Bhatti, Bhopal. Monday to Saturday, 10 am to 7:30
-                pm.
+                Heart, Lung and Vascular Clinic. 4th Floor, Vindhya Retreat, Plot No. 5,
+                near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal. Monday to Saturday,
+                10 am to 7:30 pm.
               </p>{" "}
               <div className="acts">
                 <a

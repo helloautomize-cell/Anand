@@ -122,7 +122,7 @@ Yes. Breastfeeding is encouraged. Babies with large defects may tire quickly, so
 
 ## Consult Dr. Anand Yadav
 
-For a surgical opinion on your newborn's heart condition, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For a surgical opinion on your newborn's heart condition, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

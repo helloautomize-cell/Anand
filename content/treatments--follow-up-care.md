@@ -10,7 +10,7 @@ faqs: [{"q": "How soon after discharge should I come for follow-up?", "a": "Usua
 ---
 # Follow-up care after heart, lung and vascular surgery
 
-**Short answer:** Follow-up care is the plan that keeps you well after a heart, lung or vascular operation or a stent. It covers wound healing, your medicines, blood tests such as INR, a gradual return to activity, cardiac rehabilitation, and regular reviews with ECG and echo. Most problems after surgery are easier to fix when found early, so these visits matter even when you feel well. At Anand Heart Center in Janki Nagar, Bhopal, Dr. Anand Yadav reviews your recovery, adjusts your medicines and answers your questions at each stage.
+**Short answer:** Follow-up care is the plan that keeps you well after a heart, lung or vascular operation or a stent. It covers wound healing, your medicines, blood tests such as INR, a gradual return to activity, cardiac rehabilitation, and regular reviews with ECG and echo. Most problems after surgery are easier to fix when found early, so these visits matter even when you feel well. At Anand Heart Center, Chuna Bhatti, Kolar Road, Bhopal, Dr. Anand Yadav reviews your recovery, adjusts your medicines and answers your questions at each stage.
 
 ## Why is follow-up after heart surgery so important?
 
@@ -144,7 +144,7 @@ Yes. Many patients come for follow-up, a review of their recovery, or advice on 
 
 ## Why see Dr. Anand Yadav for follow-up care?
 
-- As a cardiothoracic and vascular surgeon (MCh CTVS) with 25 years of experience, he understands what happens during heart, lung and vascular surgery and what recovery should look like.
+- As a Cardiothoracic and Vascular Surgeon (MCh CTVS) with 25 years of experience, he understands what happens during heart, lung and vascular surgery and what recovery should look like.
 - ECG and echo are available at the clinic, so most follow-up checks can be done in one visit.
 - He works alongside your physician or cardiologist, so that your long-term care stays joined up.
 
@@ -177,7 +177,7 @@ Some policies cover follow-up consultations and tests. Please check your policy,
 
 ## Book a follow-up visit
 
-Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your discharge summary, INR notebook and medicine list.
+Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your discharge summary, INR notebook and medicine list.
 
 ## Sources
 

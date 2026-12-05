@@ -1,8 +1,8 @@
 ---
-title: "Contact and visit | Anand Heart Center Bhopal"
+title: "Contact and visit | Heart, Lung and Vascular Clinic in Bhopal"
 url: /contact/
 template: contact
-description: "Contact Anand Heart Center Bhopal. Address, OPD hours, map, phone and WhatsApp booking. Walk-ins welcome during OPD hours."
+description: "Contact Anand Heart Center, a Heart, Lung and Vascular Clinic at Chuna Bhatti, Kolar Road, Bhopal. Address, OPD hours, map, phone and WhatsApp booking."
 faqs:
   - q: "Do I need a referral to see Dr. Yadav?"
     a: "No. You can book directly by phone or WhatsApp. If another doctor has written a letter or notes, please bring them."
@@ -22,11 +22,15 @@ faqs:
 # Come and see us.
 One clinic, one address, and a team that answers the phone. Call, send a WhatsApp message or walk in during OPD hours, and bring your reports.
 
+## We value our patients' time the most.
+That respect shows up in practical ways: OPD appointments are planned to run on time, booking is clear on WhatsApp, tests and pharmacy are on site, and you leave with clear next steps. Walk-ins are welcome during OPD hours.
+
+
 ## Everything you need to get here.
 Address, hours and numbers in one place. Booking ahead saves you waiting.
 
 ### Vindhya Retreat, 4th floor
-Plot No. 5, Near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal, Madhya Pradesh 462016
+Plot No. 5, Near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal, Madhya Pradesh 462016
 
 ### Monday to Saturday, 10 am to 7:30 pm
 Call and WhatsApp

@@ -117,7 +117,7 @@ Emergency surgery often follows a heart attack, so patients need longer ICU care
 
 ## Consult Dr. Anand Yadav
 
-For a clear, itemised estimate based on your reports, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For a clear, itemised estimate based on your reports, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

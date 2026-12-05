@@ -35,7 +35,7 @@ We work to keep this website accurate and up to date, but we cannot promise it i
 These terms are governed by the laws of India. Courts in Bhopal, Madhya Pradesh have jurisdiction.
 
 ## Contact us
-Anand Heart Center Bhopal, 4th Floor, Vindhya Retreat, Plot No. 5, Near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal, Madhya Pradesh 462016. Phone 091119 50821 · Email info@anandheartcenter.com
+Anand Heart Center Bhopal, 4th Floor, Vindhya Retreat, Plot No. 5, Near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal, Madhya Pradesh 462016. Phone 091119 50821 · Email info@anandheartcenter.com
 
 ## Talk to the clinic.
 Call or WhatsApp during OPD hours and we will help.

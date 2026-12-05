@@ -122,7 +122,7 @@ Avoid lifting more than 4 to 5 kg for 6 to 8 weeks while the breastbone heals. A
 
 ## Consult Dr. Anand Yadav
 
-For planning surgery and recovery, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For planning surgery and recovery, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

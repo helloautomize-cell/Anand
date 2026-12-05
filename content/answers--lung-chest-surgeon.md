@@ -119,7 +119,7 @@ Usually a CT scan, lung function tests, blood tests, ECG and echo. Some patients
 
 ## Consult Dr. Anand Yadav
 
-For a surgical opinion on a lung or chest condition, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For a surgical opinion on a lung or chest condition, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

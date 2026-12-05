@@ -58,7 +58,7 @@ EVAR has lower early risk and a shorter hospital stay of 2 to 3 days. Open repai
 
 ## Which specialist should I see?
 
-See a vascular surgeon for abdominal, pelvic and leg aneurysms, and a cardiothoracic surgeon for aneurysms of the chest aorta. As a cardiothoracic and vascular surgeon, I assess both. Many patients are first seen by a general surgeon or physician, who should refer them for specialist review.
+See a vascular surgeon for abdominal, pelvic and leg aneurysms, and a cardiothoracic surgeon for aneurysms of the chest aorta. As a Cardiothoracic and Vascular Surgeon, I assess both. Many patients are first seen by a general surgeon or physician, who should refer them for specialist review.
 
 Our page comparing [a vascular surgeon with a general surgeon](/answers/vascular-surgeon-vs-general-surgeon/) explains why. A second opinion before planned repair is reasonable; see [second opinions before surgery](/answers/second-opinion-heart-surgery/).
 
@@ -122,7 +122,7 @@ There is a family tendency. Brothers, sisters and children of patients with abdo
 
 ## Consult Dr. Anand Yadav
 
-For assessment of an aneurysm, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For assessment of an aneurysm, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

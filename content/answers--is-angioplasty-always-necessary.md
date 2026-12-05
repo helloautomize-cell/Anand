@@ -114,7 +114,7 @@ Most patients take two antiplatelet medicines for 6 to 12 months after a stent, 
 
 ## Consult Dr. Anand Yadav
 
-If you have been advised a stent and want to understand whether it is needed, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+If you have been advised a stent and want to understand whether it is needed, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

@@ -2,7 +2,7 @@
 title: "Bypass Surgery (CABG) in Bhopal | Dr. Anand Yadav"
 url: "/treatments/bypass-surgery/"
 template: treatment
-description: "Heart bypass surgery (CABG) in Bhopal with Dr. Anand Yadav, cardiothoracic surgeon. When bypass beats a stent, the tests, the operation and recovery."
+description: "Heart bypass surgery (CABG) in Bhopal with Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon. When bypass beats a stent, the tests, the operation and recovery."
 primaryKeyword: "bypass surgery in Bhopal"
 keywords: ["CABG surgery Bhopal", "heart bypass surgeon in Bhopal", "coronary artery bypass grafting", "beating heart bypass", "bypass or stent", "recovery after bypass surgery", "triple vessel disease treatment"]
 lastReviewed: "2026-11-25"
@@ -10,7 +10,7 @@ faqs: [{"q": "Is bypass better than a stent?", "a": "Neither is better for every
 ---
 # Bypass surgery (CABG) in Bhopal
 
-**Short answer:** Coronary artery bypass grafting (CABG), usually called bypass surgery, creates a new path for blood to reach the heart muscle when the heart arteries are badly narrowed or blocked. A healthy blood vessel from the chest, arm or leg is joined above and below the blockage, so blood flows around it. In Bhopal, Dr. Anand Yadav, a cardiothoracic and vascular surgeon (MCh CTVS) with 25 years of experience, sees patients for bypass surgery at Anand Heart Center in Janki Nagar. He explains why bypass is advised, what the other options are, and what recovery looks like, before you and your family decide.
+**Short answer:** Coronary artery bypass grafting (CABG), usually called bypass surgery, creates a new path for blood to reach the heart muscle when the heart arteries are badly narrowed or blocked. A healthy blood vessel from the chest, arm or leg is joined above and below the blockage, so blood flows around it. In Bhopal, Dr. Anand Yadav, a Cardiothoracic and Vascular Surgeon (MCh CTVS) with 25 years of experience, sees patients for bypass surgery at Anand Heart Center, Chuna Bhatti, Kolar Road, Bhopal. He explains why bypass is advised, what the other options are, and what recovery looks like, before you and your family decide.
 
 ## What is bypass surgery?
 
@@ -136,7 +136,7 @@ The cost depends on the hospital, the room category, the number of grafts, the m
 
 ## Why see Dr. Anand Yadav for bypass surgery?
 
-- He is a cardiothoracic and vascular surgeon with an MCh in Cardiothoracic and Vascular Surgery from SMS Medical College, Jaipur, and a fellowship in adult cardiac surgery in South Australia.
+- He is a Cardiothoracic and Vascular Surgeon with an MCh in Cardiothoracic and Vascular Surgery from SMS Medical College, Jaipur, and a fellowship in adult cardiac surgery in South Australia.
 - He has 25 years of experience in heart, lung and vascular surgery, and studied medicine at Gandhi Medical College, Bhopal.
 - He explains both bypass and stent options so that you understand why one is advised, and he welcomes second-opinion visits with your angiography.
 - He speaks with you and your family in Hindi or English, and takes the time to answer questions before any decision.
@@ -176,7 +176,7 @@ Many insurance plans and government schemes cover heart surgery, subject to thei
 
 ## Book a consultation
 
-Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your angiography and your questions.
+Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your angiography and your questions.
 
 ## Sources
 

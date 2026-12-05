@@ -126,7 +126,7 @@ For suitable holes, especially secundum ASDs and PDAs, a device avoids an incisi
 
 ## Consult Dr. Anand Yadav
 
-For a surgical opinion on your child's heart condition, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For a surgical opinion on your child's heart condition, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

@@ -122,7 +122,7 @@ No. A PET scan helps assess nodules over 8 mm. Small nodules are too small for P
 
 ## Consult Dr. Anand Yadav
 
-For a surgical opinion on a lung nodule, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For a surgical opinion on a lung nodule, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

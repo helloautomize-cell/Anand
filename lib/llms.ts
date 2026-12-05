@@ -15,7 +15,7 @@ export function factsParagraph(): string {
 export function keyFacts(): string[] {
   const a = site.address;
   const facts = [
-    `${site.brand}: heart, lung and vascular surgery in ${a.city}, India.`,
+    `${site.brand}: a Heart, Lung and Vascular Clinic in ${a.city}, India.`,
     `Doctor: ${site.doctor.name}, ${site.doctor.role}, ${site.doctor.experienceYears} years of experience.`,
     `Qualifications: ${site.doctor.qualifications.join("; ")}.`,
   ];
@@ -25,6 +25,7 @@ export function keyFacts(): string[] {
     `Phones: ${phonesDisplay.primary} and ${phonesDisplay.secondary}. WhatsApp: ${site.whatsapp}.`,
     `Hours: ${hoursDisplay}; Sunday closed.`,
     `Languages: English and Hindi.`,
+    `Clinic services: ${site.testsAtClinic}`,
     `Consultation fee: ${site.privateFacts.consultation_fee}.`,
     `Surgery cost: ${site.privateFacts.surgery_cost}.`,
     `Directions: ${site.maps.link}`

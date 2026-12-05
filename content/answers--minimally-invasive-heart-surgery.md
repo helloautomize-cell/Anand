@@ -122,7 +122,7 @@ For some defects in older children, smaller or cosmetic incisions are possible. 
 
 ## Consult Dr. Anand Yadav
 
-To find out whether a smaller incision is suitable for you, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+To find out whether a smaller incision is suitable for you, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

@@ -120,7 +120,7 @@ Ask about your parent's estimated risk, expected hospital stay, how delirium and
 
 ## Consult Dr. Anand Yadav
 
-For an honest assessment of bypass surgery for an older parent, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For an honest assessment of bypass surgery for an older parent, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

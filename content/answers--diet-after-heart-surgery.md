@@ -124,7 +124,7 @@ Occasional small portions on festivals are acceptable for most people, but daily
 
 ## Consult Dr. Anand Yadav
 
-For guidance on recovery and diet after heart surgery, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For guidance on recovery and diet after heart surgery, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

@@ -123,7 +123,7 @@ export function TermsPage() {
             <h2>Contact us</h2>
             <p>
               Anand Heart Center Bhopal, 4th Floor, Vindhya Retreat, Plot No. 5, Near Gut
-              Hospital, Janki Nagar, Chuna Bhatti, Bhopal, Madhya Pradesh 462016.
+              Hospital, Chuna Bhatti, Kolar Road, Bhopal, Madhya Pradesh 462016.
               <br />
               Phone <a href={TEL_PRIMARY}>{phonesDisplay.primary}</a> · Email{" "}
               <a href={MAIL_PRIMARY}>info@anandheartcenter.com</a>

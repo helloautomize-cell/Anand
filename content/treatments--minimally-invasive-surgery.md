@@ -10,7 +10,7 @@ faqs: [{"q": "Is minimally invasive heart surgery the same as keyhole surgery?",
 ---
 # Minimally invasive heart surgery in Bhopal
 
-**Short answer:** Minimally invasive cardiac surgery (MICS) is heart surgery done through a smaller cut, usually between the ribs on the side of the chest or through a partial opening of the breastbone, instead of opening the whole breastbone. It can be used for some valve operations, closure of certain holes in the heart and some types of bypass surgery. The heart is repaired just as thoroughly; what changes is the way in. It does not suit everyone. Dr. Anand Yadav, a cardiothoracic and vascular surgeon at Anand Heart Center, Janki Nagar, Bhopal, assesses whether it is a safe option for you.
+**Short answer:** Minimally invasive cardiac surgery (MICS) is heart surgery done through a smaller cut, usually between the ribs on the side of the chest or through a partial opening of the breastbone, instead of opening the whole breastbone. It can be used for some valve operations, closure of certain holes in the heart and some types of bypass surgery. The heart is repaired just as thoroughly; what changes is the way in. It does not suit everyone. Dr. Anand Yadav, a Cardiothoracic and Vascular Surgeon at Anand Heart Center, Chuna Bhatti, Kolar Road, Bhopal, assesses whether it is a safe option for you.
 
 ## What is minimally invasive heart surgery?
 
@@ -102,7 +102,7 @@ The cost depends on the operation, the hospital, special equipment needed, and t
 
 ## Why see Dr. Anand Yadav for minimally invasive heart surgery?
 
-- He is a cardiothoracic and vascular surgeon (MCh CTVS, SMS Medical College, Jaipur) with a fellowship in adult cardiac surgery in South Australia and 25 years of experience.
+- He is a Cardiothoracic and Vascular Surgeon (MCh CTVS, SMS Medical College, Jaipur) with a fellowship in adult cardiac surgery in South Australia and 25 years of experience.
 - He explains openly whether a smaller cut suits your heart and body, and when the traditional approach is the safer one.
 - He reviews reports from elsewhere if you have been told you need heart surgery and want to know if a minimally invasive approach is possible.
 
@@ -132,7 +132,7 @@ Many insurance plans and government schemes cover heart surgery, subject to thei
 
 ## Book a consultation
 
-Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your echo, angiography and any CT reports.
+Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your echo, angiography and any CT reports.
 
 ## Sources
 

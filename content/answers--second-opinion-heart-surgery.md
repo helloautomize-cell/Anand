@@ -123,7 +123,7 @@ Yes. A family member helps remember information and ask questions. Many Indian f
 
 ## Consult Dr. Anand Yadav
 
-For a second opinion on heart, lung or vascular surgery, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For a second opinion on heart, lung or vascular surgery, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

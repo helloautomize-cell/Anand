@@ -36,7 +36,7 @@ export function Byline({
         <p className="meta">
           <span>
             <Icon name="shield" />
-            Medically reviewed by {DOC.name}, MCh (CTVS) on{" "}
+            {`Medically reviewed by ${DOC.name}, MCh (CTVS) on `}
             <time dateTime={reviewed}>{fmtDate(reviewed)}</time>
           </span>
           {published && (
@@ -78,13 +78,13 @@ export function AuthorBox() {
           {DOC.credentialsShort} · {DOC.role}
         </p>
         <p className="bio">
-          {DOC.name} is a cardiothoracic and vascular surgeon in Bhopal with{" "}
+          {DOC.name} is a Cardiothoracic and Vascular Surgeon in Bhopal with{" "}
           {DOC.experienceYears} years of experience in heart surgery. He trained at Gandhi
           Medical College, Bhopal, Grant Medical College and JJ Hospital, Mumbai, and SMS
           Medical College, Jaipur (MCh CTVS), with a fellowship in adult cardiac surgery in
           South Australia. He is Associate Professor, Department of General Surgery, LN
           Medical College, Bhopal, a visiting cardiac surgeon at Carewell Hospital and
-          Manoria Hospital, and sees patients at {site.brand}, Janki Nagar.
+          Manoria Hospital, and sees patients at {site.brand} in Chuna Bhatti, Kolar Road, Bhopal.
         </p>
         <ul className="chips">
           <li>

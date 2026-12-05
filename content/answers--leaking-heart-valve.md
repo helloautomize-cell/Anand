@@ -120,7 +120,7 @@ Planned surgery for a leaking mitral valve in a stable patient carries a low ris
 
 ## Consult Dr. Anand Yadav
 
-If your echo shows a leaking valve and you want a surgical view on timing, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+If your echo shows a leaking valve and you want a surgical view on timing, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

@@ -2,6 +2,8 @@ import { waLink, WA_HOME } from "@/lib/whatsapp";
 import { phonesDisplay, TEL_PRIMARY, TEL_SECONDARY, MAIL_PRIMARY } from "@/lib/site";
 import { ReviewedBy } from "@/components/reviewed";
 import DATA from "@/data/interactive.json";
+import { ClinicServices } from "@/components/clinic-services";
+import { PatientTime } from "@/components/patient-time";
 export function HomePage() {
   return (
     <>
@@ -20,7 +22,7 @@ export function HomePage() {
                   />
                 </svg>
               </i>
-              Heart, lung and vascular surgery · Bhopal
+              Heart, Lung and Vascular Clinic · Bhopal
             </span>{" "}
             <h1>
               <span className="ln">
@@ -36,10 +38,10 @@ export function HomePage() {
               </span>
             </h1>{" "}
             <p className="sub" data-rv={true} style={{ "--d": ".3s" }}>
-              Heart, lung and vascular surgery in Janki Nagar, Bhopal, with{" "}
-              <b>Dr. Anand Yadav</b>, MCh (CTVS), FACC, and 25 years of experience. An
-              honest opinion on what your heart needs, in plain words, before any decision
-              is made.
+              Anand Heart Center is a Heart, Lung and Vascular Clinic at Chuna Bhatti,
+              Kolar Road, Bhopal. <b>Dr. Anand Yadav</b>, MCh (CTVS), FACC, brings 25
+              years of experience to an honest opinion on what your heart needs, in plain
+              words, before any decision is made.
             </p>{" "}
             <div className="hacts" data-rv={true} style={{ "--d": ".45s" }}>
               {" "}
@@ -112,7 +114,7 @@ export function HomePage() {
                   src="/img/dr-anand-yadav-640.webp"
                   srcSet="/img/dr-anand-yadav-480.webp 480w, /img/dr-anand-yadav-640.webp 640w, /img/dr-anand-yadav-960.webp 960w"
                   sizes="(max-width: 900px) 90vw, 560px"
-                  alt="Dr. Anand Yadav, cardiothoracic and vascular surgeon"
+                  alt="Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon"
                   width={981}
                   height={1226}
                   fetchPriority="high"
@@ -165,7 +167,7 @@ export function HomePage() {
             </div>{" "}
             <div className="hname">
               <b>Dr. Anand Yadav</b>
-              <span>Cardiothoracic and vascular surgeon</span>
+              <span>Cardiothoracic and Vascular Surgeon</span>
             </div>{" "}
           </div>{" "}
         </div>{" "}
@@ -173,6 +175,7 @@ export function HomePage() {
           <div className="row" id="strip"></div>
         </div>{" "}
       </section>{" "}
+      <PatientTime />
       <section id="why-clinic" data-hdr="l">
         {" "}
         <div className="wrap">
@@ -1253,8 +1256,8 @@ export function HomePage() {
                   The heart's <em>closest neighbours.</em>
                 </h3>
                 <p>
-                  Heart and lungs share the chest and work as one. As a cardiothoracic
-                  surgeon, I also treat conditions of the lungs and chest wall.
+                  Heart and lungs share the chest and work as one. As a Cardiothoracic and Vascular
+                  Surgeon, I also treat conditions of the lungs and chest wall.
                 </p>
                 <div className="svcs">
                   <a href="#treatments">Lung and chest surgery</a>
@@ -1600,6 +1603,7 @@ export function HomePage() {
           </div>{" "}
         </div>{" "}
       </section>{" "}
+      <ClinicServices />
       <section id="clinic" className="sec" data-hdr="l">
         {" "}
         <div className="wrap">
@@ -1620,7 +1624,7 @@ export function HomePage() {
               </h2>
             </div>{" "}
             <p className="sub" data-rv={true}>
-              Fourth floor, Vindhya Retreat, Janki Nagar. Away from the street, with time
+              Fourth floor, Vindhya Retreat, Chuna Bhatti, Kolar Road. Away from the street, with time
               for every question.
             </p>{" "}
           </div>{" "}
@@ -1706,7 +1710,7 @@ export function HomePage() {
               <span className="k">Find us</span>
               <h3>4th floor, Vindhya Retreat</h3>
               <p>
-                Plot No. 5, near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal 462016.
+                Plot No. 5, near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal 462016.
               </p>{" "}
               <div className="map">
                 <svg
@@ -1792,9 +1796,9 @@ export function HomePage() {
               </span>
             </h2>{" "}
             <p className="lead" data-rv={true}>
-              A cardiothoracic and vascular surgeon with 25 years of experience, trained
+              A Cardiothoracic and Vascular Surgeon with 25 years of experience, trained
               in Bhopal, Mumbai, Jaipur and Australia. I have helped set up new heart
-              surgery units in six hospitals across Bhopal and Punjab, and teaches surgery
+              surgery units in six hospitals across Bhopal and Punjab, and teach surgery
               at LN Medical College.
             </p>{" "}
             <div className="cg" data-rv={true}>
@@ -1802,14 +1806,14 @@ export function HomePage() {
               <div>
                 <span className="k">Qualifications</span>
                 <b>
-                  MBBS (Gandhi Medical College, Bhopal) · MS (Grant Medical College and
-                  J.J. Hospital, Mumbai) · DNB (General Surgery) · MCh CTVS (SMS Medical
-                  College, Jaipur)
+                  MBBS (Gandhi Medical College, Bhopal, 1991) · MS (Grant Medical College and
+                  J.J. Hospital, Mumbai, 2001) · DNB (General Surgery) · MCh CTVS (SMS
+                  Medical College, Jaipur, 2005)
                 </b>
               </div>{" "}
               <div>
                 <span className="k">Fellowships</span>
-                <b>Adult cardiac surgery, Australia · FACC (US)</b>
+                <b>Adult Cardiac Surgery, Australia, 2010 to 2011 · FACC (US)</b>
               </div>{" "}
               <div>
                 <span className="k">Registration</span>
@@ -1847,7 +1851,7 @@ export function HomePage() {
                   {" "}
                   <li>
                     <div>
-                      Cardiothoracic and vascular surgeon
+                      Cardiothoracic and Vascular Surgeon
                       <small>JK Hospital, LN Medical College, Bhopal</small>
                     </div>
                   </li>{" "}
@@ -1866,23 +1870,23 @@ export function HomePage() {
                 </ul>
               </div>{" "}
               <div>
-                <span className="k">Before</span>
+                <span className="k">Past experience</span>
                 <ul>
                   {" "}
                   <li>
                     <div>
-                      Consultant
-                      <small>Bhopal Memorial Hospital and Research Centre (BMHRC)</small>
+                      Chief Registrar
+                      <small>Flinders Medical Centre, Adelaide, Australia</small>
                     </div>
                   </li>{" "}
                   <li>
                     <div>
-                      Consultant<small>Max Hospitals, Punjab</small>
+                      Visiting Surgeon<small>Mayo Clinic, Rochester, USA</small>
                     </div>
                   </li>{" "}
                   <li>
                     <div>
-                      Fellow, adult cardiac surgery<small>Australia</small>
+                      Visiting Surgeon<small>Swedish Medical Center, Denver, USA</small>
                     </div>
                   </li>
                 </ul>
@@ -1971,10 +1975,10 @@ export function HomePage() {
               <em>BMHRC</em>
             </span>
             <span>Australia</span>
+            <span>Six units</span>
             <span>
               <em>Home</em>
             </span>
-            <span>Six units</span>
             <span>
               <em>Today</em>
             </span>
@@ -2003,7 +2007,7 @@ export function HomePage() {
                   <path d="M38 90V48M58 90V48M92 90V48M112 90V48" />
                   <path className="r" d="M75 30v14M68 37h14" />
                 </svg>
-                <div className="yr">1996</div>
+                <div className="yr">1991</div>
                 <div className="pl">Bhopal</div>
                 <h3>MBBS, Gandhi Medical College</h3>
                 <p>Barkatullah University. Where the doctor in me began.</p>
@@ -2020,7 +2024,7 @@ export function HomePage() {
                   <path d="M15 95h120" />
                   <path className="r" d="M66 58h18" />
                 </svg>
-                <div className="yr">MS</div>
+                <div className="yr">2001</div>
                 <div className="pl">Mumbai</div>
                 <h3>
                   General surgery, Grant Medical College and J.J. Group of Hospitals
@@ -2038,7 +2042,7 @@ export function HomePage() {
                   <path className="r" d="M75 30v-14" />
                   <circle className="r" cx="75" cy="12" r="3" />
                 </svg>
-                <div className="yr">2008</div>
+                <div className="yr">2005</div>
                 <div className="pl">Jaipur</div>
                 <h3>MCh in cardiothoracic and vascular surgery</h3>
                 <p>SMS Medical College. The training to operate on the heart itself.</p>
@@ -2054,7 +2058,7 @@ export function HomePage() {
                   <path d="M62 98V74h26v24" />
                   <path className="r" d="M75 46v18M66 55h18" />
                 </svg>
-                <div className="yr">BMHRC</div>
+                <div className="yr">2006 to 2010</div>
                 <div className="pl">Bhopal</div>
                 <h3>Consultant, Bhopal Memorial Hospital and Research Centre</h3>
                 <p>Years of operating and caring for patients in my own city.</p>
@@ -2068,28 +2072,10 @@ export function HomePage() {
                   <path d="M64 52L50 30h10l26 14M78 66l8 24h-10L60 72" />
                   <path className="r" d="M100 96c10-12 30-12 40 0" />
                 </svg>
-                <div className="yr">2011</div>
+                <div className="yr">2010 to 2011</div>
                 <div className="pl">South Australia</div>
-                <h3>Fellowship in adult cardiac surgery</h3>
-                <p>Advanced heart surgery, learnt alongside teams abroad.</p>
-              </div>
-            </div>{" "}
-            <div className="stop">
-              <i className="dt"></i>
-              <div className="body">
-                <svg className="ill" viewBox="0 0 150 110">
-                  <path d="M30 98V54l45-34 45 34v44" />
-                  <path d="M20 62l55-42 55 42" />
-                  <path d="M14 98h122" />
-                  <path
-                    className="r"
-                    d="M75 86s-16-10-16-20a8 8 0 0 1 16-4 8 8 0 0 1 16 4c0 10-16 20-16 20Z"
-                  />
-                </svg>
-                <div className="yr">2013</div>
-                <div className="pl">Back to Bhopal</div>
-                <h3>I came home</h3>
-                <p>Private practice in the city where my story began.</p>
+                <h3>Fellowship in Adult Cardiac Surgery</h3>
+                <p>Advanced heart surgery, learnt alongside teams abroad, including work as Chief Registrar at Flinders Medical Centre, Adelaide.</p>
               </div>
             </div>{" "}
             <div className="stop">
@@ -2113,6 +2099,24 @@ export function HomePage() {
             <div className="stop">
               <i className="dt"></i>
               <div className="body">
+                <svg className="ill" viewBox="0 0 150 110">
+                  <path d="M30 98V54l45-34 45 34v44" />
+                  <path d="M20 62l55-42 55 42" />
+                  <path d="M14 98h122" />
+                  <path
+                    className="r"
+                    d="M75 86s-16-10-16-20a8 8 0 0 1 16-4 8 8 0 0 1 16 4c0 10-16 20-16 20Z"
+                  />
+                </svg>
+                <div className="yr">2013</div>
+                <div className="pl">Back to Bhopal</div>
+                <h3>I came home</h3>
+                <p>Private practice in the city where my story began.</p>
+              </div>
+            </div>{" "}
+            <div className="stop">
+              <i className="dt"></i>
+              <div className="body">
                 <div className="ph">
                   <img
                     src="/img/signboard.webp"
@@ -2126,7 +2130,7 @@ export function HomePage() {
                   <em>Today</em>
                 </div>
                 <div className="pl">Vindhya Retreat, Bhopal</div>
-                <h3>Anand Heart Center: heart, lung and vascular clinic</h3>
+                <h3>Anand Heart Center: Heart, Lung and Vascular Clinic</h3>
                 <p>
                   Alongside surgery at JK Hospital and teaching at LN Medical College,
                   Bhopal.
@@ -2170,8 +2174,8 @@ export function HomePage() {
               <button type="button">Jaipur</button>
               <button type="button">BMHRC</button>
               <button type="button">Australia</button>
-              <button type="button">Home</button>
               <button type="button">Six units</button>
+              <button type="button">Home</button>
               <button type="button">Today</button>
             </div>
             <i className="pbar">
@@ -2486,8 +2490,8 @@ export function HomePage() {
               {" "}
               <h3>Anand Heart Center Bhopal</h3>{" "}
               <p className="sub">
-                4th Floor, Vindhya Retreat, Plot No. 5, Near Gut Hospital, Janki Nagar,
-                Chuna Bhatti, Bhopal, Madhya Pradesh 462016
+                4th Floor, Vindhya Retreat, Plot No. 5, Near Gut Hospital, Chuna Bhatti,
+                Kolar Road, Bhopal, Madhya Pradesh 462016
               </p>{" "}
               <table className="htab" id="htab"></table>{" "}
               <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>

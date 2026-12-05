@@ -116,7 +116,7 @@ Yes. The mitral valve is affected most often, and the aortic valve frequently as
 
 ## Consult Dr. Anand Yadav
 
-For assessment of rheumatic valve disease, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For assessment of rheumatic valve disease, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

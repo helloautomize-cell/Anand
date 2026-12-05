@@ -2,6 +2,7 @@ import Link from "next/link";
 import { waLink, DEFAULT_MESSAGE } from "@/lib/whatsapp";
 import { phonesDisplay, TEL_PRIMARY, TEL_SECONDARY, MAIL_PRIMARY } from "@/lib/site";
 import { ReviewedBy } from "@/components/reviewed";
+import { PatientTime } from "@/components/patient-time";
 export function ContactPage() {
   return (
     <>
@@ -121,6 +122,7 @@ export function ContactPage() {
           </div>{" "}
         </div>{" "}
       </section>{" "}
+      <PatientTime />
       <section id="ct-find" data-hdr="l">
         {" "}
         <div className="wrap">
@@ -183,7 +185,7 @@ export function ContactPage() {
                     Chuna Bhatti
                   </text>
                   <text x="300" y="196">
-                    Janki Nagar
+                    Kolar Road
                   </text>
                   <text x="214" y="296">
                     Near Gut Hospital
@@ -191,7 +193,7 @@ export function ContactPage() {
                 </svg>
                 <iframe
                   title="Map showing Anand Heart Center, Vindhya Retreat, Bhopal"
-                  data-src="https://maps.google.com/maps?q=Anand%20Heart%20Center%2C%20Vindhya%20Retreat%2C%20Janki%20Nagar%2C%20Chuna%20Bhatti%2C%20Bhopal%20462016&z=16&output=embed"
+                  data-src="https://maps.google.com/maps?q=Anand%20Heart%20Center%2C%20Vindhya%20Retreat%2C%20Chuna%20Bhatti%2C%20Kolar%20Road%2C%20Bhopal%20462016&z=16&output=embed"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                   tabIndex={-1}
@@ -207,7 +209,7 @@ export function ContactPage() {
                 <span className="k">Address</span>
                 <h3>Vindhya Retreat, 4th floor</h3>
                 <p>
-                  Plot No. 5, Near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal, Madhya
+                  Plot No. 5, Near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal, Madhya
                   Pradesh 462016
                 </p>
                 <a

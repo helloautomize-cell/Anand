@@ -12,7 +12,8 @@ function expectFor(route) {
   if (route === "/") return [...base, "WebPage", "FAQPage"];
   if (route === "/about/") return [...base, "ProfilePage"];
   if (route === "/contact/") return [...base, "ContactPage"];
-  if (route === "/treatments/") return [...base, "CollectionPage", "ItemList"];
+  if (route === "/treatments/" || route === "/answers/")
+    return [...base, "CollectionPage", "ItemList"];
   if (route.startsWith("/treatments/")) {
     const therapy = ["check-ups-second-opinion", "follow-up-care"].some((s) =>
       route.includes(s)

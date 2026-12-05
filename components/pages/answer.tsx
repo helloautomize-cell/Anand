@@ -280,7 +280,7 @@ export function AnswerPage({ a }: { a: Answer }) {
                       </span>
                       <span>
                         <b>Dr. Anand Yadav</b>
-                        Cardiothoracic and vascular surgeon, MCh (CTVS)
+                        Cardiothoracic and Vascular Surgeon, MCh (CTVS)
                       </span>
                     </div>
                   </section>

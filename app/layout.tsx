@@ -34,11 +34,11 @@ const instrument = Instrument_Serif({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Anand Heart Center Bhopal",
+    default: "Anand Heart Center: Heart, Lung and Vascular Clinic in Bhopal",
     template: "%s",
   },
   description:
-    "Heart, lung and vascular surgery by Dr. Anand Yadav in Janki Nagar, Bhopal. Book a consultation on WhatsApp.",
+    "Heart, Lung and Vascular Clinic at Chuna Bhatti, Kolar Road, Bhopal, with Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon. Book a consultation on WhatsApp.",
   manifest: "/manifest.json",
   verification: {
     ...(site.verification.google ? { google: site.verification.google } : {}),

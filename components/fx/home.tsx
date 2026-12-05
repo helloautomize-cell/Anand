@@ -98,7 +98,7 @@ const fx = () => {
       "25 years of <em>experience</em>",
       "MCh <em>CTVS</em>, Jaipur",
       "FACC (US)",
-      "Fellowship in <em>adult cardiac surgery</em>, Australia",
+      "Fellowship in <em>Adult Cardiac Surgery</em>, Australia",
       "MS, Mumbai",
       "DNB, General Surgery",
       "Adult heart, lung, vascular, thoracic and <em>children's</em> heart surgery",
@@ -567,7 +567,7 @@ const fx = () => {
         e: "",
         nm: "Lungs and <em>chest</em>",
         f: "For conditions of the lungs, chest wall and the space around the lungs.",
-        d: "As a cardiothoracic surgeon, Dr. Yadav also operates on the lungs and chest, often working with chest physicians.",
+        d: "As a Cardiothoracic and Vascular Surgeon, Dr. Yadav also operates on the lungs and chest, often working with chest physicians.",
         tags: ["Lung lesions", "Fluid or air around the lung", "Chest injuries"],
         j: [
           "CT scan and breathing tests",

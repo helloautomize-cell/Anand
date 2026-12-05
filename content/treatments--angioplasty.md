@@ -10,7 +10,7 @@ faqs: [{"q": "Will I be awake during angioplasty?", "a": "Yes, usually. A local 
 ---
 # Angioplasty and stents in Bhopal
 
-**Short answer:** Angioplasty opens a narrowed or blocked heart artery from the inside. A thin tube is passed through an artery in the wrist or groin up to the heart, a small balloon widens the narrowing, and a fine metal mesh tube called a stent is usually left behind to keep it open. It is done in a cath lab under local anaesthesia, so you stay awake. At Anand Heart Center in Janki Nagar, Bhopal, Dr. Anand Yadav, a cardiothoracic and vascular surgeon, helps you understand whether a stent, bypass surgery or medicines alone suit your blockages.
+**Short answer:** Angioplasty opens a narrowed or blocked heart artery from the inside. A thin tube is passed through an artery in the wrist or groin up to the heart, a small balloon widens the narrowing, and a fine metal mesh tube called a stent is usually left behind to keep it open. It is done in a cath lab under local anaesthesia, so you stay awake. At Anand Heart Center, Chuna Bhatti, Kolar Road, Bhopal, Dr. Anand Yadav, a Cardiothoracic and Vascular Surgeon, helps you understand whether a stent, bypass surgery or medicines alone suit your blockages.
 
 ## What is angioplasty?
 
@@ -118,7 +118,7 @@ The cost depends on the hospital, the number and type of stents, whether it is p
 ## How can Dr. Anand Yadav help if I have been advised a stent?
 
 - He reviews your angiography and reports and explains, in simple words, what the blockages mean.
-- As a cardiothoracic surgeon, he can tell you when bypass surgery would serve you better than a stent, and when a stent or medicines are a sensible choice.
+- As a Cardiothoracic and Vascular Surgeon, he can tell you when bypass surgery would serve you better than a stent, and when a stent or medicines are a sensible choice.
 - If bypass is the better option, he can plan and carry out the surgery.
 - If a stent is the better option, he explains why, so you can go ahead with confidence.
 
@@ -156,7 +156,7 @@ Many insurance plans and government schemes cover these treatments, subject to t
 
 ## Book a consultation
 
-Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your angiography CD or report, and any stent card.
+Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your angiography CD or report, and any stent card.
 
 ## Sources
 

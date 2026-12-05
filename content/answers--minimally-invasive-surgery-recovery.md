@@ -123,7 +123,7 @@ Some older patients benefit from less pain and earlier mobility. However, frailt
 
 ## Consult Dr. Anand Yadav
 
-To discuss recovery expectations for your operation, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+To discuss recovery expectations for your operation, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

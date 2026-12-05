@@ -125,7 +125,7 @@ Surgery is often postponed by 2 to 4 weeks after a chest infection, to reduce br
 
 ## Consult Dr. Anand Yadav
 
-For an early surgical opinion on your child's heart defect, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For an early surgical opinion on your child's heart defect, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

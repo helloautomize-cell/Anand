@@ -30,7 +30,7 @@ export function generateMetadata({ params }: { params: Promise<{ slug: string }>
       openGraph: {
         type: "article",
         url: abs(a.url),
-        siteName: "Anand Heart Center Bhopal",
+        siteName: "Anand Heart Center Bhopal: Heart, Lung and Vascular Clinic",
         title: a.title,
         description: a.description,
         locale: "en_IN",
@@ -77,6 +77,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     datePublished: a.published,
     dateModified: a.lastReviewed,
     mainEntity: { "@id": `${abs(a.url)}#faq` },
+    "@type": ["MedicalWebPage", "WebPage"],
     significantLink: abs(a.pillar),
     relatedLink: a.related.map((r) => abs(`/answers/${r}/`)),
     citation: refs.map((r) => ({ "@type": "CreativeWork", name: plain(r) })),

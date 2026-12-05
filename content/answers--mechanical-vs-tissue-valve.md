@@ -118,7 +118,7 @@ Often, yes. A catheter valve can be placed inside a worn tissue valve (valve-in-
 
 ## Consult Dr. Anand Yadav
 
-To discuss which valve type suits your age and lifestyle, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+To discuss which valve type suits your age and lifestyle, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

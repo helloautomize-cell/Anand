@@ -125,7 +125,7 @@ Yes. Meeting the surgeon with your family helps everyone understand why the oper
 
 ## Consult Dr. Anand Yadav
 
-For a surgical opinion on heart, lung or vascular conditions, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For a surgical opinion on heart, lung or vascular conditions, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

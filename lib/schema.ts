@@ -1,4 +1,5 @@
 import { abs, seo, site } from "./site";
+import { CLINIC_SERVICES } from "./clinic-services";
 import type { Faq, Treatment } from "./content";
 import { lastmod, publishedDate } from "./lastmod";
 
@@ -90,7 +91,7 @@ export function orgSchema() {
     name: site.brand,
     alternateName: [site.shortName, "Anand Heart Centre"],
     url: abs("/"),
-    description: `${site.brand}: the practice of ${site.doctor.name}, cardiothoracic and vascular surgeon in ${site.address.city}, for heart, valve, children's heart, vascular, lung and chest surgery, check-ups, second opinions and follow-up care.`,
+    description: `${site.brand}: a Heart, Lung and Vascular Clinic led by ${site.doctor.name}, Cardiothoracic and Vascular Surgeon in ${site.address.city}, for heart, valve, children's heart, vascular, lung and chest surgery, check-ups, second opinions and follow-up care.`,
     logo: { "@type": "ImageObject", url: LOGO, contentUrl: LOGO },
     image: OG,
     founder: ref(DOCTOR_ID),
@@ -107,7 +108,7 @@ export function clinicSchema() {
     "@id": CLINIC_ID,
     name: site.brand,
     alternateName: [site.shortName, "Anand Heart Centre", "Dr. Anand Yadav Heart Clinic"],
-    description: `Heart, lung and vascular surgery consultations with ${site.doctor.name} in Janki Nagar, Chuna Bhatti, Bhopal. ECG, echo and TMT at the clinic.`,
+    description: `Heart, Lung and Vascular Clinic consultations with ${site.doctor.name} in Chuna Bhatti, Kolar Road, Bhopal. Consultation, lab and blood tests, ECG, echo, TMT, radiology and pharmacy under one roof.`,
     url: abs("/"),
     image: abs("/img/signboard.webp"),
     logo: LOGO,
@@ -128,11 +129,19 @@ export function clinicSchema() {
       availableLanguage: ["en", "hi"],
     },
     areaServed: AREA_SERVED,
-    availableService: TREATMENT_LIST.map((t) => ({
-      "@type": t.therapy ? "MedicalTherapy" : "MedicalProcedure",
-      name: t.name,
-      url: abs(t.url),
-    })),
+    availableService: [
+      ...TREATMENT_LIST.map((t) => ({
+        "@type": t.therapy ? "MedicalTherapy" : "MedicalProcedure",
+        name: t.name,
+        url: abs(t.url),
+      })),
+      ...CLINIC_SERVICES.map((service) => ({
+        "@type": service.schemaType,
+        name: service.name,
+        description: service.short,
+        url: `${abs("/")}#services`,
+      })),
+    ],
     isAcceptingNewPatients: true,
     knowsLanguage: ["en", "hi"],
     founder: ref(DOCTOR_ID),
@@ -150,19 +159,19 @@ function credentials() {
     recognizedBy: { "@type": "CollegeOrUniversity", name: by },
   });
   return [
-    deg("MBBS", "Gandhi Medical College, Bhopal"),
-    deg("MS, General Surgery", "Grant Medical College and JJ Hospital, Mumbai"),
+    deg("MBBS (1991)", "Gandhi Medical College, Bhopal"),
+    deg("MS, General Surgery (2001)", "Grant Medical College and JJ Hospital, Mumbai"),
     {
       "@type": "EducationalOccupationalCredential",
       credentialCategory: "degree",
       name: "DNB, General Surgery",
       recognizedBy: { "@type": "Organization", name: "National Board of Examinations" },
     },
-    deg("MCh, Cardiothoracic and Vascular Surgery", "SMS Medical College, Jaipur"),
+    deg("MCh, Cardiothoracic and Vascular Surgery (2005)", "SMS Medical College, Jaipur"),
     {
       "@type": "EducationalOccupationalCredential",
       credentialCategory: "certificate",
-      name: "Fellowship in adult cardiac surgery, South Australia",
+      name: "Fellowship in Adult Cardiac Surgery, South Australia (2010 to 2011)",
     },
     {
       "@type": "EducationalOccupationalCredential",
@@ -188,7 +197,7 @@ export function physicianSchema() {
     honorificPrefix: "Dr.",
     honorificSuffix: site.doctor.credentialsShort,
     jobTitle: site.doctor.role,
-    description: `${site.doctor.name} is a cardiothoracic and vascular surgeon in ${site.address.city} with ${site.doctor.experienceYears} years of experience in heart surgery. MCh (CTVS) from SMS Medical College, Jaipur, and a fellowship in adult cardiac surgery in South Australia. Associate Professor, Department of General Surgery, LN Medical College, Bhopal, and visiting cardiac surgeon at Carewell Hospital and Manoria Hospital, Bhopal.`,
+    description: `${site.doctor.name} is a Cardiothoracic and Vascular Surgeon in ${site.address.city} with ${site.doctor.experienceYears} years of experience in heart surgery. MBBS in 1991, MS General Surgery in 2001 and MCh CTVS in 2005. He was a consultant at BMHRC from 2006 to 2010, completed an adult cardiac surgery fellowship in Australia from 2010 to 2011, and his past experience includes Chief Registrar at Flinders Medical Centre, Adelaide, Australia, Visiting Surgeon at Mayo Clinic, Rochester, USA, and Visiting Surgeon at Swedish Medical Center, Denver, USA. Associate Professor, Department of General Surgery, LN Medical College, Bhopal, and visiting cardiac surgeon at Carewell Hospital and Manoria Hospital, Bhopal.`,
     url: abs("/about/"),
     image: { "@type": "ImageObject", url: DOCTOR_IMG, contentUrl: DOCTOR_IMG, caption: site.doctor.name },
     telephone: site.phones.primary,
@@ -415,6 +424,7 @@ export const TREATMENT_LIST: TreatmentInfo[] = [
     slug: "check-ups-second-opinion",
     url: "/treatments/check-ups-second-opinion/",
     name: "Heart check-up and second opinion",
+    therapy: true,
     procedureType: "NoninvasiveProcedure",
     bodyLocation: "Heart",
     alternateName: ["Cardiac check-up", "Second opinion before heart surgery", "ECG, echo and TMT"],

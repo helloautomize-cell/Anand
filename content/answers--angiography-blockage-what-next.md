@@ -115,7 +115,7 @@ Yes. The CD shows the actual images, which matter far more than the written repo
 
 ## Consult Dr. Anand Yadav
 
-To review your angiography films and plan next steps, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+To review your angiography films and plan next steps, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

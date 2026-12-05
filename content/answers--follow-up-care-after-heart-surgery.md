@@ -121,7 +121,7 @@ Contact the clinic to reschedule as soon as possible. Do not stop medicines. If 
 
 ## Consult Dr. Anand Yadav
 
-For follow-up care and recovery reviews after heart surgery, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+For follow-up care and recovery reviews after heart surgery, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

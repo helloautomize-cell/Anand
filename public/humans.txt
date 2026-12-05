@@ -1,8 +1,9 @@
 /* TEAM */
 Site: Anand Heart Center Bhopal
-Doctor: Dr. Anand Yadav, Cardiothoracic and vascular surgeon
+Practice: Heart, Lung and Vascular Clinic
+Doctor: Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon
 Location: 4th Floor, Vindhya Retreat, Plot No. 5, Near Gut Hospital,
-Janki Nagar, Chuna Bhatti, Bhopal 462016, India
+Chuna Bhatti, Kolar Road, Bhopal 462016, India
 Contact: WhatsApp +919111950821
 
 /* SITE */

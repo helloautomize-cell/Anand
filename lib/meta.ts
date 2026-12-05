@@ -29,7 +29,7 @@ export function pageMeta(url: string, file: string, generatedOg = false): Metada
     openGraph: {
       type: "website",
       url: canonical,
-      siteName: "Anand Heart Center Bhopal",
+      siteName: "Anand Heart Center Bhopal: Heart, Lung and Vascular Clinic",
       title: c.title,
       description: c.description,
       locale: "en_IN",

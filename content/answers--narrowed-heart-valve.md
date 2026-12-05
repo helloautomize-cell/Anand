@@ -115,7 +115,7 @@ Most patients stay 6 to 8 days in hospital and recover fully over 6 to 12 weeks.
 
 ## Consult Dr. Anand Yadav
 
-If a parent has a narrowed valve and you want to know whether replacement is needed, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+If a parent has a narrowed valve and you want to know whether replacement is needed, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

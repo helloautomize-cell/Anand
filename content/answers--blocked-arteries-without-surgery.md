@@ -106,7 +106,7 @@ You do not stop heart medicines for surgery; you continue most of them after it.
 
 ## Consult Dr. Anand Yadav
 
-If you want to know whether your blockages can be managed without an operation, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+If you want to know whether your blockages can be managed without an operation, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

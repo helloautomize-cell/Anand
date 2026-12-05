@@ -10,7 +10,7 @@ faqs: [{"q": "Does leg pain on walking always need surgery?", "a": "No. Many peo
 ---
 # Vascular surgery in Bhopal
 
-**Short answer:** Vascular surgery treats problems of the arteries and veins outside the heart. The most common reasons people see a vascular surgeon are blocked leg arteries (leg pain on walking or wounds that do not heal), varicose veins, a bulging artery called an aneurysm, and the need for a fistula for dialysis. Many of these can be managed with medicines and lifestyle changes first; others need a procedure or an operation. Dr. Anand Yadav, a cardiothoracic and vascular surgeon at Anand Heart Center, Janki Nagar, Bhopal, explains your options side by side.
+**Short answer:** Vascular surgery treats problems of the arteries and veins outside the heart. The most common reasons people see a vascular surgeon are blocked leg arteries (leg pain on walking or wounds that do not heal), varicose veins, a bulging artery called an aneurysm, and the need for a fistula for dialysis. Many of these can be managed with medicines and lifestyle changes first; others need a procedure or an operation. Dr. Anand Yadav, a Cardiothoracic and Vascular Surgeon at Anand Heart Center, Chuna Bhatti, Kolar Road, Bhopal, explains your options side by side.
 
 ## What does a vascular surgeon treat?
 
@@ -162,7 +162,7 @@ Many insurance plans and government schemes cover vascular treatment, subject to
 
 ## Book a consultation
 
-Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your scans, sugar reports and any wound photos.
+Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your scans, sugar reports and any wound photos.
 
 ## Sources
 

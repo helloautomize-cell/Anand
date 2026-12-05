@@ -10,7 +10,7 @@ faqs: [{"q": "Can a hole in the heart close on its own?", "a": "Many small VSDs 
 ---
 # Children's heart surgery in Bhopal
 
-**Short answer:** Some children are born with a heart that formed differently, called congenital heart disease. Common examples are a hole in the heart (ASD or VSD), an open blood vessel that should have closed after birth (PDA), a narrow valve, or a combination such as tetralogy of Fallot. Some close or stay harmless on their own; others need a procedure through a catheter or an operation. Dr. Anand Yadav, a cardiothoracic and vascular surgeon at Anand Heart Center, Janki Nagar, Bhopal, explains to parents what the condition is, whether and when treatment is needed, and what to expect at every step.
+**Short answer:** Some children are born with a heart that formed differently, called congenital heart disease. Common examples are a hole in the heart (ASD or VSD), an open blood vessel that should have closed after birth (PDA), a narrow valve, or a combination such as tetralogy of Fallot. Some close or stay harmless on their own; others need a procedure through a catheter or an operation. Dr. Anand Yadav, a Cardiothoracic and Vascular Surgeon at Anand Heart Center, Chuna Bhatti, Kolar Road, Bhopal, explains to parents what the condition is, whether and when treatment is needed, and what to expect at every step.
 
 ## What is congenital heart disease?
 
@@ -113,7 +113,7 @@ Yes. Under the Rashtriya Bal Swasthya Karyakram (RBSK), the Government of India 
 
 ## Why see Dr. Anand Yadav for your child's heart?
 
-- He is a cardiothoracic and vascular surgeon (MCh CTVS) with 25 years of experience in heart surgery.
+- He is a Cardiothoracic and Vascular Surgeon (MCh CTVS) with 25 years of experience in heart surgery.
 - He takes time to explain the diagnosis to both parents, and to grandparents if they are part of the decision, in Hindi or English.
 - He reviews echo reports from elsewhere and tells you whether surgery is needed now, later, or not at all.
 - He works with paediatric cardiologists when a catheter device is the better choice for the child.
@@ -147,7 +147,7 @@ Many insurance plans and government schemes, including RBSK for eligible childre
 
 ## Book a consultation
 
-Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your child's echo reports, discharge summaries and vaccination card.
+Anand Heart Center, 4th Floor, Vindhya Retreat, Plot No. 5, near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal 462016. Monday to Saturday, 10 am to 7:30 pm. Call or WhatsApp 091119 50821. Bring your child's echo reports, discharge summaries and vaccination card.
 
 ## Sources
 

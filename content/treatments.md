@@ -2,7 +2,7 @@
 title: "Treatments | Anand Heart Center Bhopal"
 url: /treatments/
 template: treatments
-description: "Heart, valve, children's heart, vascular and chest surgery in Bhopal, plus check-ups and second opinions. Find the right treatment and book a consultation."
+description: "Heart, Lung and Vascular surgery in Bhopal, including valve, children's heart and chest surgery, plus check-ups and second opinions."
 faqs:
   - q: "Will I definitely need surgery?"
     a: "Not always. Many heart and vessel conditions are first treated with medicines, lifestyle changes or a procedure through a tube. Surgery is advised only when it is the right option for you, and the reasons are explained clearly."

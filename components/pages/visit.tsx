@@ -3,6 +3,8 @@ import { waLink, WA_HOME } from "@/lib/whatsapp";
 import { phonesDisplay, TEL_PRIMARY, TEL_SECONDARY, MAIL_PRIMARY } from "@/lib/site";
 import DATA from "@/data/interactive.json";
 import { ReviewedBy } from "@/components/reviewed";
+import { PatientTime } from "@/components/patient-time";
+import { ClinicServices } from "@/components/clinic-services";
 
 const FVG = DATA.visitGroups as [string, [string, string][]][];
 const FVT = FVG.reduce((n, g) => n + g[1].length, 0);
@@ -116,6 +118,7 @@ export function VisitPage() {
           </div>{" "}
         </div>{" "}
       </section>{" "}
+      <PatientTime />
       <section id="minutes" data-hdr="l">
         {" "}
         <div className="stage">
@@ -728,6 +731,7 @@ export function VisitPage() {
           </div>{" "}
         </div>{" "}
       </section>{" "}
+      <ClinicServices />
       <section id="fv-bring" data-hdr="l">
         {" "}
         <div className="wrap">
@@ -1038,8 +1042,8 @@ export function VisitPage() {
               {" "}
               <h3>Anand Heart Center Bhopal</h3>{" "}
               <p className="sub">
-                4th Floor, Vindhya Retreat, Plot No. 5, Near Gut Hospital, Janki Nagar,
-                Chuna Bhatti, Bhopal, Madhya Pradesh 462016
+                4th Floor, Vindhya Retreat, Plot No. 5, Near Gut Hospital, Chuna Bhatti,
+                Kolar Road, Bhopal, Madhya Pradesh 462016
               </p>{" "}
               <table className="htab" id="htab"></table>{" "}
               <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>

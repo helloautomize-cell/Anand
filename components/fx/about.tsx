@@ -7,7 +7,7 @@ const fx = () => {
     const TR = [
       {
         k: "Bhopal",
-        y: "1996 · Bhopal",
+        y: "1991 · Bhopal",
         h: "MBBS",
         p: "Medical school at Gandhi Medical College, Bhopal. Where the doctor in him began.",
         i: "Gandhi Medical College, Bhopal",
@@ -15,7 +15,7 @@ const fx = () => {
       },
       {
         k: "Mumbai",
-        y: "Mumbai",
+        y: "2001 · Mumbai",
         h: "MS and DNB, General Surgery",
         p: "Surgical training at Grant Medical College and the J.J. Group of Hospitals, then the DNB. The steady hands of a surgeon.",
         i: "Grant Medical College and J.J. Hospital",
@@ -23,7 +23,7 @@ const fx = () => {
       },
       {
         k: "Jaipur",
-        y: "2008 · Jaipur",
+        y: "2005 · Jaipur",
         h: "MCh, Cardiothoracic and Vascular Surgery",
         p: "Super-specialist training to operate on the heart, lungs and blood vessels themselves.",
         i: "SMS Medical College, Jaipur",
@@ -31,7 +31,7 @@ const fx = () => {
       },
       {
         k: "BMHRC",
-        y: "Bhopal",
+        y: "2006 to 2010 · Bhopal",
         h: "Consultant, BMHRC",
         p: "Years of operating and caring for patients at Bhopal Memorial Hospital and Research Centre, in his own city.",
         i: "Bhopal Memorial Hospital and Research Centre",
@@ -39,10 +39,10 @@ const fx = () => {
       },
       {
         k: "Australia",
-        y: "2011 · South Australia",
-        h: "Fellowship in adult cardiac surgery",
-        p: "Advanced adult heart surgery, learnt alongside surgical teams abroad.",
-        i: "South Australia",
+        y: "2010 to 2011 · South Australia",
+        h: "Fellowship in Adult Cardiac Surgery",
+        p: "Advanced adult heart surgery, learnt alongside surgical teams abroad. His Chief Registrar work at Flinders Medical Centre, Adelaide, belongs to this chapter.",
+        i: "South Australia · Flinders Medical Centre",
         ill: 4,
       },
       {
@@ -137,8 +137,8 @@ const fx = () => {
       "MBBS, <em>Bhopal</em>",
       "MS, <em>Mumbai</em>",
       "DNB, General Surgery",
-      "MCh CTVS, <em>Jaipur</em>",
-      "Fellowship, <em>South Australia</em>",
+      "MCh CTVS, <em>Jaipur, 2005</em>",
+      "Fellowship, <em>South Australia, 2010 to 2011</em>",
       "FACC (US)",
       "25 years in <em>surgery</em>",
     ];

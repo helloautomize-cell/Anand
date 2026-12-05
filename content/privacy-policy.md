@@ -12,7 +12,7 @@ How Anand Heart Center Bhopal handles the personal and health information you sh
 
 ## Who we are
 This website is run by Anand Heart Center Bhopal, the clinic of Dr. Anand Yadav ("we", "us"). We are responsible for the information described in this policy.
-Anand Heart Center Bhopal, 4th Floor, Vindhya Retreat, Plot No. 5, Near Gut Hospital, Janki Nagar, Chuna Bhatti, Bhopal, Madhya Pradesh 462016. Phone 091119 50821 · Email info@anandheartcenter.com
+Anand Heart Center Bhopal, 4th Floor, Vindhya Retreat, Plot No. 5, Near Gut Hospital, Chuna Bhatti, Kolar Road, Bhopal, Madhya Pradesh 462016. Phone 091119 50821 · Email info@anandheartcenter.com
 
 ## What we collect
 This website does not ask you to create an account and does not store the forms you fill in. We receive information only when you choose to contact us:

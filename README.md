@@ -1,7 +1,6 @@
 # Anand Heart Center Bhopal
 
-Website for Dr. Anand Yadav, cardiothoracic and vascular surgeon in Janki
-Nagar, Bhopal. Booking is WhatsApp only; there is no backend, database or
+Website for Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon at Chuna Bhatti, Kolar Road, Bhopal. Booking is WhatsApp only; there is no backend, database or
 email service.
 
 ## Stack

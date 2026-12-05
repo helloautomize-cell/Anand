@@ -113,7 +113,7 @@ There is no fixed number, but needing three or more stents across several arteri
 
 ## Consult Dr. Anand Yadav
 
-If you have been offered both options and want a surgeon's view of your films, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. [Book a consultation on WhatsApp](/contact/).
+If you have been offered both options and want a surgeon's view of your films, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 

@@ -115,7 +115,7 @@ Some mitral repairs can be done through a small incision on the right side of th
 
 ## Consult Dr. Anand Yadav
 
-To find out whether your valve can be repaired, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Janki Nagar, Chuna Bhatti, Bhopal. Bring your echo report and any CD. [Book a consultation on WhatsApp](/contact/).
+To find out whether your valve can be repaired, consult Dr. Anand Yadav at Anand Heart Center, Vindhya Retreat, Chuna Bhatti, Kolar Road, Bhopal. Bring your echo report and any CD. [Book a consultation on WhatsApp](/contact/).
 
 ## References
 
