@@ -220,6 +220,71 @@
     "description": "What should you eat after heart surgery? A Bhopal heart surgeon explains a practical Indian diet for recovery: protein, oil, salt, sweets and sample meals."
   },
   {
+    "url": "/patient-guides/",
+    "template": "patient-guides",
+    "description": "In-depth patient guides on coronary artery disease, heart attack and bypass surgery in plain words, reviewed by Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon in Bhopal."
+  },
+  {
+    "url": "/patient-guides/coronary-artery-disease-causes-tests-treatment/",
+    "template": "guide",
+    "description": "Coronary artery disease explained in plain words: causes, warning signs, ECG, echo, TMT and angiography, and how medicines, stents and bypass surgery fit together."
+  },
+  {
+    "url": "/patient-guides/heart-attack-vs-cardiac-arrest/",
+    "template": "guide",
+    "description": "Heart attack and cardiac arrest are not the same. Learn how they differ, the warning signs of each, and what to do first while emergency help is on its way."
+  },
+  {
+    "url": "/patient-guides/silent-heart-attack-diabetes-women/",
+    "template": "guide",
+    "description": "A silent heart attack can happen with mild or no symptoms, especially in people with diabetes and in women. Learn the quiet signs and how it is found."
+  },
+  {
+    "url": "/patient-guides/heart-disease-young-indians/",
+    "template": "guide",
+    "description": "Why heart attacks and coronary artery disease are appearing earlier in Indian adults, the main risk factors, and practical checks to start in your 30s."
+  },
+  {
+    "url": "/patient-guides/stable-vs-unstable-angina/",
+    "template": "guide",
+    "description": "Stable angina follows a predictable pattern; unstable angina is new, worsening or happens at rest. Learn the difference, the tests and when it is an emergency."
+  },
+  {
+    "url": "/patient-guides/golden-hour-heart-attack/",
+    "template": "guide",
+    "description": "Why reaching hospital quickly after a heart attack protects heart muscle, what causes delays, and simple steps families can plan in advance."
+  },
+  {
+    "url": "/patient-guides/coronary-bypass-surgery-cabg-guide/",
+    "template": "guide",
+    "description": "A step-by-step guide to coronary artery bypass grafting (CABG): why it is advised, tests before surgery, the operation, ICU, hospital stay, risks and recovery."
+  },
+  {
+    "url": "/patient-guides/off-pump-vs-on-pump-bypass/",
+    "template": "guide",
+    "description": "On-pump bypass uses a heart-lung machine; off-pump (beating-heart) bypass does not. Learn how they differ, who each may suit and what to ask your surgeon."
+  },
+  {
+    "url": "/patient-guides/arterial-vs-vein-grafts-bypass/",
+    "template": "guide",
+    "description": "Bypass grafts can come from the chest wall, forearm or leg. Learn how arterial and vein grafts differ, why surgeons choose them and what affects durability."
+  },
+  {
+    "url": "/patient-guides/preparing-for-bypass-surgery/",
+    "template": "guide",
+    "description": "How to prepare for bypass surgery: the tests you may need, why your medicines are reviewed, stopping tobacco, breathing exercises and practical family planning."
+  },
+  {
+    "url": "/patient-guides/icu-after-heart-surgery/",
+    "template": "guide",
+    "description": "What families can expect in the ICU after heart surgery: tubes, drains, monitors, the breathing tube, visiting, and how patients usually progress to the ward."
+  },
+  {
+    "url": "/patient-guides/bypass-surgery-diabetes-kidney-disease/",
+    "template": "guide",
+    "description": "How diabetes and kidney disease affect bypass surgery decisions, risks and recovery, and the extra steps heart teams take to keep patients safe."
+  },
+  {
     "url": "/symptoms/",
     "template": "symptoms",
     "description": "Heart symptoms to take seriously: chest pain, breathlessness, swelling and more. What each can mean and when to see a heart surgeon in Bhopal."

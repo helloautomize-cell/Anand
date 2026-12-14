@@ -1,13 +1,19 @@
 import { site, abs } from "@/lib/site";
 import { loadPages, loadTreatments } from "@/lib/content";
 import { loadAnswers } from "@/lib/answers";
+import { loadGuides } from "@/lib/guides";
 import { factsParagraph, keyFacts, questionsSection, REVIEWER_LINE, REG_CONFIRMED } from "@/lib/llms";
 
 export const dynamic = "force-static";
 
 export function GET() {
   const pages = loadPages()
-    .filter((p) => (!p.url.startsWith("/treatments/") || p.url === "/treatments/") && !/^\/answers\/.+/.test(p.url))
+    .filter(
+      (p) =>
+        (!p.url.startsWith("/treatments/") || p.url === "/treatments/") &&
+        !/^\/answers\/.+/.test(p.url) &&
+        !/^\/patient-guides\/.+/.test(p.url)
+    )
     .map((p) => `- [${p.url}](${abs(p.url)}): ${p.description}`)
     .join("\n");
   const treatments = loadTreatments()
@@ -15,6 +21,9 @@ export function GET() {
     .join("\n");
   const answers = loadAnswers()
     .map((a) => `- [${a.h1}](${abs(a.url)}): ${a.description}`)
+    .join("\n");
+  const guides = loadGuides()
+    .map((g) => `- [${g.h1}](${abs(g.url)}): ${g.description}`)
     .join("\n");
   const localWords = Object.entries(site.localWords)
     .map(([en, local]) => `- ${en}: ${local}`)
@@ -59,6 +68,10 @@ ${treatments}
 ## Patient answers (one question per page, reviewed by Dr. Anand Yadav)
 Index: ${abs("/answers/")}
 ${answers}
+
+## Patient guides (in-depth guides on heart disease and bypass surgery, reviewed by Dr. Anand Yadav)
+Index: ${abs("/patient-guides/")}
+${guides}
 
 ## Pages
 ${pages}
