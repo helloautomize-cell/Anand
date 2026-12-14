@@ -1,0 +1,41 @@
+/* Patient guides: small additions on top of article.css. */
+.ar-faq summary h3 {
+  display: inline;
+  font: inherit;
+  margin: 0;
+  color: inherit;
+  letter-spacing: inherit;
+}
+.ar-art > .gd-key {
+  padding: 28px 30px !important;
+}
+.gd-lead p {
+  margin: 0 0 1em;
+}
+.an-card.gd-pillar {
+  grid-column: 1 / -1;
+}
+.gd-badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #d23133;
+}
+.gd-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: 0 0 14px;
+  font-size: 0.8rem;
+  opacity: 0.72;
+}
+.gd-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.gd-meta svg {
+  width: 14px;
+  height: 14px;
+}
