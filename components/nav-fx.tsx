@@ -87,19 +87,20 @@ const navFx = () => {
   );
 };
 
+/* Section links stay highlighted on their child pages. */
+const SECTIONS = ["/answers/", "/patient-guides/"];
+const isHere = (href: string, pn: string) =>
+  href === pn || (SECTIONS.includes(href) && pn.startsWith(href));
+
 function applyHere(pathname: string) {
   const pn = pathname.endsWith("/") ? pathname : pathname + "/";
   document.querySelectorAll<HTMLElement>(".nav a").forEach((a) => {
     const href = a.getAttribute("href") ?? "";
     const isMi = a.classList.contains("mi");
-    a.classList.toggle(
-      isMi ? "here" : "on",
-      href === pn || (href === "/answers/" && pn.startsWith("/answers/"))
-    );
+    a.classList.toggle(isMi ? "here" : "on", isHere(href, pn));
   });
   document.querySelectorAll<HTMLElement>(".mm nav>a").forEach((a) => {
-    const h = a.getAttribute("href") ?? "";
-    a.classList.toggle("on", h === pn || (h === "/answers/" && pn.startsWith("/answers/")));
+    a.classList.toggle("on", isHere(a.getAttribute("href") ?? "", pn));
   });
   const dd = document.querySelector(".nav .dd");
   dd?.classList.toggle("on", pn.startsWith("/treatments/"));

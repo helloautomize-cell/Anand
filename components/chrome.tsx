@@ -119,6 +119,9 @@ export function Footer() {
                 <Link href="/answers/">Patient answers</Link>
               </li>
               <li>
+                <Link href="/patient-guides/">Patient guides</Link>
+              </li>
+              <li>
                 <Link href="/contact/">Contact and visit</Link>
               </li>
             </ul>

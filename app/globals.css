@@ -140,18 +140,38 @@ html[data-env="prod"] .chip {
   display: none !important;
 }
 
-/* main nav: keep items on one line when the Answers link is added */
+/* main nav: eight items, kept on one line at every width */
 .nav > a,
 .nav .ddb,
 .hdr .bar > .btn {
   white-space: nowrap;
 }
-@media (min-width: 1101px) and (max-width: 1260px) {
-  .nav {
-    gap: 0;
+.hdr .nav {
+  gap: 0;
+}
+.hdr .nav > a,
+.hdr .nav .ddb {
+  padding: 8px 10px;
+}
+@media (min-width: 1201px) and (max-width: 1360px) {
+  .hdr .nav {
+    font-size: 0.86rem;
   }
-  .nav > a,
-  .nav .ddb {
-    padding: 8px 10px;
+  .hdr .nav > a,
+  .hdr .nav .ddb {
+    padding: 8px 7px;
+  }
+}
+/* below 1200px the eight links no longer fit beside the logo and button, so use the menu button */
+@media (max-width: 1200px) {
+  .hdr .bar .nav {
+    display: none;
+  }
+  .hdr .bar .mtog {
+    display: grid;
+    margin-left: auto;
+  }
+  .hdr .bar > a.btn {
+    display: none;
   }
 }
