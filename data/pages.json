@@ -222,7 +222,7 @@
   {
     "url": "/patient-guides/",
     "template": "patient-guides",
-    "description": "In-depth patient guides on coronary artery disease, heart attack and bypass surgery in plain words, reviewed by Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon in Bhopal."
+    "description": "In-depth patient guides on coronary artery disease, heart attack, angioplasty, bypass surgery and heart valve disease in plain words, reviewed by Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon in Bhopal."
   },
   {
     "url": "/patient-guides/coronary-artery-disease-causes-tests-treatment/",
@@ -283,6 +283,66 @@
     "url": "/patient-guides/bypass-surgery-diabetes-kidney-disease/",
     "template": "guide",
     "description": "How diabetes and kidney disease affect bypass surgery decisions, risks and recovery, and the extra steps heart teams take to keep patients safe."
+  },
+  {
+    "url": "/patient-guides/angioplasty-and-stents-guide/",
+    "template": "guide",
+    "description": "How angioplasty and stents open narrowed heart arteries, who they suit, how they compare with bypass, the risks, and what life looks like after a stent."
+  },
+  {
+    "url": "/patient-guides/drug-eluting-vs-bare-metal-stents/",
+    "template": "guide",
+    "description": "How drug-eluting and bare-metal stents differ, why drug-eluting stents are now used for most patients, and what each means for blood thinners and follow-up."
+  },
+  {
+    "url": "/patient-guides/blood-thinners-after-stent/",
+    "template": "guide",
+    "description": "Why blood thinners are needed after a stent, what dual antiplatelet therapy means, the risk of stopping early and what to do before dental work or surgery."
+  },
+  {
+    "url": "/patient-guides/in-stent-restenosis/",
+    "template": "guide",
+    "description": "A stented artery can narrow again. Learn what in-stent restenosis is, its warning signs, how it is diagnosed and the treatment options, including bypass."
+  },
+  {
+    "url": "/patient-guides/which-heart-test-do-you-need/",
+    "template": "guide",
+    "description": "What ECG, echocardiogram, treadmill test, CT coronary angiography and coronary angiography each show, how they differ and why doctors choose one over another."
+  },
+  {
+    "url": "/patient-guides/wrist-vs-groin-angioplasty/",
+    "template": "guide",
+    "description": "Angioplasty can be done through the wrist (radial) or groin (femoral). See how they compare for comfort, bleeding risk and recovery, and who suits each."
+  },
+  {
+    "url": "/patient-guides/heart-valve-disease-guide/",
+    "template": "guide",
+    "description": "Heart valve disease explained: narrowed and leaking valves, symptoms, echo findings, stages, and when repair, replacement or catheter treatment is considered."
+  },
+  {
+    "url": "/patient-guides/aortic-stenosis-elderly/",
+    "template": "guide",
+    "description": "Aortic stenosis in older adults: breathlessness, chest tightness and fainting, how severity is measured, and how doctors choose between surgery and TAVI."
+  },
+  {
+    "url": "/patient-guides/mitral-valve-prolapse/",
+    "template": "guide",
+    "description": "Mitral valve prolapse is often harmless but can sometimes cause a significant leak. Learn the symptoms, what the echo shows and when repair is considered."
+  },
+  {
+    "url": "/patient-guides/tavi-vs-surgical-aortic-valve-replacement/",
+    "template": "guide",
+    "description": "How TAVI and open surgical aortic valve replacement differ, the factors heart teams weigh, recovery differences and questions to ask before deciding."
+  },
+  {
+    "url": "/patient-guides/life-with-mechanical-heart-valve/",
+    "template": "guide",
+    "description": "Living with a mechanical heart valve: why lifelong blood thinners are needed, what INR testing means, food and medicine interactions and warning signs."
+  },
+  {
+    "url": "/patient-guides/heart-valve-disease-pregnancy/",
+    "template": "guide",
+    "description": "How heart valve disease affects pregnancy, why pre-pregnancy planning matters, blood thinner considerations with valves, and the team involved in care."
   },
   {
     "url": "/symptoms/",

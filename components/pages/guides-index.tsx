@@ -24,8 +24,9 @@ export function GuidesIndexPage() {
             <em>heart care explained.</em>
           </h1>
           <p className="lead an-fade" style={{ "--d": ".25s" }}>
-            In-depth guides on coronary artery disease, heart attack and bypass surgery. Each one walks through
-            causes, tests, treatment and recovery in plain words, and is medically reviewed by Dr. Anand Yadav.
+            In-depth guides on coronary artery disease, heart attack, bypass surgery, angioplasty and heart valve
+            disease. Each one walks through causes, tests, treatment and recovery in plain words, and is medically
+            reviewed by Dr. Anand Yadav.
           </p>
           <nav className="ax-nav an-fade" style={{ "--d": ".4s" }} aria-label="Topics">
             {GUIDE_CLUSTERS.map((c) => (

@@ -41,6 +41,18 @@ export const GUIDE_CLUSTERS: { name: string; icon: string; treatment: string; bl
     treatment: "/treatments/bypass-surgery/",
     blurb: "Why bypass is advised, what happens at each stage and how recovery goes.",
   },
+  {
+    name: "Angioplasty, stents and heart tests",
+    icon: "heart",
+    treatment: "/treatments/angioplasty/",
+    blurb: "How stents work, which tests guide treatment, medicines afterwards and recovery.",
+  },
+  {
+    name: "Heart valve disease",
+    icon: "valve",
+    treatment: "/treatments/valve-surgery/",
+    blurb: "Narrowed and leaking valves, repair or replacement, TAVI, INR care and pregnancy planning.",
+  },
 ];
 
 const DIR = path.join(process.cwd(), "content");
