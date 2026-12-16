@@ -7,6 +7,7 @@ import { MobileMenu } from "@/components/mobile-menu";
 import { UtilBar, Overlays, Footer, MobileBar } from "@/components/chrome";
 import { NavFx } from "@/components/nav-fx";
 import { Consent } from "@/components/consent";
+import { DesktopQuickActions } from "@/components/desktop-quick-actions";
 import { SITE_URL, isIndexable, site } from "@/lib/site";
 import { validateSite } from "@/lib/site-schema";
 
@@ -73,6 +74,7 @@ export default function RootLayout({
         <main id="top">{children}</main>
         <Footer />
         <MobileBar />
+        <DesktopQuickActions />
         <NavFx />
         <Consent />
         <script
