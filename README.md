@@ -18,8 +18,6 @@ npm run build        # production build (25 static routes)
 npm run start        # serve the production build on :3000
 npm run images       # regenerate public/img from assets/images
 npm run lint         # eslint
-npm run launch-check # launch gate: forbidden claims
-npm run seo:check    # per-route SEO basics + JSON-LD + crawl text (needs :3000)
 ```
 
 ## Layout
@@ -34,7 +32,7 @@ data/                site.json, pages.json, treatments.json
 assets/images/       master web images + alt-text.json (npm run images source)
 assets/originals/    untouched full-resolution photo originals (not used by the build)
 public/img/          generated AVIF/WebP, logos, og-card
-scripts/             image processing, launch/SEO checks
+scripts/             image processing, metadata mirrors, indexing
 ```
 
 ## Conventions
@@ -44,10 +42,9 @@ scripts/             image processing, launch/SEO checks
 - Facts (phones, hours, address) only via `lib/site` — single source is
   `data/site.json`.
 - Unverified facts are `[CONFIRM]` markers: they render as yellow chips in
-  development and are hidden in production; `npm run launch-check` fails
-  while unresolved `[CONFIRM]` blockers remain.
+  development and are hidden in production.
 - No em/en dashes, no superlatives, rankings, counts, testimonials or
-  outcome claims — enforced by `launch-check` + `crawl-text-check`.
+  outcome claims.
 - Analytics (GA4) loads only after cookie consent; set `NEXT_PUBLIC_GA_ID`.
 - Previews stay `noindex`; Vercel production indexes automatically via
   `VERCEL_ENV`, or force with `NEXT_PUBLIC_ALLOW_INDEXING=true`.

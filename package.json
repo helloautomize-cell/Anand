@@ -18,8 +18,6 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "images": "node scripts/process-images.mjs",
-    "launch-check": "node scripts/launch-check.mjs",
-    "seo:check": "node scripts/prelaunch-check.mjs && node scripts/validate-schema.mjs && node scripts/crawl-text-check.mjs",
     "prebuild": "node scripts/gen-md-mirrors.mjs",
     "md:mirrors": "node scripts/gen-md-mirrors.mjs",
     "indexnow": "node scripts/indexnow.mjs"

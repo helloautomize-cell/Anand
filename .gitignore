@@ -13,4 +13,5 @@ AGENTS.md
 /public/*.md
 /public/treatments/*.md
 /public/answers/*.md
+/public/patient-guides/*.md
 .lh/
