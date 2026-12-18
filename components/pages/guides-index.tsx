@@ -5,6 +5,8 @@ import { Icon } from "@/components/icons";
 import { GuideCard } from "@/components/pages/guide-card";
 import { Byline } from "@/components/byline";
 import { loadTreatments } from "@/lib/content";
+import { waLink } from "@/lib/whatsapp";
+import { phonesDisplay, TEL_PRIMARY } from "@/lib/site";
 
 export function GuidesIndexPage() {
   const all = loadGuides();
@@ -73,6 +75,33 @@ export function GuidesIndexPage() {
           </section>
         );
       })}
+      <section className="wrap" data-hdr="l" id="cta" style={{ paddingTop: "70px", paddingBottom: "30px" }}>
+        <div className="cta" data-rv={true}>
+          <div className="glow"></div>
+          <svg className="e" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M0 60h420l14-16 14 16h20l12-50 16 90 12-40h692" fill="none" stroke="#FF9A9B" strokeWidth="2" />
+          </svg>
+          <span className="lab">Read enough?</span>
+          <h2>
+            Guides explain.
+            <br />
+            <em>A consultation decides.</em>
+          </h2>
+          <p>Bring your reports and questions. Dr. Yadav will tell you what applies to you and what to do next.</p>
+          <div className="acts">
+            <a className="btn b-red" data-cur={true} href={waLink("Hello, I would like to book a consultation with Dr. Anand Yadav.")} target="_blank" rel="noopener">
+              Book a consultation
+              <span className="ar">
+                <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
+                <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
+              </span>
+            </a>
+            <a className="btn b-line" href={TEL_PRIMARY}>
+              Call {phonesDisplay.primary}
+            </a>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

@@ -467,7 +467,7 @@ export function TreatmentsPage() {
               ))}</div>{" "}
               <div className="tfoot" data-rv={true}>
                 Not sure which one you need? That is what the first consultation is for.{" "}
-                <a className="btn b-line b-sm" href="#visit">
+                <a className="btn b-line b-sm" href="/contact/">
                   Book a consultation
                 </a>
               </div>{" "}
