@@ -18,8 +18,10 @@ function gtagDefaults() {
   window.dataLayer = window.dataLayer || [];
   window.gtag =
     window.gtag ||
-    function (...args: unknown[]) {
-      window.dataLayer!.push(args);
+    function (..._args: unknown[]) {
+      // gtag.js only reads Arguments objects, not arrays.
+      // eslint-disable-next-line prefer-rest-params
+      window.dataLayer!.push(arguments);
     };
   window.gtag("consent", "default", {
     ad_storage: "denied",
@@ -35,6 +37,8 @@ function loadGa() {
   s.async = true;
   s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
   document.head.appendChild(s);
+  // loadGa only runs after an Accept, so a returning visitor needs the grant again.
+  window.gtag!("consent", "update", { analytics_storage: "granted" });
   window.gtag!("js", new Date());
   window.gtag!("config", GA_ID, { anonymize_ip: true });
 }
