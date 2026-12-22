@@ -53,6 +53,18 @@ export const GUIDE_CLUSTERS: { name: string; icon: string; treatment: string; bl
     treatment: "/treatments/valve-surgery/",
     blurb: "Narrowed and leaking valves, repair or replacement, TAVI, INR care and pregnancy planning.",
   },
+  {
+    name: "Children's heart conditions",
+    icon: "child",
+    treatment: "/treatments/childrens-heart-surgery/",
+    blurb: "Heart conditions present from birth, warning signs in babies, treatment choices and preparing a child for surgery.",
+  },
+  {
+    name: "Minimally invasive heart surgery",
+    icon: "scalpel",
+    treatment: "/treatments/minimally-invasive-surgery/",
+    blurb: "Smaller-incision bypass, valve and ASD surgery, who it suits, recovery compared with sternotomy, and keyhole chest surgery.",
+  },
 ];
 
 const DIR = path.join(process.cwd(), "content");

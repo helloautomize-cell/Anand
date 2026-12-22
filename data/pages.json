@@ -222,7 +222,7 @@
   {
     "url": "/patient-guides/",
     "template": "patient-guides",
-    "description": "In-depth patient guides on coronary artery disease, heart attack, angioplasty, bypass surgery and heart valve disease in plain words, reviewed by Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon in Bhopal."
+    "description": "In-depth patient guides on heart disease, stents, bypass surgery, heart valve disease, children's heart conditions and minimally invasive heart surgery, reviewed by Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon in Bhopal."
   },
   {
     "url": "/patient-guides/coronary-artery-disease-causes-tests-treatment/",
@@ -343,6 +343,66 @@
     "url": "/patient-guides/heart-valve-disease-pregnancy/",
     "template": "guide",
     "description": "How heart valve disease affects pregnancy, why pre-pregnancy planning matters, blood thinner considerations with valves, and the team involved in care."
+  },
+  {
+    "url": "/patient-guides/congenital-heart-disease-children/",
+    "template": "guide",
+    "description": "A calm guide for parents on congenital heart disease: common defects, how they are found, who treats them, when treatment is needed and follow-up."
+  },
+  {
+    "url": "/patient-guides/heart-problem-signs-in-babies/",
+    "template": "guide",
+    "description": "Signs that a baby may have a heart problem, including bluish skin, fast breathing, sweating during feeds and poor weight gain, and when to seek urgent care."
+  },
+  {
+    "url": "/patient-guides/heart-murmur-in-child/",
+    "template": "guide",
+    "description": "Most heart murmurs in children are innocent. Learn the difference between innocent and abnormal murmurs, which signs need attention and when an echo is advised."
+  },
+  {
+    "url": "/patient-guides/tetralogy-of-fallot/",
+    "template": "guide",
+    "description": "A guide for parents on tetralogy of Fallot: the four heart differences, bluish colour and spells, diagnosis, surgical repair and lifelong follow-up."
+  },
+  {
+    "url": "/patient-guides/pda-patent-ductus-arteriosus-babies/",
+    "template": "guide",
+    "description": "Patent ductus arteriosus (PDA) explained: why it stays open, signs in babies, when it closes on its own and when device closure or surgery is used."
+  },
+  {
+    "url": "/patient-guides/preparing-child-for-heart-surgery/",
+    "template": "guide",
+    "description": "Practical guidance for parents preparing a child for heart surgery: questions to ask, talking to your child, the hospital stay and recovery at home."
+  },
+  {
+    "url": "/patient-guides/minimally-invasive-cardiac-surgery/",
+    "template": "guide",
+    "description": "Minimally invasive cardiac surgery (MICS) explained: smaller-incision bypass and valve surgery, who is suitable, real benefits and limits, risks and recovery."
+  },
+  {
+    "url": "/patient-guides/mics-cabg-minimally-invasive-bypass/",
+    "template": "guide",
+    "description": "MICS CABG performs bypass through a small incision between the ribs. Learn who may be suitable, how it differs from standard bypass and recovery."
+  },
+  {
+    "url": "/patient-guides/minimally-invasive-mitral-valve-surgery/",
+    "template": "guide",
+    "description": "How minimally invasive mitral valve repair and replacement are performed through a small right chest incision, who may be suitable, risks and recovery."
+  },
+  {
+    "url": "/patient-guides/asd-closure-in-adults/",
+    "template": "guide",
+    "description": "Atrial septal defect (ASD) found in adulthood: symptoms, when closure helps, and how catheter device closure and minimally invasive surgery compare."
+  },
+  {
+    "url": "/patient-guides/mics-vs-sternotomy-recovery/",
+    "template": "guide",
+    "description": "How recovery compares after minimally invasive heart surgery and conventional sternotomy: scar, pain, driving, lifting and returning to work."
+  },
+  {
+    "url": "/patient-guides/vats-keyhole-chest-surgery/",
+    "template": "guide",
+    "description": "Video-assisted thoracic surgery (VATS) explained: how keyhole chest surgery works, conditions it treats, who is suitable, risks and recovery."
   },
   {
     "url": "/symptoms/",
