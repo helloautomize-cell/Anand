@@ -109,8 +109,9 @@ function applyHere(pathname: string) {
 /*
  * Red cursor dot. The page scripts ease the dot towards the pointer a fixed fraction
  * per frame, so on a slow or busy frame rate it trails far behind the real pointer.
- * This keeps it locked to the pointer instead: smoothing is based on elapsed time,
- * not on frame count, and one shared loop owns the position on every page.
+ * This keeps it locked to the pointer instead: smoothing is based on elapsed time
+ * (same feel as before at 60fps, but it still catches up on slow frames), and one
+ * shared loop owns the position on every page.
  * The look (size, colour, hover growth) is unchanged.
  */
 function useCursorSync() {
@@ -136,7 +137,7 @@ function useCursorSync() {
     const step = (t: number) => {
       const dt = Math.min(Math.max(t - last, 1), 100);
       last = t;
-      const a = 1 - Math.exp(-dt / 30);
+      const a = 1 - Math.exp(-dt / 75);
       x += (tx - x) * a;
       y += (ty - y) * a;
       if (Math.abs(tx - x) < 0.1 && Math.abs(ty - y) < 0.1) {
@@ -163,10 +164,21 @@ function useCursorSync() {
         raf = requestAnimationFrame(step);
       }
     };
+    /* The dot's label: "Read" on article cards, "Book" on consultation buttons. */
+    const label = cur.querySelector("b");
+    const over = (e: PointerEvent) => {
+      const el = (e.target as Element | null)?.closest?.("[data-cur]");
+      if (!el || !label) return;
+      const v = el.getAttribute("data-cur");
+      label.textContent = v && v !== "true" ? v : el.classList.contains("an-card") ? "Read" : "Book";
+    };
     root.classList.add("cur-sync");
     addEventListener("pointermove", move, { passive: true });
+    addEventListener("pointerover", over, { passive: true });
     return () => {
       removeEventListener("pointermove", move);
+      removeEventListener("pointerover", over);
+      if (label) label.textContent = "Book";
       cancelAnimationFrame(raf);
       root.classList.remove("cur-sync");
       cur.style.transform = "";
