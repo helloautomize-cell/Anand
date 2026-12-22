@@ -106,9 +106,78 @@ function applyHere(pathname: string) {
   dd?.classList.toggle("on", pn.startsWith("/treatments/"));
 }
 
+/*
+ * Red cursor dot. The page scripts ease the dot towards the pointer a fixed fraction
+ * per frame, so on a slow or busy frame rate it trails far behind the real pointer.
+ * This keeps it locked to the pointer instead: smoothing is based on elapsed time,
+ * not on frame count, and one shared loop owns the position on every page.
+ * The look (size, colour, hover growth) is unchanged.
+ */
+function useCursorSync() {
+  useEffect(() => {
+    const cur = document.querySelector<HTMLElement>(".cur");
+    if (
+      !cur ||
+      !matchMedia("(pointer:fine)").matches ||
+      matchMedia("(prefers-reduced-motion: reduce)").matches
+    )
+      return;
+    const root = document.documentElement;
+    let x = -100,
+      y = -100,
+      tx = -100,
+      ty = -100,
+      last = 0,
+      raf = 0,
+      seen = false;
+    const draw = () => {
+      cur.style.transform = `translate3d(${x}px,${y}px,0)`;
+    };
+    const step = (t: number) => {
+      const dt = Math.min(Math.max(t - last, 1), 100);
+      last = t;
+      const a = 1 - Math.exp(-dt / 30);
+      x += (tx - x) * a;
+      y += (ty - y) * a;
+      if (Math.abs(tx - x) < 0.1 && Math.abs(ty - y) < 0.1) {
+        x = tx;
+        y = ty;
+        raf = 0;
+      } else {
+        raf = requestAnimationFrame(step);
+      }
+      draw();
+    };
+    const move = (e: PointerEvent) => {
+      if (e.pointerType === "touch") return;
+      tx = e.clientX;
+      ty = e.clientY;
+      if (!seen) {
+        seen = true;
+        x = tx;
+        y = ty;
+        draw();
+      }
+      if (!raf) {
+        last = performance.now();
+        raf = requestAnimationFrame(step);
+      }
+    };
+    root.classList.add("cur-sync");
+    addEventListener("pointermove", move, { passive: true });
+    return () => {
+      removeEventListener("pointermove", move);
+      cancelAnimationFrame(raf);
+      root.classList.remove("cur-sync");
+      cur.style.transform = "";
+    };
+  }, []);
+}
+
 export function NavFx() {
   const pn = usePathname();
   useFx(navFx);
+  useCursorSync();
   useEffect(() => {
     applyHere(pn);
   }, [pn]);

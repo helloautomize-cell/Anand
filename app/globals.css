@@ -175,3 +175,12 @@ html[data-env="prod"] .chip {
     display: none;
   }
 }
+
+/* cursor dot: position is driven by one shared script (see nav-fx.tsx), so the per-page
+   transform the old scripts write is ignored while that script is active */
+html.cur-sync .cur {
+  will-change: transform;
+}
+html.cur-sync .cur .hring {
+  transform: none !important;
+}
