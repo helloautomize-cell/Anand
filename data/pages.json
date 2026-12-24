@@ -222,7 +222,7 @@
   {
     "url": "/patient-guides/",
     "template": "patient-guides",
-    "description": "In-depth patient guides on heart disease, stents, bypass surgery, heart valve disease, children's heart conditions and minimally invasive heart surgery, reviewed by Dr. Anand Yadav, Cardiothoracic and Vascular Surgeon in Bhopal."
+    "description": "In-depth patient guides on heart disease, bypass, stents, valves, children's heart care, keyhole surgery and aorta, artery and vein diseases, by Dr. Anand Yadav, Bhopal."
   },
   {
     "url": "/patient-guides/coronary-artery-disease-causes-tests-treatment/",
@@ -403,6 +403,66 @@
     "url": "/patient-guides/vats-keyhole-chest-surgery/",
     "template": "guide",
     "description": "Video-assisted thoracic surgery (VATS) explained: how keyhole chest surgery works, conditions it treats, who is suitable, risks and recovery."
+  },
+  {
+    "url": "/patient-guides/aorta-and-artery-diseases/",
+    "template": "guide",
+    "description": "A guide to diseases of the aorta and arteries: aneurysm, aortic dissection, carotid narrowing and leg artery blockages, warning signs, tests and treatment."
+  },
+  {
+    "url": "/patient-guides/aortic-dissection-emergency/",
+    "template": "guide",
+    "description": "Aortic dissection is a tear in the wall of the aorta. Learn the warning signs, why it needs emergency care, the types, and how surgery or medicines are used."
+  },
+  {
+    "url": "/patient-guides/evar-vs-open-repair-aortic-aneurysm/",
+    "template": "guide",
+    "description": "How EVAR (stent graft) and open surgery for abdominal aortic aneurysm compare: suitability, recovery, risks, long-term follow-up and questions to ask."
+  },
+  {
+    "url": "/patient-guides/carotid-artery-blockage/",
+    "template": "guide",
+    "description": "Carotid artery narrowing can lead to stroke. Learn the warning signs, including mini-strokes, how it is diagnosed and when surgery or stenting helps."
+  },
+  {
+    "url": "/patient-guides/leg-pain-while-walking-claudication/",
+    "template": "guide",
+    "description": "Calf or thigh pain when walking that eases with rest may be claudication, a sign of peripheral arterial disease. Learn the causes, tests and treatment options."
+  },
+  {
+    "url": "/patient-guides/smoking-and-leg-arteries/",
+    "template": "guide",
+    "description": "How smoking, bidis and chewing tobacco damage the arteries, reduce blood flow to the legs and affect treatment results, and how stopping helps at any stage."
+  },
+  {
+    "url": "/patient-guides/vein-diseases-varicose-veins-dvt/",
+    "template": "guide",
+    "description": "A guide to vein diseases: varicose veins, chronic venous insufficiency, deep vein thrombosis, leg swelling and venous ulcers, with tests and treatment options."
+  },
+  {
+    "url": "/patient-guides/deep-vein-thrombosis-dvt/",
+    "template": "guide",
+    "description": "Deep vein thrombosis (DVT) explained: warning signs, risks after surgery, travel or pregnancy, how it is diagnosed and treated, and how to prevent it."
+  },
+  {
+    "url": "/patient-guides/laser-radiofrequency-glue-varicose-veins/",
+    "template": "guide",
+    "description": "Comparing endovenous laser (EVLA), radiofrequency ablation (RFA) and glue closure for varicose veins: how each works, recovery, suitability and side effects."
+  },
+  {
+    "url": "/patient-guides/venous-leg-ulcers/",
+    "template": "guide",
+    "description": "Why venous leg ulcers form near the ankle, how they differ from arterial and diabetic ulcers, and how compression, wound care and vein treatment help healing."
+  },
+  {
+    "url": "/patient-guides/diabetic-foot-poor-blood-supply/",
+    "template": "guide",
+    "description": "How diabetes affects blood supply and sensation in the feet, warning signs of a threatened foot, and how vascular treatment and foot care help protect the limb."
+  },
+  {
+    "url": "/patient-guides/av-fistula-dialysis-access-surgery/",
+    "template": "guide",
+    "description": "AV fistula surgery for dialysis explained: why a fistula is preferred, how it is made, how long it takes to mature, caring for it and other options."
   },
   {
     "url": "/symptoms/",

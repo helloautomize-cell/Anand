@@ -27,7 +27,8 @@ export function GuidesIndexPage() {
           </h1>
           <p className="lead an-fade" style={{ "--d": ".25s" }}>
             In-depth guides on coronary artery disease, heart attack, bypass surgery, angioplasty, heart valve
-            disease, children's heart conditions and minimally invasive heart surgery. Each one walks through
+            disease, children's heart conditions, minimally invasive heart surgery, and diseases of the aorta,
+            arteries and veins. Each one walks through
             causes, tests, treatment and recovery in plain words, and is medically reviewed by Dr. Anand Yadav.
           </p>
           <nav className="ax-nav an-fade" style={{ "--d": ".4s" }} aria-label="Topics">

@@ -65,6 +65,18 @@ export const GUIDE_CLUSTERS: { name: string; icon: string; treatment: string; bl
     treatment: "/treatments/minimally-invasive-surgery/",
     blurb: "Smaller-incision bypass, valve and ASD surgery, who it suits, recovery compared with sternotomy, and keyhole chest surgery.",
   },
+  {
+    name: "Aorta and arterial disease",
+    icon: "vessel",
+    treatment: "/treatments/vascular-surgery/",
+    blurb: "Aneurysm, aortic dissection, carotid narrowing and leg artery disease: warning signs, scans and treatment.",
+  },
+  {
+    name: "Veins, clots and leg circulation",
+    icon: "walk",
+    treatment: "/treatments/vascular-surgery/",
+    blurb: "Varicose veins, DVT, venous ulcers, the diabetic foot and dialysis access, with tests and treatment options.",
+  },
 ];
 
 const DIR = path.join(process.cwd(), "content");
