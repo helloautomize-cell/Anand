@@ -77,6 +77,18 @@ export const GUIDE_CLUSTERS: { name: string; icon: string; treatment: string; bl
     treatment: "/treatments/vascular-surgery/",
     blurb: "Varicose veins, DVT, venous ulcers, the diabetic foot and dialysis access, with tests and treatment options.",
   },
+  {
+    name: "Lung and chest surgery",
+    icon: "lungs",
+    treatment: "/treatments/lung-and-chest-surgery/",
+    blurb: "Lung nodules and cancer, fluid or pus around the lung, collapsed lung, chest injuries, chest tumours and lung damage after TB.",
+  },
+  {
+    name: "Life after heart surgery",
+    icon: "walk",
+    treatment: "/treatments/follow-up-care/",
+    blurb: "Wound care, medicines, walking, driving, emotional recovery and protecting grafts and valves for the long term.",
+  },
 ];
 
 const DIR = path.join(process.cwd(), "content");

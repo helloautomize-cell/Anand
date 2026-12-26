@@ -222,7 +222,7 @@
   {
     "url": "/patient-guides/",
     "template": "patient-guides",
-    "description": "In-depth patient guides on heart disease, bypass, stents, valves, children's heart care, keyhole surgery and aorta, artery and vein diseases, by Dr. Anand Yadav, Bhopal."
+    "description": "In-depth patient guides on heart disease, bypass, stents, valves, children's heart care, vascular, lung and chest surgery and recovery, by Dr. Anand Yadav, Bhopal."
   },
   {
     "url": "/patient-guides/coronary-artery-disease-causes-tests-treatment/",
@@ -463,6 +463,66 @@
     "url": "/patient-guides/av-fistula-dialysis-access-surgery/",
     "template": "guide",
     "description": "AV fistula surgery for dialysis explained: why a fistula is preferred, how it is made, how long it takes to mature, caring for it and other options."
+  },
+  {
+    "url": "/patient-guides/thoracic-surgery-guide/",
+    "template": "guide",
+    "description": "A guide to thoracic surgery: lung nodules and cancer, fluid or pus around the lungs, collapsed lung, chest injuries and how chest surgery helps."
+  },
+  {
+    "url": "/patient-guides/lung-cancer-surgery/",
+    "template": "guide",
+    "description": "How surgery fits into lung cancer treatment: staging, types of operation including lobectomy, tests for fitness, keyhole surgery, risks and recovery."
+  },
+  {
+    "url": "/patient-guides/pneumothorax-collapsed-lung/",
+    "template": "guide",
+    "description": "Collapsed lung (pneumothorax) explained: causes, symptoms, emergency signs, needle or chest tube treatment and when surgery prevents it returning."
+  },
+  {
+    "url": "/patient-guides/chest-injuries-road-accidents/",
+    "template": "guide",
+    "description": "Chest injuries after road accidents: rib fractures, blood or air in the chest, lung bruising, warning signs, emergency care and when surgery is needed."
+  },
+  {
+    "url": "/patient-guides/mediastinal-tumours-thymoma/",
+    "template": "guide",
+    "description": "Mediastinal tumours and thymoma explained: what the mediastinum is, symptoms, the link with myasthenia gravis, tests, and how surgical removal is done."
+  },
+  {
+    "url": "/patient-guides/bronchiectasis-post-tb-lung-surgery/",
+    "template": "guide",
+    "description": "How bronchiectasis and lung damage after tuberculosis cause cough and repeated infections, how they are treated, and when removing part of the lung helps."
+  },
+  {
+    "url": "/patient-guides/living-well-after-heart-surgery/",
+    "template": "guide",
+    "description": "A guide to life after heart surgery: recovery milestones, wound care, medicines, activity, diet, emotional health, rehabilitation and follow-up."
+  },
+  {
+    "url": "/patient-guides/chest-wound-care-after-heart-surgery/",
+    "template": "guide",
+    "description": "How a chest wound normally heals after heart surgery, general wound care, signs of infection to watch for and when to contact your surgical team."
+  },
+  {
+    "url": "/patient-guides/driving-travel-intimacy-after-heart-surgery/",
+    "template": "guide",
+    "description": "Common questions after heart surgery answered: when you may drive, travel, climb stairs, return to work and resume sexual activity, and what affects timing."
+  },
+  {
+    "url": "/patient-guides/depression-anxiety-after-heart-surgery/",
+    "template": "guide",
+    "description": "Low mood, anxiety and fear are common after heart surgery. Learn why they happen, how they affect recovery, what helps and when to seek more support."
+  },
+  {
+    "url": "/patient-guides/walking-after-heart-surgery/",
+    "template": "guide",
+    "description": "How walking and activity usually build up after bypass or valve surgery, how to judge effort, warning signs to stop, and how cardiac rehabilitation helps."
+  },
+  {
+    "url": "/patient-guides/controlling-risk-factors-after-heart-surgery/",
+    "template": "guide",
+    "description": "Why controlling blood pressure, blood sugar and cholesterol after heart surgery protects bypass grafts, valves and arteries, and practical steps that help."
   },
   {
     "url": "/symptoms/",
