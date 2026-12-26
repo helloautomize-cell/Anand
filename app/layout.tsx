@@ -10,6 +10,7 @@ import { Consent } from "@/components/consent";
 import { DesktopQuickActions } from "@/components/desktop-quick-actions";
 import { SITE_URL, isIndexable, site } from "@/lib/site";
 import { validateSite } from "@/lib/site-schema";
+import { LeadClicks } from "@/components/lead-clicks";
 
 validateSite();
 
@@ -77,6 +78,7 @@ export default function RootLayout({
         <DesktopQuickActions />
         <NavFx />
         <Consent />
+        <LeadClicks />
         <script
           dangerouslySetInnerHTML={{
             __html:
